@@ -17,8 +17,9 @@ import 'dart:io';
 
 import 'package:arcgis_maps/arcgis_maps.dart';
 import 'package:arcgis_maps_sdk_flutter_samples/common/common.dart';
-import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
+import 'package:material_ui/material_ui.dart';
+import 'package:path/path.dart' as path;
 
 class AddFeaturesWithContingentValues extends StatefulWidget {
   const AddFeaturesWithContingentValues({super.key});
@@ -110,7 +111,10 @@ class _AddFeaturesWithContingentValuesState
   // Reads the resolved file paths passed via GoRouter extras.
   void _initDownloadResources() {
     final listPaths = GoRouter.of(context).state.extra! as List<String>;
-    _geodatabasePath = listPaths[0];
+    _geodatabasePath = path.join(
+      listPaths[0],
+      'ContingentValuesBirdNests.geodatabase',
+    );
     _vtpkPath = listPaths[1];
   }
 
@@ -217,12 +221,10 @@ class _AddFeaturesWithContingentValuesState
     }
 
     // Create a draft feature (not inserted into the table yet).
-    final draft =
-        _birdNestsTable.createFeature(
-              attributes: <String, dynamic>{},
-              geometry: mapPoint,
-            )
-            as ArcGISFeature;
+    final draft = _birdNestsTable.createFeature(
+      attributes: <String, dynamic>{},
+      geometry: mapPoint,
+    ) as ArcGISFeature;
 
     // Reset all editor state and show bottom sheet.
     _startDraftEditing(draft);
@@ -504,9 +506,8 @@ class _AddFeaturesWithContingentValuesState
       _endDraftEditing(dismissSheet: true);
     } on Exception catch (e) {
       if (!mounted) return;
-      ScaffoldMessenger.of(
-        context,
-      ).showSnackBar(SnackBar(content: Text('Failed to save feature: $e')));
+      ScaffoldMessenger.of(context)
+          .showSnackBar(SnackBar(content: Text('Failed to save feature: $e')));
     }
   }
 

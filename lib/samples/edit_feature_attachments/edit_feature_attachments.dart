@@ -20,7 +20,7 @@ import 'dart:io';
 import 'package:arcgis_maps/arcgis_maps.dart';
 import 'package:arcgis_maps_sdk_flutter_samples/common/common.dart';
 import 'package:file_picker/file_picker.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class EditFeatureAttachments extends StatefulWidget {
   const EditFeatureAttachments({super.key});
@@ -111,7 +111,7 @@ class _EditFeatureAttachmentsState extends State<EditFeatureAttachments>
       // Apply the edits to the service.
       await serviceFeatureTable.applyEdits();
     } on ArcGISException catch (e) {
-      showMessageDialog(e.toString(), title: 'Error', showOK: true);
+      showExceptionDialog('Failed to apply edits', e, showOK: true);
     }
     return Future.value();
   }
@@ -258,7 +258,6 @@ class _AttachmentsOptionsState extends State<AttachmentsOptions>
                     dialogTitle: 'Save Attachment',
                     fileName: attachment.name,
                     bytes: data,
-                    lockParentWindow: true,
                   ).ignore();
                 },
               ),
@@ -277,20 +276,19 @@ class _AttachmentsOptionsState extends State<AttachmentsOptions>
 
   // Add an attachment to the selected feature by FilePicker.
   Future<void> addAttachment() async {
-    final result = await FilePicker.pickFiles(
+    final files = await FilePicker.pickFiles(
       type: FileType.custom,
       allowedExtensions: ['png', 'jpg', 'jpeg', 'pdf', 'txt'],
     );
 
-    if (result != null) {
+    if (files.isNotEmpty) {
       setState(() => _isLoading = true);
 
-      final platformFile = result.files.single;
+      final platformFile = files.first;
       final file = File(platformFile.path!);
 
       // Get the context type for the file.
-      final fileExtension = platformFile.extension?.toLowerCase();
-      final contentType = getContextType(fileExtension ?? 'default');
+      final contentType = getContextType(file.path);
       final fileBytes = await file.readAsBytes();
 
       await widget.arcGISFeature.addAttachment(
@@ -312,12 +310,13 @@ class _AttachmentsOptionsState extends State<AttachmentsOptions>
         _isLoading = false;
       });
     } on ArcGISException catch (e) {
-      showMessageDialog(e.toString(), title: 'Error', showOK: true);
+      showExceptionDialog('Failed to load attachments', e, showOK: true);
       setState(() => _isLoading = false);
     }
   }
 
-  String getContextType(String fileExtension) {
+  String getContextType(String filePath) {
+    final fileExtension = filePath.split('.').lastOrNull?.toLowerCase() ?? '';
     switch (fileExtension) {
       case 'jpg':
       case 'jpeg':

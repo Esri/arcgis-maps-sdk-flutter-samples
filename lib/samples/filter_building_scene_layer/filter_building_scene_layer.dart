@@ -15,7 +15,7 @@
 
 import 'package:arcgis_maps/arcgis_maps.dart';
 import 'package:arcgis_maps_sdk_flutter_samples/common/common.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class FilterBuildingSceneLayer extends StatefulWidget {
   const FilterBuildingSceneLayer({super.key});
@@ -295,11 +295,9 @@ class _SublayerSelector extends StatefulWidget {
 class _SublayerSelectorState extends State<_SublayerSelector> {
   @override
   Widget build(BuildContext context) {
-    final fullModelSublayer =
-        widget.buildingSceneLayer.sublayers.firstWhere(
-              (sublayer) => sublayer.name == 'Full Model',
-            )
-            as BuildingGroupSublayer;
+    final fullModelSublayer = widget.buildingSceneLayer.sublayers.firstWhere(
+      (sublayer) => sublayer.name == 'Full Model',
+    ) as BuildingGroupSublayer;
     final categorySublayers = fullModelSublayer.sublayers;
     return SizedBox(
       height: 200,

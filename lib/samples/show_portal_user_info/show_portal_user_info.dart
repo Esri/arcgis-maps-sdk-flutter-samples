@@ -3,7 +3,7 @@ import 'dart:typed_data';
 import 'package:arcgis_maps/arcgis_maps.dart';
 import 'package:arcgis_maps_sdk_flutter_samples/common/common.dart';
 import 'package:arcgis_maps_toolkit/arcgis_maps_toolkit.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:simple_html_css/simple_html_css.dart';
 
 class ShowPortalUserInfo extends StatefulWidget {
@@ -124,9 +124,8 @@ class _ShowPortalUserInfoState extends State<ShowPortalUserInfo>
             final titleStyle = theme.textTheme.titleMedium;
             // simple_html_css applies black as its default text color, so provide
             // theme-aware styles for dark mode and portal-authored HTML colors.
-            final htmlTextStyle = DefaultTextStyle.of(
-              context,
-            ).style.copyWith(color: colorScheme.onSurface);
+            final htmlTextStyle = DefaultTextStyle.of(context).style
+                .copyWith(color: colorScheme.onSurface);
             final htmlOverrideStyle = {
               for (final tag in const [
                 'body',

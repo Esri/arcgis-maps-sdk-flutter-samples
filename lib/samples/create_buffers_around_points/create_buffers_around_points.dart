@@ -16,7 +16,7 @@
 
 import 'package:arcgis_maps/arcgis_maps.dart';
 import 'package:arcgis_maps_sdk_flutter_samples/common/common.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class CreateBuffersAroundPoints extends StatefulWidget {
   const CreateBuffersAroundPoints({super.key});
@@ -275,13 +275,10 @@ class _CreateBuffersAroundPointsState extends State<CreateBuffersAroundPoints>
     final boundaryGeometry = polygonBuilder.toGeometry();
 
     // Project the boundary geometry to the spatial reference used by the sample.
-    final boundaryPolygon =
-        GeometryEngine.project(
-              boundaryGeometry,
-              outputSpatialReference:
-                  _statePlaneNorthCentralTexasSpatialReference,
-            )
-            as Polygon;
+    final boundaryPolygon = GeometryEngine.project(
+      boundaryGeometry,
+      outputSpatialReference: _statePlaneNorthCentralTexasSpatialReference,
+    ) as Polygon;
 
     return boundaryPolygon;
   }

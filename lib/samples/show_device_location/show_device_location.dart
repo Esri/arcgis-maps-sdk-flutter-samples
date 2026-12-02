@@ -19,7 +19,7 @@ import 'dart:math';
 
 import 'package:arcgis_maps/arcgis_maps.dart';
 import 'package:arcgis_maps_sdk_flutter_samples/common/common.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class ShowDeviceLocation extends StatefulWidget {
   const ShowDeviceLocation({super.key});
@@ -210,7 +210,7 @@ class _ShowDeviceLocationState extends State<ShowDeviceLocation>
     try {
       await _locationDataSource.start();
     } on ArcGISException catch (e) {
-      showMessageDialog(e.message);
+      showExceptionDialog('Failed to start location data source', e);
     }
 
     // Set the ready state variable to true to enable the UI.

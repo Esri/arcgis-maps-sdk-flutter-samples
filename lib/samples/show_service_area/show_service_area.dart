@@ -16,7 +16,7 @@
 
 import 'package:arcgis_maps/arcgis_maps.dart';
 import 'package:arcgis_maps_sdk_flutter_samples/common/common.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class ShowServiceArea extends StatefulWidget {
   const ShowServiceArea({super.key});
@@ -86,10 +86,12 @@ class _ShowServiceAreaState extends State<ShowServiceArea>
                     onTap: onTap,
                   ),
                 ),
-                SizedBox(
-                  height: 60,
-                  child: Row(
-                    mainAxisAlignment: MainAxisAlignment.spaceEvenly,
+                Padding(
+                  padding: const EdgeInsets.symmetric(vertical: 10),
+                  child: Wrap(
+                    alignment: WrapAlignment.spaceEvenly,
+                    spacing: 8,
+                    runSpacing: 8,
                     children: [
                       // Create segmented buttons for toggling adding a facility or barrier to the map.
                       SegmentedButton(
@@ -180,7 +182,7 @@ class _ShowServiceAreaState extends State<ShowServiceArea>
       _serviceAreaParameters.defaultImpedanceCutoffs.clear();
       _serviceAreaParameters.defaultImpedanceCutoffs.addAll([3, 8, 12]);
     } on Exception catch (e) {
-      showMessageDialog('Error creating service area parameters:\n $e');
+      showExceptionDialog('Failed to create service area parameters', e);
     }
 
     // Toggle the _ready flag to enable the UI.

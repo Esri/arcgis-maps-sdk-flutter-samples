@@ -17,24 +17,26 @@
 import 'dart:async';
 
 // run `dart run build_runner build` to generate samples_widget_list.dart
-import 'package:arcgis_maps_sdk_flutter_samples/models/downloadable_resource.dart';
+import 'package:arcgis_maps/arcgis_maps.dart';
+import 'package:arcgis_maps_sdk_flutter_samples/models/offline_data.dart';
 import 'package:arcgis_maps_sdk_flutter_samples/models/samples_widget_list.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 /// Class that contains information about each of the samples.
 /// The metadata is taken from the sample's README.metadata.json data via generated_samples_list.json.
 /// The Widget for each sample is pulled from the samples_widget_list.dart.
 class Sample {
-  Sample.fromJson(Map<String, dynamic> json)
+  Sample.fromJson(Map<String, dynamic> json, Portal portal)
     : _category = json['category'] as String? ?? '',
       _description = json['description'] as String? ?? '',
       _snippets = List<String>.from(json['snippets'] as List? ?? []),
       _title = json['title'] as String? ?? '',
       _keywords = List<String>.from(json['keywords'] as List? ?? []),
       _key = json['key'] as String? ?? '',
-      _downloadableResources = _parseDownloadableResources(
+      _offlineData = OfflineData.fromJson(
         json['offline_data'] as List? ?? [],
+        portal,
       ),
       _sampleWidget = sampleWidgets[json['key']]!();
   final String _category;
@@ -44,16 +46,7 @@ class Sample {
   final List<String> _keywords;
   final Widget _sampleWidget;
   final String _key;
-  final List<DownloadableResource> _downloadableResources;
-
-  static List<DownloadableResource> _parseDownloadableResources(
-    List<dynamic> resources,
-  ) {
-    return resources
-        .whereType<Map<String, dynamic>>()
-        .map(DownloadableResource.fromJson)
-        .toList();
-  }
+  final OfflineData _offlineData;
 
   String get title => _title;
 
@@ -72,11 +65,7 @@ class Sample {
   set isFavorite(bool value) =>
       FavoriteRepository.instance.setFavorite(_key, value);
 
-  List<DownloadableResource> get downloadableResources =>
-      _downloadableResources;
-
-  /// Returns true if this sample requires downloadable resources.
-  bool get hasDownloadableResources => _downloadableResources.isNotEmpty;
+  OfflineData get offlineData => _offlineData;
 
   Widget getSampleWidget() => _sampleWidget;
 }

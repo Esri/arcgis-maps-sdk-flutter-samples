@@ -15,7 +15,7 @@
 
 import 'package:arcgis_maps/arcgis_maps.dart';
 import 'package:arcgis_maps_sdk_flutter_samples/common/common.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class ShowCallout extends StatefulWidget {
   const ShowCallout({super.key});
@@ -54,12 +54,10 @@ class _ShowCalloutState extends State<ShowCallout> with SampleStateSupport {
     if (mapPoint == null) return;
 
     // Project the tapped point to WGS84 for coordinate formatting.
-    final tapLocation =
-        GeometryEngine.project(
-              mapPoint,
-              outputSpatialReference: SpatialReference.wgs84,
-            )
-            as ArcGISPoint;
+    final tapLocation = GeometryEngine.project(
+      mapPoint,
+      outputSpatialReference: SpatialReference.wgs84,
+    ) as ArcGISPoint;
 
     // Format the coordinates using the CoordinateFormatter.toLatitudeLongitude.
     final coordinateText = CoordinateFormatter.toLatitudeLongitude(

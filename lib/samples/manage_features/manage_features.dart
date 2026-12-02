@@ -15,7 +15,7 @@
 
 import 'package:arcgis_maps/arcgis_maps.dart';
 import 'package:arcgis_maps_sdk_flutter_samples/common/common.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class ManageFeatures extends StatefulWidget {
   const ManageFeatures({super.key});
@@ -172,12 +172,8 @@ class _ManageFeaturesState extends State<ManageFeatures>
       );
       // Set the ready state variable to true to enable the sample UI.
       setState(() => _ready = true);
-    } on ArcGISException catch (e) {
-      showMessageDialog('${e.message}.');
-    } on Exception {
-      showMessageDialog(
-        'There was an error loading the data required for the sample.',
-      );
+    } on Exception catch (e) {
+      showExceptionDialog('Failed to load sample data', e);
     }
   }
 

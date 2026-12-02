@@ -17,7 +17,7 @@
 import 'package:arcgis_maps/arcgis_maps.dart';
 import 'package:arcgis_maps_sdk_flutter_samples/common/common.dart';
 import 'package:arcgis_maps_toolkit/arcgis_maps_toolkit.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class SetBasemap extends StatefulWidget {
   const SetBasemap({super.key});
@@ -83,9 +83,8 @@ class _SetBasemapState extends State<SetBasemap> with SampleStateSupport {
                       child: Theme(
                         data: Theme.of(context).copyWith(
                           textTheme: Theme.of(context).textTheme.copyWith(
-                            bodySmall: Theme.of(
-                              context,
-                            ).textTheme.bodySmall?.copyWith(fontSize: 11),
+                            bodySmall: Theme.of(context).textTheme.bodySmall
+                                ?.copyWith(fontSize: 11),
                           ),
                         ),
                         child: BasemapGallery(

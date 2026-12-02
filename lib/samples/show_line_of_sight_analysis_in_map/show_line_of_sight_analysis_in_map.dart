@@ -17,8 +17,8 @@ import 'dart:io';
 
 import 'package:arcgis_maps/arcgis_maps.dart';
 import 'package:arcgis_maps_sdk_flutter_samples/common/common.dart';
-import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
+import 'package:material_ui/material_ui.dart';
 
 class ShowLineOfSightAnalysisInMap extends StatefulWidget {
   const ShowLineOfSightAnalysisInMap({super.key});
@@ -96,9 +96,8 @@ class _ShowLineOfSightAnalysisInMapState
                 ),
                 Text(
                   'Raster data Copyright Scottish Government and SEPA (2014)',
-                  style: Theme.of(
-                    context,
-                  ).textTheme.bodySmall?.copyWith(color: Colors.grey),
+                  style: Theme.of(context).textTheme.bodySmall
+                      ?.copyWith(color: Colors.grey),
                 ),
               ],
             ),

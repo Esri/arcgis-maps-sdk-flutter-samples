@@ -18,7 +18,7 @@ import 'dart:math';
 
 import 'package:arcgis_maps/arcgis_maps.dart';
 import 'package:arcgis_maps_sdk_flutter_samples/common/common.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class DensifyAndGeneralizeGeometry extends StatefulWidget {
   const DensifyAndGeneralizeGeometry({super.key});
@@ -292,23 +292,19 @@ class _DensifyAndGeneralizeGeometryState
 
     // Generalize the polyline with the specified max deviation.
     if (_generalize) {
-      resultPolyline =
-          GeometryEngine.generalize(
-                geometry: resultPolyline,
-                maxDeviation: _maxDeviation,
-                removeDegenerateParts: true,
-              )
-              as Polyline;
+      resultPolyline = GeometryEngine.generalize(
+        geometry: resultPolyline,
+        maxDeviation: _maxDeviation,
+        removeDegenerateParts: true,
+      ) as Polyline;
     }
 
     // Densify the points of the polyline with the specified max segment length.
     if (_densify) {
-      resultPolyline =
-          GeometryEngine.densify(
-                geometry: resultPolyline,
-                maxSegmentLength: _maxSegmentLength,
-              )
-              as Polyline;
+      resultPolyline = GeometryEngine.densify(
+        geometry: resultPolyline,
+        maxSegmentLength: _maxSegmentLength,
+      ) as Polyline;
     }
 
     // Update the result graphics with the calculated geometries.

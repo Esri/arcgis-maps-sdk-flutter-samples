@@ -18,7 +18,7 @@ import 'dart:async';
 import 'package:arcgis_maps/arcgis_maps.dart';
 import 'package:arcgis_maps_sdk_flutter_samples/common/common.dart';
 import 'package:arcgis_maps_sdk_flutter_samples/common/token_challenger_handler.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class ShowUtilityAssociations extends StatefulWidget {
   const ShowUtilityAssociations({super.key});
@@ -117,9 +117,8 @@ class _ShowUtilityAssociationsState extends State<ShowUtilityAssociations>
                     children: [
                       Text(
                         'Utility association types',
-                        style: Theme.of(context).textTheme.titleSmall?.copyWith(
-                          fontWeight: FontWeight.w600,
-                        ),
+                        style: Theme.of(context).textTheme.titleSmall
+                            ?.copyWith(fontWeight: FontWeight.w600),
                       ),
                       Container(
                         decoration: BoxDecoration(

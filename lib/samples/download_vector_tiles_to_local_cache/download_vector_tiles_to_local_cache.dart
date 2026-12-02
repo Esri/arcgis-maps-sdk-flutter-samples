@@ -20,7 +20,7 @@ import 'dart:io';
 import 'package:arcgis_maps/arcgis_maps.dart';
 import 'package:arcgis_maps_sdk_flutter_samples/common/common.dart';
 import 'package:arcgis_maps_sdk_flutter_samples/widgets/download_progress_card.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:path_provider/path_provider.dart';
 
 class DownloadVectorTilesToLocalCache extends StatefulWidget {
@@ -229,7 +229,7 @@ class _DownloadVectorTilesToLocalCacheState
       // If the job succeeded, load the downloaded caches into the map view.
       _loadExportedVectorTiles(result);
     } on ArcGISException catch (e) {
-      showMessageDialog('Failed to download vector tiles: ${e.message}');
+      showExceptionDialog('Failed to load vector tiles', e);
     } finally {
       _exportVectorTilesJob = null;
     }

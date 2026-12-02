@@ -16,7 +16,7 @@
 import 'package:arcgis_maps/arcgis_maps.dart';
 import 'package:arcgis_maps_sdk_flutter_samples/common/common.dart';
 import 'package:arcgis_maps_sdk_flutter_samples/common/token_challenger_handler.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class AnalyzeNetworkWithSubnetworkTrace extends StatefulWidget {
   const AnalyzeNetworkWithSubnetworkTrace({super.key});
@@ -199,9 +199,9 @@ class _AnalyzeNetworkWithSubnetworkTraceState
                                         value: attribute,
                                         child: Text(
                                           attribute.name,
-                                          style: Theme.of(
-                                            context,
-                                          ).textTheme.bodyMedium,
+                                          style: Theme.of(context)
+                                              .textTheme
+                                              .bodyMedium,
                                         ),
                                       ),
                                 )
@@ -232,9 +232,9 @@ class _AnalyzeNetworkWithSubnetworkTraceState
                                     value: op,
                                     child: Text(
                                       _operatorLabel(op),
-                                      style: Theme.of(
-                                        context,
-                                      ).textTheme.bodyMedium,
+                                      style: Theme.of(context)
+                                          .textTheme
+                                          .bodyMedium,
                                     ),
                                   ),
                                 )
@@ -262,9 +262,9 @@ class _AnalyzeNetworkWithSubnetworkTraceState
                                   value: cv.code,
                                   child: Text(
                                     cv.name,
-                                    style: Theme.of(
-                                      context,
-                                    ).textTheme.bodyMedium,
+                                    style: Theme.of(context)
+                                        .textTheme
+                                        .bodyMedium,
                                   ),
                                 ),
                               )

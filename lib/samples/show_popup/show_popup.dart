@@ -17,7 +17,7 @@ import 'package:arcgis_maps/arcgis_maps.dart';
 import 'package:arcgis_maps_sdk_flutter_samples/common/loading_indicator.dart';
 import 'package:arcgis_maps_sdk_flutter_samples/common/sample_state_support.dart';
 import 'package:arcgis_maps_toolkit/arcgis_maps_toolkit.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class ShowPopup extends StatefulWidget {
   const ShowPopup({super.key});
@@ -53,11 +53,11 @@ class _ShowPopupState extends State<ShowPopup> with SampleStateSupport {
   }
 
   Future<void> onMapViewReady() async {
-    // Create a map with the San Francisco incidents web map portal item.
+    // Create a map with the California Peaks web map portal item.
     final map = ArcGISMap.withItem(
       PortalItem.withPortalAndItemId(
         portal: Portal.arcGISOnline(),
-        itemId: 'fb788308ea2e4d8682b9c05ef641f273',
+        itemId: '9f3a674e998f461580006e626611f9ad',
       ),
     );
 

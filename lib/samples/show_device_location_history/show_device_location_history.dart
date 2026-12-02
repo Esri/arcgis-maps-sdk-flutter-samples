@@ -18,8 +18,8 @@ import 'dart:async';
 
 import 'package:arcgis_maps/arcgis_maps.dart';
 import 'package:arcgis_maps_sdk_flutter_samples/common/common.dart';
-import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
+import 'package:material_ui/material_ui.dart';
 
 class ShowDeviceLocationHistory extends StatefulWidget {
   const ShowDeviceLocationHistory({super.key});
@@ -162,7 +162,7 @@ class _ShowDeviceLocationHistoryState extends State<ShowDeviceLocationHistory>
     try {
       await _locationDataSource.start();
     } on ArcGISException catch (e) {
-      showMessageDialog(e.message);
+      showExceptionDialog('Failed to start location data source', e);
     }
 
     // Listen for location changes.

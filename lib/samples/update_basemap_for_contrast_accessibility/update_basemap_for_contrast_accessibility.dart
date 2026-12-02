@@ -16,7 +16,7 @@
 import 'package:app_settings/app_settings.dart';
 import 'package:arcgis_maps/arcgis_maps.dart';
 import 'package:arcgis_maps_sdk_flutter_samples/common/common.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 // Create an enumeration to define the contrast mode options.
 enum ContrastMode { automatic, manual }
@@ -115,12 +115,14 @@ class _UpdateBasemapForContrastAccessibilityState
                 Row(
                   mainAxisAlignment: MainAxisAlignment.center,
                   children: [
-                    // Add a button to toggle the visibility of the settings panel.
-                    ElevatedButton(
-                      onPressed: _ready
-                          ? () => setState(() => _settingsVisible = true)
-                          : null,
-                      child: const Text('Contrast Options'),
+                    // Add a centered button to toggle the visibility of the settings panel.
+                    Center(
+                      child: ElevatedButton(
+                        onPressed: _ready
+                            ? () => setState(() => _settingsVisible = true)
+                            : null,
+                        child: const Text('Contrast Options'),
+                      ),
                     ),
                   ],
                 ),
@@ -145,9 +147,8 @@ class _UpdateBasemapForContrastAccessibilityState
   }
 
   Widget _buildContrastSettings(BuildContext context) {
-    final sectionTitleStyle = Theme.of(
-      context,
-    ).textTheme.titleMedium?.copyWith(fontWeight: FontWeight.w600);
+    final sectionTitleStyle = Theme.of(context).textTheme.titleMedium
+        ?.copyWith(fontWeight: FontWeight.w600);
 
     return BottomSheetSettings(
       title: 'Contrast Options',
@@ -281,10 +282,10 @@ class _UpdateBasemapForContrastAccessibilityState
         _contrastAppearance = appearance;
         _ready = true;
       });
-    } on ArcGISException catch (error) {
+    } on ArcGISException catch (e) {
       // Show ArcGIS load failures in the shared sample dialog.
       if (!mounted) return;
-      showMessageDialog(error.message, title: 'Error', showOK: true);
+      showExceptionDialog('Failed to load basemap for contrast appearance', e);
       setState(() => _ready = true);
     }
   }

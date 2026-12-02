@@ -16,7 +16,7 @@
 import 'package:arcgis_maps/arcgis_maps.dart';
 import 'package:arcgis_maps_sdk_flutter_samples/common/common.dart';
 import 'package:arcgis_maps_sdk_flutter_samples/common/token_challenger_handler.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class RunValveIsolationTrace extends StatefulWidget {
   const RunValveIsolationTrace({super.key});
@@ -540,8 +540,7 @@ class _RunValveIsolationTraceState extends State<RunValveIsolationTrace>
     _traceParameters.filterBarriers.clear();
     _graphicsOverlayBarriers.graphics.clear();
     setState(() {
-      _statusMessage =
-          'Tap on the map to add filter barriers, or run the trace directly without filter barriers.';
+      _statusMessage = 'Tap on the map to add filter barriers, or run the trace directly without filter barriers.';
       _resetEnabled = false;
     });
   }

@@ -18,7 +18,7 @@ import 'dart:math';
 import 'package:arcgis_maps/arcgis_maps.dart';
 import 'package:arcgis_maps_sdk_flutter_samples/common/common.dart';
 import 'package:arcgis_maps_sdk_flutter_samples/common/token_challenger_handler.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class ValidateUtilityNetworkTopology extends StatefulWidget {
   const ValidateUtilityNetworkTopology({super.key});
@@ -267,8 +267,7 @@ class _ValidateUtilityNetworkTopologyState
     setState(() {
       _ready = true;
       _statusTitle = 'Utility Network loaded';
-      _statusDetail =
-          "Tap on a feature to edit.\nTap 'Get State' to check if validating is necessary or if tracing is available.\nTap 'Trace' to run a trace.";
+      _statusDetail = "Tap on a feature to edit.\nTap 'Get State' to check if validating is necessary or if tracing is available.\nTap 'Trace' to run a trace.";
     });
   }
 
@@ -526,7 +525,7 @@ class _ValidateUtilityNetworkTopologyState
       });
     } on ArcGISException catch (e) {
       // If the trace fails update the status.
-      showMessageDialog(e.additionalMessage, title: e.message, showOK: true);
+      showExceptionDialog('Trace failed', e);
       setState(() {
         _statusTitle = 'Trace failed:';
         _statusDetail = "Tap 'Get State' to check the updated network state.";

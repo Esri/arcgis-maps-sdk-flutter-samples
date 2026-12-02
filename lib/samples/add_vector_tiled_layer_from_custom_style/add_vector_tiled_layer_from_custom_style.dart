@@ -17,8 +17,8 @@ import 'dart:io';
 
 import 'package:arcgis_maps/arcgis_maps.dart';
 import 'package:arcgis_maps_sdk_flutter_samples/common/common.dart';
-import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
+import 'package:material_ui/material_ui.dart';
 
 class AddVectorTiledLayerFromCustomStyle extends StatefulWidget {
   const AddVectorTiledLayerFromCustomStyle({super.key});
@@ -180,12 +180,8 @@ class _AddVectorTiledLayerFromCustomStyleState
           ),
         );
       }
-    } on ArcGISException catch (e) {
-      // Show ArcGIS runtime failures.
-      showMessageDialog(e.message, title: 'ArcGIS Error');
     } on Exception catch (e) {
-      // Show non-ArcGIS failures.
-      showMessageDialog(e.toString(), title: 'Error');
+      showExceptionDialog('Failed to apply style selection', e);
     } finally {
       // Re-enable interactions after style work completes.
       setState(() => _ready = true);

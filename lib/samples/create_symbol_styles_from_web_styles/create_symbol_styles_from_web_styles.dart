@@ -17,7 +17,7 @@ import 'dart:async';
 
 import 'package:arcgis_maps/arcgis_maps.dart';
 import 'package:arcgis_maps_sdk_flutter_samples/common/common.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class CreateSymbolStylesFromWebStyles extends StatefulWidget {
   const CreateSymbolStylesFromWebStyles({super.key});
@@ -209,7 +209,7 @@ class _CreateSymbolStylesFromWebStylesState
       legendItems.sort((a, b) => a.name.compareTo(b.name));
       _legendItems.addAll(legendItems);
     } on Exception catch (e) {
-      showMessageDialog('Error updating symbols: $e');
+      showExceptionDialog('Error updating symbols', e);
     }
   }
 }

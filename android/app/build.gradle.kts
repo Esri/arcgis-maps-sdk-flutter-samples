@@ -5,7 +5,7 @@ plugins {
 
 android {
     namespace = "com.esri.arcgis_maps_sdk_flutter_samples"
-    compileSdk = 36
+    compileSdk = flutter.compileSdkVersion
     ndkVersion = "28.2.13676358"
 
     compileOptions {
@@ -15,7 +15,7 @@ android {
 
     defaultConfig {
         applicationId  = "com.esri.arcgis_maps_sdk_flutter_samples"
-        minSdk = 28
+        minSdk = 29
         targetSdk = flutter.targetSdkVersion
         versionCode = flutter.versionCode
         versionName = flutter.versionName

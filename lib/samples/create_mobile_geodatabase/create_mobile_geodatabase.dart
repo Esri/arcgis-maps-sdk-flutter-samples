@@ -18,7 +18,7 @@ import 'dart:io';
 
 import 'package:arcgis_maps/arcgis_maps.dart';
 import 'package:arcgis_maps_sdk_flutter_samples/common/common.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:path_provider/path_provider.dart';
 import 'package:share_plus/share_plus.dart';
 
@@ -145,7 +145,7 @@ class _CreateMobileGeodatabaseState extends State<CreateMobileGeodatabase>
       _geodatabase = await Geodatabase.create(fileUri: geodatabaseFile.uri);
       await _createGeodatabaseFeatureTable();
     } on Exception catch (e) {
-      showMessageDialog(e.toString(), title: 'Error');
+      showExceptionDialog('Failed to create mobile geodatabase', e);
     }
     return Future.value();
   }
@@ -172,7 +172,7 @@ class _CreateMobileGeodatabaseState extends State<CreateMobileGeodatabase>
       _map.operationalLayers.add(FeatureLayer.withFeatureTable(_featureTable!));
       setState(() => _featureCount = _featureTable!.numberOfFeatures);
     } on ArcGISException catch (e) {
-      showMessageDialog(e.toString(), title: 'Error');
+      showExceptionDialog('Failed to create feature table', e);
     }
     return Future.value();
   }

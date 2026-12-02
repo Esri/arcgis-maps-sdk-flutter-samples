@@ -16,7 +16,7 @@
 
 import 'package:arcgis_maps/arcgis_maps.dart';
 import 'package:arcgis_maps_sdk_flutter_samples/common/common.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class AnalyzeHotspots extends StatefulWidget {
   const AnalyzeHotspots({super.key});
@@ -153,7 +153,7 @@ class _AnalyzeHotspotsState extends State<AnalyzeHotspots>
       // Mark the task load as failed so the loading indicator can be hidden.
       setState(() => _taskLoadFailed = true);
       // Show the task loading error to the user.
-      showMessageDialog('Failed to load geoprocessing task:\n$e');
+      showExceptionDialog('Failed to load geoprocessing task', e);
     }
   }
 

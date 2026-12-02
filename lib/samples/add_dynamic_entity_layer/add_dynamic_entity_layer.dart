@@ -15,7 +15,7 @@
 
 import 'package:arcgis_maps/arcgis_maps.dart';
 import 'package:arcgis_maps_sdk_flutter_samples/common/common.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class AddDynamicEntityLayer extends StatefulWidget {
   const AddDynamicEntityLayer({super.key});
@@ -283,14 +283,9 @@ class _AddDynamicEntityLayerState extends State<AddDynamicEntityLayer>
 
   Widget _buildDynamicEntitySettings(BuildContext context) {
     return BottomSheetSettings(
+      title: 'Dynamic Entity Settings',
       onCloseIconPressed: () => setState(() => _settingsVisible = false),
       settingsWidgets: (context) => [
-        Text(
-          'Dynamic Entity Settings',
-          style: Theme.of(context).textTheme.titleLarge,
-        ),
-        const SizedBox(height: 12),
-
         // Track Lines
         SwitchListTile(
           title: const Text('Track Lines'),
