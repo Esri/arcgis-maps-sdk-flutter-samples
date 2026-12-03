@@ -28,10 +28,10 @@ To explore layers from a WMTS service:
 
 ## Relevant API
 
-* WmtsLayer
-* WmtsLayerInfo
-* WmtsService
-* WmtsServiceInfo
+* [WmtsLayer](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/WmtsLayer-class.html)
+* [WmtsLayerInfo](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/WmtsLayerInfo-class.html)
+* [WmtsService](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/WmtsService-class.html)
+* [WmtsServiceInfo](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/WmtsServiceInfo-class.html)
 
 ## About the data
 

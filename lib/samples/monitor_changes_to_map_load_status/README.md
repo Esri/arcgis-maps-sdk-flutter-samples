@@ -22,10 +22,10 @@ The `LoadStatus` is `loaded` when any of the following criteria are met:
 
 ## Relevant API
 
-* ArcGISMap
+* [ArcGISMap](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISMap-class.html)
 * ArcGISMap.onLoadStatusChanged
-* ArcGISMapView
-* LoadStatus
+* [ArcGISMapView](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISMapView-class.html)
+* [LoadStatus](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/LoadStatus.html)
 
 ## Tags
 

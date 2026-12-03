@@ -20,9 +20,9 @@ The map will load automatically when the sample starts.
 
 ## Relevant API
 
-* ArcGISMap
-* ArcGISMapView
-* WmsLayer
+* [ArcGISMap](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISMap-class.html)
+* [ArcGISMapView](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISMapView-class.html)
+* [WmsLayer](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/WmsLayer-class.html)
 
 ## About the data
 

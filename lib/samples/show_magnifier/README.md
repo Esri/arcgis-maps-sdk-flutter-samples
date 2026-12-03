@@ -20,10 +20,10 @@ Tap and hold on the map to show a magnifier, then drag across the map to move th
 
 ## Relevant API
 
-* ArcGISMap
-* ArcGISMapView
-* ArcGISMapViewController
-* ArcGISMapViewController.allowMagnifierToPanMap
+* [ArcGISMap](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISMap-class.html)
+* [ArcGISMapView](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISMapView-class.html)
+* [ArcGISMapViewController](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISMapViewController-class.html)
+* [ArcGISMapViewController.allowMagnifierToPanMap](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISMapViewController/allowMagnifierToPanMap.html)
 * ArcGISMapViewController.magnifiedEnabled
 
 ## Tags

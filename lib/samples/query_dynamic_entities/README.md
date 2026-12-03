@@ -32,13 +32,13 @@ Tap the "Query Flights" button and select a query to perform from the menu. Once
 
 ## Relevant API
 
-* DynamicEntity
-* DynamicEntityChangedInfo
-* DynamicEntityDataSource
-* DynamicEntityLayer
-* DynamicEntityObservation
-* DynamicEntityQueryParameters
-* DynamicEntityQueryResult
+* [DynamicEntity](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/DynamicEntity-class.html)
+* [DynamicEntityChangedInfo](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/DynamicEntityChangedInfo-class.html)
+* [DynamicEntityDataSource](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/DynamicEntityDataSource-class.html)
+* [DynamicEntityLayer](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/DynamicEntityLayer-class.html)
+* [DynamicEntityObservation](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/DynamicEntityObservation-class.html)
+* [DynamicEntityQueryParameters](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/DynamicEntityQueryParameters-class.html)
+* [DynamicEntityQueryResult](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/DynamicEntityQueryResult-class.html)
 
 ## About the data
 

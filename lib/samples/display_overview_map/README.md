@@ -21,7 +21,7 @@ Pan or zoom across the map view to browse through the tourist attractions featur
 
 ## Relevant API
 
-* ArcGISMapView
+* [ArcGISMapView](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISMapView-class.html)
 * OverviewMap
 
 ## About the data

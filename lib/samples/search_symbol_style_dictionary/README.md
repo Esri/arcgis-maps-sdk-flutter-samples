@@ -27,10 +27,10 @@ To search for certain symbols, enter text into one or more search boxes and tap 
 
 ## Relevant API
 
-* ArcGISSymbol
-* DictionarySymbolStyle
-* SymbolStyleSearchParameters
-* SymbolStyleSearchResult
+* [ArcGISSymbol](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISSymbol-class.html)
+* [DictionarySymbolStyle](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/DictionarySymbolStyle-class.html)
+* [SymbolStyleSearchParameters](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/SymbolStyleSearchParameters-class.html)
+* [SymbolStyleSearchResult](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/SymbolStyleSearchResult-class.html)
 
 ## Additional information
 

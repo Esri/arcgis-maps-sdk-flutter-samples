@@ -20,9 +20,9 @@ Zoom in and out of the map. The zoom extents of the map are limited between the 
 
 ## Relevant API
 
-* ArcGISMap
-* ArcGISMapView
-* Basemap
+* [ArcGISMap](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISMap-class.html)
+* [ArcGISMapView](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISMapView-class.html)
+* [Basemap](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/Basemap-class.html)
 * ViewPoint
 
 ## Tags

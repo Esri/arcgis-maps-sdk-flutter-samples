@@ -25,8 +25,8 @@ When the sample loads, it will automatically display the map containing dimensio
 
 ## Relevant API
 
-* DimensionLayer
-* MobileMapPackage
+* [DimensionLayer](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/DimensionLayer-class.html)
+* [MobileMapPackage](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/MobileMapPackage-class.html)
 
 ## About the data
 

@@ -31,13 +31,13 @@ Use the buttons in the settings view to undo or redo changes made to the geometr
 
 ## Relevant API
 
-* Geometry
-* GeometryEditor
-* GeometryEditor.onInteractionPreviewChanged
-* GeometryEditorInteractionPreview
-* GeometryEditorInteractionType
-* Graphic
-* GraphicsOverlay
+* [Geometry](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/Geometry-class.html)
+* [GeometryEditor](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/GeometryEditor-class.html)
+* [GeometryEditor.onInteractionPreviewChanged](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/GeometryEditor/onInteractionPreviewChanged.html)
+* [GeometryEditorInteractionPreview](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/GeometryEditorInteractionPreview-class.html)
+* [GeometryEditorInteractionType](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/GeometryEditorInteractionType.html)
+* [Graphic](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/Graphic-class.html)
+* [GraphicsOverlay](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/GraphicsOverlay-class.html)
 
 ## Additional information
 

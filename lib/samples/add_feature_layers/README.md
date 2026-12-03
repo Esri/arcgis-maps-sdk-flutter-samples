@@ -38,12 +38,12 @@ Tap the button on the toolbar to add feature layers, from different sources, to 
 
 ## Relevant API
 
-* FeatureLayer
-* Geodatabase
-* GeoPackage
-* Portal
-* ServiceFeatureTable
-* ShapefileFeatureTable
+* [FeatureLayer](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/FeatureLayer-class.html)
+* [Geodatabase](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/Geodatabase-class.html)
+* [GeoPackage](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/GeoPackage-class.html)
+* [Portal](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/Portal-class.html)
+* [ServiceFeatureTable](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ServiceFeatureTable-class.html)
+* [ShapefileFeatureTable](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ShapefileFeatureTable-class.html)
 
 ## About the data
 

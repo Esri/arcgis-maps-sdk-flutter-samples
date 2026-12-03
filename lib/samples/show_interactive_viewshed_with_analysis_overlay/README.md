@@ -27,15 +27,15 @@ The sample loads with a viewshed analysis initialized from an elevation raster c
 
 ## Relevant API
 
-* AnalysisOverlay
-* Colormap
-* ColormapRenderer
-* ContinuousField
-* ContinuousFieldFunction
-* ContinuousFieldSupplier
-* FieldAnalysis
-* ViewshedFunction
-* ViewshedParameters
+* [AnalysisOverlay](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/AnalysisOverlay-class.html)
+* [Colormap](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/Colormap-class.html)
+* [ColormapRenderer](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ColormapRenderer-class.html)
+* [ContinuousField](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ContinuousField-class.html)
+* [ContinuousFieldFunction](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ContinuousFieldFunction-class.html)
+* [ContinuousFieldSupplier](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ContinuousFieldSupplier-class.html)
+* [FieldAnalysis](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/FieldAnalysis-class.html)
+* [ViewshedFunction](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ViewshedFunction-class.html)
+* [ViewshedParameters](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ViewshedParameters-class.html)
 
 ## About the data
 

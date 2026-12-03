@@ -21,8 +21,8 @@ Choose a unit system for the measurement. Tap and hold on a location in the scen
 
 ## Relevant API
 
-* AnalysisOverlay
-* ExploratoryLocationDistanceMeasurement
+* [AnalysisOverlay](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/AnalysisOverlay-class.html)
+* [ExploratoryLocationDistanceMeasurement](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ExploratoryLocationDistanceMeasurement-class.html)
 
 ## Additional information
 

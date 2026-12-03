@@ -25,9 +25,9 @@ When the rasters are loaded, choose from a list of preset mosaic rules to apply 
 
 ## Relevant API
 
-* ImageServiceRaster
-* MosaicMethod
-* MosaicRule
+* [ImageServiceRaster](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ImageServiceRaster-class.html)
+* [MosaicMethod](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/MosaicMethod.html)
+* [MosaicRule](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/MosaicRule-class.html)
 
 ## About the data
 

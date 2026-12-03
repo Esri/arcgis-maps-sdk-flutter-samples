@@ -21,9 +21,9 @@ Tap on the "Reset" button to restore the original state.
 
 ## Relevant API
 
-* GeometryEngine.cut
-* Polygon
-* Polyline
+* [GeometryEngine.cut](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/GeometryEngine/cut.html)
+* [Polygon](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/Polygon-class.html)
+* [Polyline](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/Polyline-class.html)
 
 ## Tags
 

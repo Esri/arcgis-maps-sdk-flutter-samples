@@ -21,9 +21,9 @@ When the sample loads, you'll see hurricane tracks visualized in red and blue. T
 
 ## Relevant API
 
-* ArcGISMapViewController
-* FeatureLayer
-* TimeExtent
+* [ArcGISMapViewController](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISMapViewController-class.html)
+* [FeatureLayer](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/FeatureLayer-class.html)
+* [TimeExtent](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/TimeExtent-class.html)
 
 ## About the data
 

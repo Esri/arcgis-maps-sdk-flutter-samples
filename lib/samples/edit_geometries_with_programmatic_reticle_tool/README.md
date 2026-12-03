@@ -51,12 +51,12 @@ Use the buttons in the settings view to undo or redo changes made to the geometr
 
 ## Relevant API
 
-* ArcGISMapView
-* Geometry
-* GeometryEditor
-* Graphic
-* GraphicsOverlay
-* ProgrammaticReticleTool
+* [ArcGISMapView](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISMapView-class.html)
+* [Geometry](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/Geometry-class.html)
+* [GeometryEditor](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/GeometryEditor-class.html)
+* [Graphic](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/Graphic-class.html)
+* [GraphicsOverlay](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/GraphicsOverlay-class.html)
+* [ProgrammaticReticleTool](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ProgrammaticReticleTool-class.html)
 
 ## Additional information
 

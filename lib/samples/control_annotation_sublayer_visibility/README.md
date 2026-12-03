@@ -33,9 +33,9 @@ Use the switches to manually set "Open" and "Closed" annotation sublayers visibi
 
 ## Relevant API
 
-* AnnotationLayer
-* AnnotationSublayer
-* LayerContent
+* [AnnotationLayer](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/AnnotationLayer-class.html)
+* [AnnotationSublayer](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/AnnotationSublayer-class.html)
+* [LayerContent](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/LayerContent-class.html)
 
 ## Offline data
 

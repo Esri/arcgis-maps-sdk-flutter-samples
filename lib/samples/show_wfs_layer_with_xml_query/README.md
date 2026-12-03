@@ -20,10 +20,10 @@ Run the sample and view the data loaded from the WFS feature table.
 
 ## Relevant API
 
-* FeatureLayer
-* WfsFeatureTable
-* WfsFeatureTable.axisOrder
-* WfsFeatureTable.populateFromServiceWithXml
+* [FeatureLayer](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/FeatureLayer-class.html)
+* [WfsFeatureTable](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/WfsFeatureTable-class.html)
+* [WfsFeatureTable.axisOrder](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/WfsFeatureTable/axisOrder.html)
+* [WfsFeatureTable.populateFromServiceWithXml](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/WfsFeatureTable/populateFromServiceWithXml.html)
 
 ## About the data
 

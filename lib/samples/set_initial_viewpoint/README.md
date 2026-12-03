@@ -21,10 +21,10 @@ When the sample loads, note the map is opened at the initial view point that is 
 
 ## Relevant API
 
-* ArcGISMap
-* ArcGISMapView
-* Envelope
-* Viewpoint
+* [ArcGISMap](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISMap-class.html)
+* [ArcGISMapView](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISMapView-class.html)
+* [Envelope](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/Envelope-class.html)
+* [Viewpoint](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/Viewpoint-class.html)
 
 ## Tags
 

@@ -31,16 +31,16 @@ When opened, the sample displays an electronic navigational chart. Tap on the ma
 
 ## Relevant API
 
-* EncCell
-* EncDataset
-* EncDisplaySettings
-* EncEnvironmentSettings
-* EncExchangeSet
-* EncLayer
-* EncMarinerSettings
-* EncTextGroupVisibilitySettings
-* EncViewingGroupSettings
-* IdentifyLayerResult
+* [EncCell](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/EncCell-class.html)
+* [EncDataset](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/EncDataset-class.html)
+* [EncDisplaySettings](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/EncDisplaySettings-class.html)
+* [EncEnvironmentSettings](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/EncEnvironmentSettings-class.html)
+* [EncExchangeSet](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/EncExchangeSet-class.html)
+* [EncLayer](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/EncLayer-class.html)
+* [EncMarinerSettings](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/EncMarinerSettings-class.html)
+* [EncTextGroupVisibilitySettings](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/EncTextGroupVisibilitySettings-class.html)
+* [EncViewingGroupSettings](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/EncViewingGroupSettings-class.html)
+* [IdentifyLayerResult](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/IdentifyLayerResult-class.html)
 
 ## Offline data
 

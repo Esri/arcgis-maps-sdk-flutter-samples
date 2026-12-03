@@ -32,16 +32,16 @@ Tap the Switch button in the bottom right corner to switch back and forth betwee
 
 ## Relevant API
 
-* FeatureLayer
-* ServiceFeatureTable
-* ServiceGeodatabase
-* ServiceGeodatabase.applyEdits
-* ServiceGeodatabase.createVersion
-* ServiceGeodatabase.switchVersion
-* ServiceGeodatabase.undoLocalEdits
-* ServiceVersionInfo
-* ServiceVersionParameters
-* VersionAccess
+* [FeatureLayer](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/FeatureLayer-class.html)
+* [ServiceFeatureTable](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ServiceFeatureTable-class.html)
+* [ServiceGeodatabase](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ServiceGeodatabase-class.html)
+* [ServiceGeodatabase.applyEdits](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ServiceGeodatabase/applyEdits.html)
+* [ServiceGeodatabase.createVersion](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ServiceGeodatabase/createVersion.html)
+* [ServiceGeodatabase.switchVersion](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ServiceGeodatabase/switchVersion.html)
+* [ServiceGeodatabase.undoLocalEdits](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ServiceGeodatabase/undoLocalEdits.html)
+* [ServiceVersionInfo](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ServiceVersionInfo-class.html)
+* [ServiceVersionParameters](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ServiceVersionParameters-class.html)
+* [VersionAccess](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/VersionAccess.html)
 
 ## About the data
 

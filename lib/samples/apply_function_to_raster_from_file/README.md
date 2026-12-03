@@ -21,9 +21,9 @@ Load the sample to see a raster function applied to a raster.
 
 ## Relevant API
 
-* Raster
-* RasterFunction
-* RasterLayer
+* [Raster](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/Raster-class.html)
+* [RasterFunction](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/RasterFunction-class.html)
+* [RasterLayer](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/RasterLayer-class.html)
 
 ## Offline data
 

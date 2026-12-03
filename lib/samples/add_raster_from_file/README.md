@@ -20,8 +20,8 @@ When the sample starts, a raster will be loaded from a file and displayed in the
 
 ## Relevant API
 
-* Raster
-* RasterLayer
+* [Raster](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/Raster-class.html)
+* [RasterLayer](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/RasterLayer-class.html)
 
 ## Additional information
 

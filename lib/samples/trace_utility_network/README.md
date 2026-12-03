@@ -33,22 +33,22 @@ Tap on one or more features while 'Add starting locations' or 'Add barriers' is 
 
 ## Relevant API
 
-* GeometryEngine.fractionAlong
-* ServiceGeodatabase
-* UtilityAssetType
-* UtilityDomainNetwork
-* UtilityElement
-* UtilityElementTraceResult
-* UtilityNetwork
-* UtilityNetworkDefinition
-* UtilityNetworkSource
-* UtilityTerminal
-* UtilityTier
-* UtilityTraceConfiguration
-* UtilityTraceParameters
-* UtilityTraceResult
-* UtilityTraceType
-* UtilityTraversability
+* [GeometryEngine.fractionAlong](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/GeometryEngine/fractionAlong.html)
+* [ServiceGeodatabase](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ServiceGeodatabase-class.html)
+* [UtilityAssetType](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/UtilityAssetType-class.html)
+* [UtilityDomainNetwork](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/UtilityDomainNetwork-class.html)
+* [UtilityElement](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/UtilityElement-class.html)
+* [UtilityElementTraceResult](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/UtilityElementTraceResult-class.html)
+* [UtilityNetwork](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/UtilityNetwork-class.html)
+* [UtilityNetworkDefinition](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/UtilityNetworkDefinition-class.html)
+* [UtilityNetworkSource](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/UtilityNetworkSource-class.html)
+* [UtilityTerminal](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/UtilityTerminal-class.html)
+* [UtilityTier](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/UtilityTier-class.html)
+* [UtilityTraceConfiguration](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/UtilityTraceConfiguration-class.html)
+* [UtilityTraceParameters](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/UtilityTraceParameters-class.html)
+* [UtilityTraceResult](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/UtilityTraceResult-class.html)
+* [UtilityTraceType](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/UtilityTraceType.html)
+* [UtilityTraversability](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/UtilityTraversability-class.html)
 
 ## About the data
 

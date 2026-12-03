@@ -24,12 +24,12 @@ When launched, this sample displays a `FeatureCollectionLayer` with a `ArcGISPoi
 
 ## Relevant API
 
-* Feature
-* FeatureCollection
-* FeatureCollectionLayer
-* FeatureCollectionTable
-* Field
-* SimpleRenderer
+* [Feature](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/Feature-class.html)
+* [FeatureCollection](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/FeatureCollection-class.html)
+* [FeatureCollectionLayer](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/FeatureCollectionLayer-class.html)
+* [FeatureCollectionTable](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/FeatureCollectionTable-class.html)
+* [Field](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/Field-class.html)
+* [SimpleRenderer](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/SimpleRenderer-class.html)
 
 ## Tags
 

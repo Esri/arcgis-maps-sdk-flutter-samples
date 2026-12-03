@@ -21,8 +21,8 @@ Tap the "Settings" button to load the settings dialog. Use the drop-down menu to
 
 ## Relevant API
 
-* ArcGISMap
-* FeatureLayer
+* [ArcGISMap](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISMap-class.html)
+* [FeatureLayer](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/FeatureLayer-class.html)
 
 ## Additional information
 

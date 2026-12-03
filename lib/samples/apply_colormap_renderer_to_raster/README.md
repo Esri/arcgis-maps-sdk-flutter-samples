@@ -21,9 +21,9 @@ Pan and zoom to explore the effect of the colormap applied to the raster.
 
 ## Relevant API
 
-* ColormapRenderer
-* Raster
-* RasterLayer
+* [ColormapRenderer](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ColormapRenderer-class.html)
+* [Raster](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/Raster-class.html)
+* [RasterLayer](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/RasterLayer-class.html)
 
 ## Offline data
 

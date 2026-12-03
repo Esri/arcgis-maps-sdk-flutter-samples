@@ -27,15 +27,15 @@ Select an icon or color from the New Point, New Line, or New Area menus to start
 
 ## Relevant API
 
-* GeometryEditor
-* GeometryEngine
-* KmlDataset
-* KmlDocument
-* KmlGeometry
-* KmlLayer
-* KmlNode
-* KmlPlacemark
-* KmlStyle
+* [GeometryEditor](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/GeometryEditor-class.html)
+* [GeometryEngine](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/GeometryEngine-class.html)
+* [KmlDataset](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/KmlDataset-class.html)
+* [KmlDocument](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/KmlDocument-class.html)
+* [KmlGeometry](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/KmlGeometry-class.html)
+* [KmlLayer](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/KmlLayer-class.html)
+* [KmlNode](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/KmlNode-class.html)
+* [KmlPlacemark](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/KmlPlacemark-class.html)
+* [KmlStyle](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/KmlStyle-class.html)
 
 ## Tags
 

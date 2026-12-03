@@ -20,9 +20,9 @@ The sample will load the KML file automatically. The data shown should refresh a
 
 ## Relevant API
 
-* KmlDataset
-* KmlDataset.onNetworkLinkMessageReceived
-* KmlLayer
+* [KmlDataset](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/KmlDataset-class.html)
+* [KmlDataset.onNetworkLinkMessageReceived](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/KmlDataset/onNetworkLinkMessageReceived.html)
+* [KmlLayer](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/KmlLayer-class.html)
 
 ## About the data
 

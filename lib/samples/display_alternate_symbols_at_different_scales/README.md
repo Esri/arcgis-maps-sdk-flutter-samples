@@ -34,13 +34,13 @@ Zoom in and out of the map to see alternate symbols at each scale. The symbology
 ## Relevant API
 
 * ArcGISMapViewController.onViewpointChanged
-* FeatureLayer
-* MultilayerPointSymbol
-* ServiceFeatureTable
-* SimpleMarkerSymbol
-* SymbolReferenceProperties
-* UniqueValue
-* UniqueValueRenderer
+* [FeatureLayer](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/FeatureLayer-class.html)
+* [MultilayerPointSymbol](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/MultilayerPointSymbol-class.html)
+* [ServiceFeatureTable](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ServiceFeatureTable-class.html)
+* [SimpleMarkerSymbol](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/SimpleMarkerSymbol-class.html)
+* [SymbolReferenceProperties](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/SymbolReferenceProperties-class.html)
+* [UniqueValue](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/UniqueValue-class.html)
+* [UniqueValueRenderer](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/UniqueValueRenderer-class.html)
 
 ## About the data
 

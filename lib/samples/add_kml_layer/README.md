@@ -21,8 +21,8 @@ Use the drop-down menu to select a source. A KML file from that source will be l
 
 ## Relevant API
 
-* KmlDataset
-* KmlLayer
+* [KmlDataset](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/KmlDataset-class.html)
+* [KmlLayer](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/KmlLayer-class.html)
 
 ## Offline data
 

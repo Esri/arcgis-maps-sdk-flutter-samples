@@ -20,8 +20,8 @@ When loaded, the sample will display a scene with an `Ogc3DTilesLayer`. Pan arou
 
 ## Relevant API
 
-* ArcGISSceneView
-* Ogc3DTilesLayer
+* [ArcGISSceneView](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISSceneView-class.html)
+* [Ogc3DTilesLayer](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/Ogc3DTilesLayer-class.html)
 
 ## About the data
 

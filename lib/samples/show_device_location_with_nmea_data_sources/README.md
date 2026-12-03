@@ -23,10 +23,10 @@ Tap the "Start" button to start a simulated NMEA data provider and the `NmeaLoca
 
 ## Relevant API
 
-* ArcGISLocation
-* LocationDisplay
-* NmeaLocationDataSource
-* NmeaSatelliteInfo
+* [ArcGISLocation](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISLocation-class.html)
+* [LocationDisplay](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/LocationDisplay-class.html)
+* [NmeaLocationDataSource](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/NmeaLocationDataSource-class.html)
+* [NmeaSatelliteInfo](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/NmeaSatelliteInfo-class.html)
 
 ## About the data
 

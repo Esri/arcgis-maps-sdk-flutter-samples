@@ -23,13 +23,13 @@ Tap on the `Change Grid` button in the toolbar to open a settings view. You can 
 
 ## Relevant API
 
-* ArcGISMapView
-* ArcGISSceneView
-* Grid
-* LatitudeLongitudeGrid
+* [ArcGISMapView](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISMapView-class.html)
+* [ArcGISSceneView](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISSceneView-class.html)
+* [Grid](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/Grid-class.html)
+* [LatitudeLongitudeGrid](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/LatitudeLongitudeGrid-class.html)
 * MGRSGrid
-* SimpleLineSymbol
-* TextSymbol
+* [SimpleLineSymbol](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/SimpleLineSymbol-class.html)
+* [TextSymbol](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/TextSymbol-class.html)
 * USNGGrid
 * UTMGrid
 

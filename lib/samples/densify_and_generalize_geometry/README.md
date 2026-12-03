@@ -22,13 +22,13 @@ Tap the 'Geometry Settings' button to open the settings panel. Use the sliders t
 
 ## Relevant API
 
-* ArcGISPoint
-* GeometryEngine
-* Multipoint
-* MutablePointCollection
-* Polyline
-* SimpleLineSymbol
-* SpatialReference
+* [ArcGISPoint](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISPoint-class.html)
+* [GeometryEngine](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/GeometryEngine-class.html)
+* [Multipoint](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/Multipoint-class.html)
+* [MutablePointCollection](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/MutablePointCollection-class.html)
+* [Polyline](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/Polyline-class.html)
+* [SimpleLineSymbol](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/SimpleLineSymbol-class.html)
+* [SpatialReference](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/SpatialReference-class.html)
 
 ## Tags
 

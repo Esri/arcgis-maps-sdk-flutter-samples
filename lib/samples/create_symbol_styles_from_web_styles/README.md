@@ -24,11 +24,11 @@ The sample displays a map with a set of symbols that represent the categories of
 
 ## Relevant API
 
-* ArcGISSymbol
-* FeatureLayer
-* SymbolStyle
-* UniqueValue
-* UniqueValueRenderer
+* [ArcGISSymbol](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISSymbol-class.html)
+* [FeatureLayer](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/FeatureLayer-class.html)
+* [SymbolStyle](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/SymbolStyle-class.html)
+* [UniqueValue](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/UniqueValue-class.html)
+* [UniqueValueRenderer](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/UniqueValueRenderer-class.html)
 
 ## About the data
 

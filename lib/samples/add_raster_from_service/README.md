@@ -20,8 +20,8 @@ Simply launch the sample to see a raster from an image service being used on a m
 
 ## Relevant API
 
-* ImageServiceRaster
-* RasterLayer
+* [ImageServiceRaster](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ImageServiceRaster-class.html)
+* [RasterLayer](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/RasterLayer-class.html)
 
 ## About the data
 

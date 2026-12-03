@@ -19,13 +19,13 @@ Tap on the map to add points. Tap the "Settings" button to adjust the buffer rad
 
 ## Relevant API
 
-* ArcGISMap
-* ArcGISMapImageLayer
-* ArcGISMapView
-* GeometryEngine.bufferCollection
-* GeometryEngine.project
-* GraphicsOverlay
-* SpatialReference
+* [ArcGISMap](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISMap-class.html)
+* [ArcGISMapImageLayer](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISMapImageLayer-class.html)
+* [ArcGISMapView](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISMapView-class.html)
+* [GeometryEngine.bufferCollection](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/GeometryEngine/bufferCollection.html)
+* [GeometryEngine.project](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/GeometryEngine/project.html)
+* [GraphicsOverlay](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/GraphicsOverlay-class.html)
+* [SpatialReference](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/SpatialReference-class.html)
 
 ## Additional information
 

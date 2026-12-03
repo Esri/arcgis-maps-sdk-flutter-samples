@@ -28,11 +28,11 @@ to see the viewpoint changed using that method.
 
 ## Relevant API
 
-* ArcGISMap
-* ArcGISMapView
-* ArcGISPoint
-* Geometry
-* Viewpoint
+* [ArcGISMap](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISMap-class.html)
+* [ArcGISMapView](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISMapView-class.html)
+* [ArcGISPoint](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISPoint-class.html)
+* [Geometry](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/Geometry-class.html)
+* [Viewpoint](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/Viewpoint-class.html)
 
 ## Additional information
 

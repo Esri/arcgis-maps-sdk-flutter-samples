@@ -31,13 +31,13 @@ Configure the map view:
 
 ## Relevant API
 
-* CustomDynamicEntityDataProvider
-* CustomDynamicEntityDataSource
-* DynamicEntity
-* DynamicEntityDataSource
-* DynamicEntityLayer
-* LabelDefinition
-* TrackDisplayProperties
+* [CustomDynamicEntityDataProvider](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/CustomDynamicEntityDataProvider-class.html)
+* [CustomDynamicEntityDataSource](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/CustomDynamicEntityDataSource-class.html)
+* [DynamicEntity](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/DynamicEntity-class.html)
+* [DynamicEntityDataSource](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/DynamicEntityDataSource-class.html)
+* [DynamicEntityLayer](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/DynamicEntityLayer-class.html)
+* [LabelDefinition](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/LabelDefinition-class.html)
+* [TrackDisplayProperties](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/TrackDisplayProperties-class.html)
 
 ## About the data
 

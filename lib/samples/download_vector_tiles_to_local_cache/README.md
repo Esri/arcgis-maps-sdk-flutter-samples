@@ -23,13 +23,13 @@ When the vector tiled layer loads, zoom in to the extent you want to export. The
 
 ## Relevant API
 
-* ArcGISVectorTiledLayer
-* ExportVectorTilesJob
-* ExportVectorTilesParameters
-* ExportVectorTilesResult
-* ExportVectorTilesTask
-* ItemResourceCache
-* VectorTileCache
+* [ArcGISVectorTiledLayer](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISVectorTiledLayer-class.html)
+* [ExportVectorTilesJob](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ExportVectorTilesJob-class.html)
+* [ExportVectorTilesParameters](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ExportVectorTilesParameters-class.html)
+* [ExportVectorTilesResult](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ExportVectorTilesResult-class.html)
+* [ExportVectorTilesTask](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ExportVectorTilesTask-class.html)
+* [ItemResourceCache](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ItemResourceCache-class.html)
+* [VectorTileCache](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/VectorTileCache-class.html)
 
 ## Additional information
 

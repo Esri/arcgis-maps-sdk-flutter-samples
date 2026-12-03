@@ -52,12 +52,12 @@ If sun lighting is active, the slider under the buttons will set the hour of the
 
 ## Relevant API
 
-* ArcGISLocalSceneView
-* ArcGISScene
-* SceneEnvironment
-* SceneLighting
-* SunLighting
-* VirtualLighting
+* [ArcGISLocalSceneView](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISLocalSceneView-class.html)
+* [ArcGISScene](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISScene-class.html)
+* [SceneEnvironment](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/SceneEnvironment-class.html)
+* [SceneLighting](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/SceneLighting-class.html)
+* [SunLighting](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/SunLighting-class.html)
+* [VirtualLighting](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/VirtualLighting-class.html)
 
 ## About the data
 
