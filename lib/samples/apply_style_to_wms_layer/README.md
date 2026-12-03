@@ -20,9 +20,9 @@ Once the layer loads, toggle between the first and second styles of the WMS laye
 
 ## Relevant API
 
-* WmsLayer
-* WmsLayerInfo
-* WmsSublayer
+* [WmsLayer](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/WmsLayer-class.html)
+* [WmsLayerInfo](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/WmsLayerInfo-class.html)
+* [WmsSublayer](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/WmsSublayer-class.html)
 
 ## About the data
 

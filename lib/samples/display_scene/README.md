@@ -21,8 +21,8 @@ When loaded, the sample will display a scene. Pan and zoom to explore the scene.
 
 ## Relevant API
 
-* ArcGISScene
-* ArcGISTiledElevationSource
+* [ArcGISScene](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISScene-class.html)
+* [ArcGISTiledElevationSource](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISTiledElevationSource-class.html)
 * SceneView
 
 ## Tags

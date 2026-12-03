@@ -26,11 +26,11 @@ Tap a feature on the map to open a bottom sheet displaying the number of attachm
 
 * addAttachment
 * applyEdits
-* ArcGISFeature
+* [ArcGISFeature](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISFeature-class.html)
 * deleteAttachment
-* FeatureLayer
+* [FeatureLayer](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/FeatureLayer-class.html)
 * fetchAttachments
-* ServiceFeatureTable
+* [ServiceFeatureTable](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ServiceFeatureTable-class.html)
 
 ## Additional information
 

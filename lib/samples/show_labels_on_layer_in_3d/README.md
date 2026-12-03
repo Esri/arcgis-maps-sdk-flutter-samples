@@ -24,12 +24,12 @@ Pan and zoom to explore the scene. Notice the labels showing installation dates 
 
 ## Relevant API
 
-* ArcadeLabelExpression
-* ArcGISScene
-* ArcGISSceneView
-* FeatureLayer
-* LabelDefinition
-* TextSymbol
+* [ArcadeLabelExpression](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcadeLabelExpression-class.html)
+* [ArcGISScene](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISScene-class.html)
+* [ArcGISSceneView](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISSceneView-class.html)
+* [FeatureLayer](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/FeatureLayer-class.html)
+* [LabelDefinition](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/LabelDefinition-class.html)
+* [TextSymbol](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/TextSymbol-class.html)
 
 ## About the data
 

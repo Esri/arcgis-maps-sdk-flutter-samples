@@ -30,12 +30,12 @@ Tap on a container feature to show all features inside the container. The contai
 
 ## Relevant API
 
-* SubtypeFeatureLayer
-* UtilityAssociation
-* UtilityAssociationType
-* UtilityElement
-* UtilityNetwork
-* UtilityNetworkDefinition  
+* [SubtypeFeatureLayer](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/SubtypeFeatureLayer-class.html)
+* [UtilityAssociation](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/UtilityAssociation-class.html)
+* [UtilityAssociationType](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/UtilityAssociationType.html)
+* [UtilityElement](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/UtilityElement-class.html)
+* [UtilityNetwork](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/UtilityNetwork-class.html)
+* [UtilityNetworkDefinition](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/UtilityNetworkDefinition-class.html)
 
 ## About the data
 

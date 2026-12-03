@@ -22,9 +22,9 @@ Note: there is one identify result per layer with matching features; if the feat
 ## Relevant API
 
 * ArcGISMapViewController.identifyLayers
-* IdentifyLayerResult
+* [IdentifyLayerResult](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/IdentifyLayerResult-class.html)
 * IdentifyLayerResult.layerContent.name
-* IdentifyLayerResult.sublayerResults
+* [IdentifyLayerResult.sublayerResults](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/IdentifyLayerResult/sublayerResults.html)
 
 ## Additional information
 

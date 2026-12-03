@@ -21,9 +21,9 @@ Tap anywhere on the map. A callout showing the WGS84 coordinates for the tapped 
 
 ## Relevant API
 
-* ArcGISMapView
+* [ArcGISMapView](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISMapView-class.html)
 * ArcGISMapViewController.callout
-* GeometryEngine.project
+* [GeometryEngine.project](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/GeometryEngine/project.html)
 
 ## Tags
 

@@ -25,10 +25,10 @@ Tap the "Location Settings" button to open the settings. Toggle "Show Location" 
 
 ## Relevant API
 
-* ArcGISMap
-* ArcGISMapViewController
-* LocationDisplay
-* LocationDisplay.autoPanMode
+* [ArcGISMap](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISMap-class.html)
+* [ArcGISMapViewController](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISMapViewController-class.html)
+* [LocationDisplay](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/LocationDisplay-class.html)
+* [LocationDisplay.autoPanMode](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/LocationDisplay/autoPanMode.html)
 
 ## Additional information
 

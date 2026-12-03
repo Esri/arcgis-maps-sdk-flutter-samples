@@ -23,11 +23,11 @@ Tap the "Settings" button at the bottom of the screen to show the controls to ch
 
 ## Relevant API
 
-* AnalysisOverlay
-* ArcGISSceneLayer
-* ArcGISTiledElevationSource
-* ExploratoryLocationViewshed
-* ExploratoryViewshed
+* [AnalysisOverlay](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/AnalysisOverlay-class.html)
+* [ArcGISSceneLayer](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISSceneLayer-class.html)
+* [ArcGISTiledElevationSource](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISTiledElevationSource-class.html)
+* [ExploratoryLocationViewshed](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ExploratoryLocationViewshed-class.html)
+* [ExploratoryViewshed](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ExploratoryViewshed-class.html)
 
 ## About the data
 

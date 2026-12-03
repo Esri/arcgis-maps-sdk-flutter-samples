@@ -26,13 +26,13 @@ Tap on the map to add a feature symbolizing the user's location. Tap "View table
 
 ## Relevant API
 
-* ArcGISFeature
-* FeatureLayer
-* FeatureTable
-* FieldDescription
-* Geodatabase
-* GeodatabaseFeatureTable
-* TableDescription
+* [ArcGISFeature](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISFeature-class.html)
+* [FeatureLayer](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/FeatureLayer-class.html)
+* [FeatureTable](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/FeatureTable-class.html)
+* [FieldDescription](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/FieldDescription-class.html)
+* [Geodatabase](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/Geodatabase-class.html)
+* [GeodatabaseFeatureTable](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/GeodatabaseFeatureTable-class.html)
+* [TableDescription](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/TableDescription-class.html)
 
 ## Additional information
 

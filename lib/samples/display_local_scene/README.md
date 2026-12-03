@@ -28,10 +28,10 @@ This sample displays a local scene clipped to an extent. Pan and zoom to explore
 
 ## Relevant API
 
-* ArcGISLocalSceneView
-* ArcGISScene
-* ArcGISSceneLayer
-* ArcGISTiledElevationSource
+* [ArcGISLocalSceneView](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISLocalSceneView-class.html)
+* [ArcGISScene](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISScene-class.html)
+* [ArcGISSceneLayer](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISSceneLayer-class.html)
+* [ArcGISTiledElevationSource](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISTiledElevationSource-class.html)
 
 ## About the data
 

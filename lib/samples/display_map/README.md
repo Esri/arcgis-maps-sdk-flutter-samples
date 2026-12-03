@@ -19,9 +19,9 @@ When loaded, the sample will display a map. Pan and zoom to explore the map.
 
 ## Relevant API
 
-* ArcGISMap
-* ArcGISMapView
-* BasemapStyle
+* [ArcGISMap](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISMap-class.html)
+* [ArcGISMapView](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISMapView-class.html)
+* [BasemapStyle](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/BasemapStyle.html)
 
 ## Tags
 

@@ -20,7 +20,7 @@ Interact with the MapView or SceneView by zooming or panning. The other MapView 
 
 ## Relevant API
 
-* GeoViewController
+* [GeoViewController](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/GeoViewController-class.html)
 * getCurrentViewpoint
 * MapView
 * onNavigationChanged

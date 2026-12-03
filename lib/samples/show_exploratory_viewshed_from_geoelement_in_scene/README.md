@@ -25,13 +25,13 @@ Tap to set a destination for the vehicle (a GeoElement). The vehicle will 'drive
 
 ## Relevant API
 
-* AnalysisOverlay
-* ExploratoryGeoElementViewshed
-* GeodeticDistanceResult
-* GeometryEngine.distanceGeodetic
-* GeometryEngine.moveGeodetic
-* ModelSceneSymbol
-* OrbitGeoElementCameraController
+* [AnalysisOverlay](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/AnalysisOverlay-class.html)
+* [ExploratoryGeoElementViewshed](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ExploratoryGeoElementViewshed-class.html)
+* [GeodeticDistanceResult](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/GeodeticDistanceResult-class.html)
+* [GeometryEngine.distanceGeodetic](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/GeometryEngine/distanceGeodetic.html)
+* [GeometryEngine.moveGeodetic](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/GeometryEngine/moveGeodetic.html)
+* [ModelSceneSymbol](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ModelSceneSymbol-class.html)
+* [OrbitGeoElementCameraController](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/OrbitGeoElementCameraController-class.html)
 
 ## Offline data
 

@@ -22,9 +22,9 @@ Wait for the map image layer to load. Tap the 'Change Sublayer Renderer' button 
 
 ## Relevant API
 
-* ArcGISMapImageLayer
-* ArcGISMapImageSublayer
-* ClassBreaksRenderer
+* [ArcGISMapImageLayer](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISMapImageLayer-class.html)
+* [ArcGISMapImageSublayer](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISMapImageSublayer-class.html)
+* [ClassBreaksRenderer](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ClassBreaksRenderer-class.html)
 * ClassBreaksRenderer.ClassBreak  
 
 ## About the data

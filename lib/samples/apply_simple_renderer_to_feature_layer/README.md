@@ -22,8 +22,8 @@ Use the button in the control panel to change the renderer on the feature layer.
 ## Relevant API
 
 * FeatureLayer.setRenderer
-* ServiceFeatureTable
-* SimpleRenderer
+* [ServiceFeatureTable](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ServiceFeatureTable-class.html)
+* [SimpleRenderer](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/SimpleRenderer-class.html)
 
 ## About the data
 

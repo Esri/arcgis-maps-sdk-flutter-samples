@@ -21,9 +21,9 @@ Tap the map button to show or hide the basemap gallery. Select a basemap in the 
 
 ## Relevant API
 
-* ArcGISMap
-* ArcGISMapViewController
-* Basemap
+* [ArcGISMap](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISMap-class.html)
+* [ArcGISMapViewController](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISMapViewController-class.html)
+* [Basemap](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/Basemap-class.html)
 * BasemapGallery
 * BasemapGalleryController
 

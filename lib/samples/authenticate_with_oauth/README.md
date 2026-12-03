@@ -23,8 +23,8 @@ When you run the sample, the app will load a web map which contains premium cont
 
 * Authenticator
 * OAuthConfiguration
-* Portal
-* PortalItem
+* [Portal](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/Portal-class.html)
+* [PortalItem](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/PortalItem-class.html)
 
 ## Additional information
 

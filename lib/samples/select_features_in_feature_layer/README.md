@@ -21,9 +21,9 @@ Tap on a feature in the map. All features within a given tolerance (in pixels) o
 
 ## Relevant API
 
-* Feature
-* FeatureLayer
-* ServiceFeatureTable
+* [Feature](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/Feature-class.html)
+* [FeatureLayer](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/FeatureLayer-class.html)
+* [ServiceFeatureTable](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ServiceFeatureTable-class.html)
 
 ## About the data
 

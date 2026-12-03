@@ -28,11 +28,11 @@ Pick an operation, then tap on the map to perform the operation at that location
 
 ## Relevant API
 
-* Feature
-* FeatureEditResult
-* FeatureLayer
-* ServiceFeatureTable
-* ServiceGeodatabase
+* [Feature](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/Feature-class.html)
+* [FeatureEditResult](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/FeatureEditResult-class.html)
+* [FeatureLayer](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/FeatureLayer-class.html)
+* [ServiceFeatureTable](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ServiceFeatureTable-class.html)
+* [ServiceGeodatabase](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ServiceGeodatabase-class.html)
 
 ## Additional information
 

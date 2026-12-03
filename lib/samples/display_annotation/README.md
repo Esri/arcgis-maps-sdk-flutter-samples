@@ -20,8 +20,8 @@ Pan and zoom to see names of waters and burns in a small region of Scotland.
 
 ## Relevant API
 
-* AnnotationLayer
-* FeatureLayer
+* [AnnotationLayer](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/AnnotationLayer-class.html)
+* [FeatureLayer](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/FeatureLayer-class.html)
 
 ## About the data
 
