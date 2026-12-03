@@ -21,12 +21,12 @@ Interact with the MapView or SceneView by zooming or panning. The other MapView 
 ## Relevant API
 
 * [GeoViewController](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/GeoViewController-class.html)
-* getCurrentViewpoint
-* MapView
-* onNavigationChanged
-* onViewpointChanged
-* SceneView
-* setViewpoint
+* [GeoViewController.getCurrentViewpoint](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/GeoViewController/getCurrentViewpoint.html)
+* [ArcGISMapView](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISMapView-class.html)
+* [GeoViewController.onNavigationChanged](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/GeoViewController/onNavigationChanged.html)
+* [GeoViewController.onViewpointChanged](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/GeoViewController/onViewpointChanged.html)
+* [ArcGISSceneView](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISSceneView-class.html)
+* [GeoViewController.setViewpoint](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/GeoViewController/setViewpoint.html)
 
 ## About the data
 

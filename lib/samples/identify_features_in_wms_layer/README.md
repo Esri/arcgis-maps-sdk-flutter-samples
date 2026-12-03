@@ -24,7 +24,7 @@ Tap a feature to identify it. The HTML content associated with the feature will 
 
 ## Relevant API
 
-* ArcGISMapViewController.identifyLayer
+* [GeoViewController.identifyLayer](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/GeoViewController/identifyLayer.html)
 * [IdentifyLayerResult](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/IdentifyLayerResult-class.html)
 * [IdentifyLayerResult.geoElements](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/IdentifyLayerResult/geoElements.html)
 * [WmsFeature](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/WmsFeature-class.html)

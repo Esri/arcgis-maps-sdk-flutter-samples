@@ -24,7 +24,7 @@ Tap and hold on the map to show a magnifier, then drag across the map to move th
 * [ArcGISMapView](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISMapView-class.html)
 * [ArcGISMapViewController](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISMapViewController-class.html)
 * [ArcGISMapViewController.allowMagnifierToPanMap](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISMapViewController/allowMagnifierToPanMap.html)
-* ArcGISMapViewController.magnifiedEnabled
+* [ArcGISMapViewController.magnifierEnabled](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISMapViewController/magnifierEnabled.html)
 
 ## Tags
 

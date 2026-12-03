@@ -27,7 +27,7 @@ The feature count value shows the current number of features in the current map 
 
 ## Relevant API
 
-* DefinitionExpression
+* [FeatureLayer.definitionExpression](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/FeatureLayer/definitionExpression.html)
 * [FeatureLayer](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/FeatureLayer-class.html)
 * [ServiceFeatureTable](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ServiceFeatureTable-class.html)
 
