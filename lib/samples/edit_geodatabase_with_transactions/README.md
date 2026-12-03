@@ -25,7 +25,7 @@ Tap on the map to add multiple types of features. To apply edits directly, unche
 * [Geodatabase](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/Geodatabase-class.html)
 * [Geodatabase.beginTransaction](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/Geodatabase/beginTransaction.html)
 * [Geodatabase.commitTransaction](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/Geodatabase/commitTransaction.html)
-* Geodatabase.isInTransaction
+* [Geodatabase.inTransaction](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/Geodatabase/inTransaction.html)
 * [Geodatabase.rollbackTransaction](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/Geodatabase/rollbackTransaction.html)
 
 ## Offline data

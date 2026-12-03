@@ -22,7 +22,7 @@ Pan and zoom to see features within the current map extent.
 ## Relevant API
 
 * [ArcGISMapView](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISMapView-class.html)
-* ArcGISMapViewController.onNavigationChanged
+* [GeoViewController.onNavigationChanged](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/GeoViewController/onNavigationChanged.html)
 * [FeatureLayer](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/FeatureLayer-class.html)
 * [WfsFeatureTable](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/WfsFeatureTable-class.html)
 * [WfsFeatureTable.populateFromService](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/WfsFeatureTable/populateFromService.html)

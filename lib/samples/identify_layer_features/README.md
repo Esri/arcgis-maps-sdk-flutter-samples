@@ -21,9 +21,9 @@ Note: there is one identify result per layer with matching features; if the feat
 
 ## Relevant API
 
-* ArcGISMapViewController.identifyLayers
+* [GeoViewController.identifyLayers](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/GeoViewController/identifyLayers.html)
 * [IdentifyLayerResult](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/IdentifyLayerResult-class.html)
-* IdentifyLayerResult.layerContent.name
+* [LayerContent.name](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/LayerContent/name.html)
 * [IdentifyLayerResult.sublayerResults](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/IdentifyLayerResult/sublayerResults.html)
 
 ## Additional information

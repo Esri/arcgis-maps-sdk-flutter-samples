@@ -31,7 +31,7 @@ Note: There are several types of KML features. This sample only identifies featu
 * [IdentifyLayerResult](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/IdentifyLayerResult-class.html)
 * [KmlLayer](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/KmlLayer-class.html)
 * [KmlPlacemark](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/KmlPlacemark-class.html)
-* KmlPlacemark.balloonContent
+* [KmlNode.balloonContent](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/KmlNode/balloonContent.html)
 
 ## About the data
 

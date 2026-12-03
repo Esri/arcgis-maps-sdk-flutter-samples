@@ -26,11 +26,11 @@ Adjust the heading and pitch sliders to rotate the cone.
 
 * [Graphic.attributes](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/Graphic/attributes.html)
 * [GraphicsOverlay](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/GraphicsOverlay-class.html)
-* SceneProperties
-* SceneProperties.headingExpression
-* SceneProperties.pitchExpression
+* [GraphicsOverlay.sceneProperties](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/GraphicsOverlay/sceneProperties.html)
+* [RendererSceneProperties.headingExpression](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/RendererSceneProperties/headingExpression.html)
+* [RendererSceneProperties.pitchExpression](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/RendererSceneProperties/pitchExpression.html)
 * [SimpleRenderer](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/SimpleRenderer-class.html)
-* SimpleRenderer.sceneProperties
+* [Renderer.sceneProperties](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/Renderer/sceneProperties.html)
 
 ## Tags
 

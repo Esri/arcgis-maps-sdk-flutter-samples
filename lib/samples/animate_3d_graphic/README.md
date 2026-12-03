@@ -40,7 +40,7 @@ Tap the buttons on the bottom toolbar to adjust the settings for the animation:
 * [ModelSceneSymbol](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ModelSceneSymbol-class.html)
 * [OrbitGeoElementCameraController](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/OrbitGeoElementCameraController-class.html)
 * [Renderer](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/Renderer-class.html)
-* SceneProperties
+* [GraphicsOverlay.sceneProperties](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/GraphicsOverlay/sceneProperties.html)
 * [SurfacePlacement](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/SurfacePlacement.html)
 
 ## Offline data

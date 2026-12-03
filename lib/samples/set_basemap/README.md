@@ -24,8 +24,8 @@ Tap the map button to show or hide the basemap gallery. Select a basemap in the 
 * [ArcGISMap](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISMap-class.html)
 * [ArcGISMapViewController](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISMapViewController-class.html)
 * [Basemap](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/Basemap-class.html)
-* BasemapGallery
-* BasemapGalleryController
+* [BasemapGallery](https://developers.arcgis.com/flutter/toolkit-api-reference/arcgis_maps_toolkit/BasemapGallery-class.html)
+* [BasemapGalleryController](https://developers.arcgis.com/flutter/toolkit-api-reference/arcgis_maps_toolkit/BasemapGalleryController-class.html)
 
 ## Additional information
 

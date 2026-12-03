@@ -22,7 +22,7 @@ Tap anywhere on the map. A callout showing the WGS84 coordinates for the tapped 
 ## Relevant API
 
 * [ArcGISMapView](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISMapView-class.html)
-* ArcGISMapViewController.callout
+* [CalloutExtension.callout](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/CalloutExtension/callout.html)
 * [GeometryEngine.project](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/GeometryEngine/project.html)
 
 ## Tags
