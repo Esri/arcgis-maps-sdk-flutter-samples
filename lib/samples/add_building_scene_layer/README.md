@@ -21,11 +21,11 @@ When loaded, the sample displays a scene with a Building Scene Layer. By default
 
 ## Relevant API
 
-* ArcGISLocalSceneView
-* ArcGISScene
-* ArcGISTiledElevationSource
-* BuildingSceneLayer
-* BuildingSublayer
+* [ArcGISLocalSceneView](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISLocalSceneView-class.html)
+* [ArcGISScene](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISScene-class.html)
+* [ArcGISTiledElevationSource](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISTiledElevationSource-class.html)
+* [BuildingSceneLayer](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/BuildingSceneLayer-class.html)
+* [BuildingSublayer](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/BuildingSublayer-class.html)
 
 ## Tags
 

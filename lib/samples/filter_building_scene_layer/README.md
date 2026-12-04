@@ -35,12 +35,12 @@ Once the scene is loaded, tap the "Building Filter Settings" button to view the 
 
 ## Relevant API
 
-* ArcGISLocalSceneView
-* ArcGISScene
-* BuildingComponentSublayer
-* BuildingFilter
-* BuildingFilterBlock
-* BuildingSceneLayer
+* [ArcGISLocalSceneView](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISLocalSceneView-class.html)
+* [ArcGISScene](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISScene-class.html)
+* [BuildingComponentSublayer](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/BuildingComponentSublayer-class.html)
+* [BuildingFilter](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/BuildingFilter-class.html)
+* [BuildingFilterBlock](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/BuildingFilterBlock-class.html)
+* [BuildingSceneLayer](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/BuildingSceneLayer-class.html)
 
 ## About the data
 

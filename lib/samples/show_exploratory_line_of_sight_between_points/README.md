@@ -25,9 +25,9 @@ Tap the scene to set the location of the observer. Long press to set the line-of
 
 ## Relevant API
 
-* AnalysisOverlay
-* ArcGISSceneView
-* ExploratoryLocationLineOfSight
+* [AnalysisOverlay](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/AnalysisOverlay-class.html)
+* [ArcGISSceneView](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISSceneView-class.html)
+* [ExploratoryLocationLineOfSight](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ExploratoryLocationLineOfSight-class.html)
 
 ## Tags
 

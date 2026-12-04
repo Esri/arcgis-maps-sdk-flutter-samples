@@ -33,15 +33,15 @@ Select features to make edits and then tap 'Apply' to send edits to the server.
 
 ## Relevant API
 
-* UtilityElement
-* UtilityElementTraceResult
-* UtilityNetwork
-* UtilityNetworkCapabilities
-* UtilityNetworkState
-* UtilityNetworkValidationJob
-* UtilityTraceConfiguration
-* UtilityTraceParameters
-* UtilityTraceResult
+* [UtilityElement](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/UtilityElement-class.html)
+* [UtilityElementTraceResult](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/UtilityElementTraceResult-class.html)
+* [UtilityNetwork](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/UtilityNetwork-class.html)
+* [UtilityNetworkCapabilities](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/UtilityNetworkCapabilities-class.html)
+* [UtilityNetworkState](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/UtilityNetworkState-class.html)
+* [UtilityNetworkValidationJob](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/UtilityNetworkValidationJob-class.html)
+* [UtilityTraceConfiguration](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/UtilityTraceConfiguration-class.html)
+* [UtilityTraceParameters](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/UtilityTraceParameters-class.html)
+* [UtilityTraceResult](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/UtilityTraceResult-class.html)
 
 ## About the data
 

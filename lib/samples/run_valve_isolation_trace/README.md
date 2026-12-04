@@ -37,22 +37,22 @@ Tap on one or more features to use as filter barriers or create and set the conf
 
 ## Relevant API
 
-* GeometryEngine.fractionAlong
-* ServiceGeodatabase
-* UtilityCategory
-* UtilityCategoryComparison
-* UtilityCategoryComparisonOperator
-* UtilityDomainNetwork
-* UtilityElement
-* UtilityElementTraceResult
-* UtilityNetwork
-* UtilityNetworkDefinition
-* UtilityTerminal
-* UtilityTier
-* UtilityTraceFilter
-* UtilityTraceParameters
-* UtilityTraceResult
-* UtilityTraceType
+* [GeometryEngine.fractionAlong](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/GeometryEngine/fractionAlong.html)
+* [ServiceGeodatabase](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ServiceGeodatabase-class.html)
+* [UtilityCategory](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/UtilityCategory-class.html)
+* [UtilityCategoryComparison](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/UtilityCategoryComparison-class.html)
+* [UtilityCategoryComparisonOperator](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/UtilityCategoryComparisonOperator.html)
+* [UtilityDomainNetwork](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/UtilityDomainNetwork-class.html)
+* [UtilityElement](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/UtilityElement-class.html)
+* [UtilityElementTraceResult](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/UtilityElementTraceResult-class.html)
+* [UtilityNetwork](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/UtilityNetwork-class.html)
+* [UtilityNetworkDefinition](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/UtilityNetworkDefinition-class.html)
+* [UtilityTerminal](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/UtilityTerminal-class.html)
+* [UtilityTier](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/UtilityTier-class.html)
+* [UtilityTraceFilter](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/UtilityTraceFilter-class.html)
+* [UtilityTraceParameters](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/UtilityTraceParameters-class.html)
+* [UtilityTraceResult](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/UtilityTraceResult-class.html)
+* [UtilityTraceType](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/UtilityTraceType.html)
 
 ## About the data
 

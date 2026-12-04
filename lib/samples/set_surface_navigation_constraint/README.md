@@ -20,8 +20,8 @@ The sample loads a scene with underground features. Pan and zoom to explore the 
 
 ## Relevant API
 
-* Surface
-* Surface.navigationConstraint
+* [Surface](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/Surface-class.html)
+* [Surface.navigationConstraint](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/Surface/navigationConstraint.html)
 
 ## About the data
 

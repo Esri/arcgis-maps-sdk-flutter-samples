@@ -23,10 +23,10 @@ Select a date range (between 1998-01-01 and 1998-05-31) from the dialog and tap 
 
 ## Relevant API
 
-* GeoprocessingJob
-* GeoprocessingParameters
-* GeoprocessingResult
-* GeoprocessingTask
+* [GeoprocessingJob](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/GeoprocessingJob-class.html)
+* [GeoprocessingParameters](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/GeoprocessingParameters-class.html)
+* [GeoprocessingResult](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/GeoprocessingResult-class.html)
+* [GeoprocessingTask](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/GeoprocessingTask-class.html)
 
 ## Tags
 

@@ -28,7 +28,7 @@ Tap a restaurant to show its name and WGS 84 coordinates in a callout. Tap elsew
 
 ## Relevant API
 
-* GeoViewController.useSystemTextScale
+* [GeoViewController.useSystemTextScale](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/GeoViewController/useSystemTextScale.html)
 
 ## About the data
 

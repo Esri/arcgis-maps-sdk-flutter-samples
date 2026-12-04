@@ -21,8 +21,8 @@ Legends are used to describe what each symbol on a map represents. A common form
 
 ## Relevant API
 
-* LayerContent
-* LegendInfo
+* [LayerContent](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/LayerContent-class.html)
+* [LegendInfo](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/LegendInfo-class.html)
 
 ## Tags
 

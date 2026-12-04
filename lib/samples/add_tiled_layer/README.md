@@ -21,10 +21,10 @@ Launch the app to view the "World Topographic Map" tile layer as the basemap.
 
 ## Relevant API
 
-* ArcGISMap
-* ArcGISMapViewController
-* ArcGISTiledLayer
-* Basemap
+* [ArcGISMap](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISMap-class.html)
+* [ArcGISMapViewController](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISMapViewController-class.html)
+* [ArcGISTiledLayer](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISTiledLayer-class.html)
+* [Basemap](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/Basemap-class.html)
 
 ## About the data
 

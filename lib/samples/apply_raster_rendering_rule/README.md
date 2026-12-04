@@ -23,9 +23,9 @@ Run the sample and use the drop-down menu at the bottom to select a rendering ru
 
 ## Relevant API
 
-* ImageServiceRaster
-* RasterLayer
-* RenderingRule
+* [ImageServiceRaster](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ImageServiceRaster-class.html)
+* [RasterLayer](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/RasterLayer-class.html)
+* [RenderingRule](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/RenderingRule-class.html)
 
 ## About the data
 

@@ -25,9 +25,9 @@ Tap **Contrast Options** to show or hide the basemap's reference layers. Switch 
 
 ## Relevant API
 
-* ArcGISMap
-* Basemap
-* BasemapStyle
+* [ArcGISMap](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISMap-class.html)
+* [Basemap](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/Basemap-class.html)
+* [BasemapStyle](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/BasemapStyle.html)
 
 ## About the data
 

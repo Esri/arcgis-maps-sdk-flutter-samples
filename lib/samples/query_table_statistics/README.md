@@ -21,13 +21,13 @@ Pan and zoom to define the extent for the query. In the Settings panel, use the 
 
 ## Relevant API
 
-* QueryParameters
-* ServiceFeatureTable
-* StatisticDefinition
-* StatisticRecord
-* StatisticsQueryParameters
-* StatisticsQueryResult
-* StatisticType
+* [QueryParameters](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/QueryParameters-class.html)
+* [ServiceFeatureTable](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ServiceFeatureTable-class.html)
+* [StatisticDefinition](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/StatisticDefinition-class.html)
+* [StatisticRecord](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/StatisticRecord-class.html)
+* [StatisticsQueryParameters](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/StatisticsQueryParameters-class.html)
+* [StatisticsQueryResult](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/StatisticsQueryResult-class.html)
+* [StatisticType](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/StatisticType.html)
 
 ## Tags
 

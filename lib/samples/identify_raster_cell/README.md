@@ -24,11 +24,11 @@ Tap an area of the raster to identify it and see the raw raster cell information
 
 ## Relevant API
 
-* ArcGISMapViewController.identifyLayer
-* GeoElement
-* Raster
-* RasterCell.attributes
-* RasterLayer
+* [GeoViewController.identifyLayer](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/GeoViewController/identifyLayer.html)
+* [GeoElement](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/GeoElement-class.html)
+* [Raster](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/Raster-class.html)
+* [RasterCell.attributes](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/RasterCell/attributes.html)
+* [RasterLayer](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/RasterLayer-class.html)
 
 ## About the data
 

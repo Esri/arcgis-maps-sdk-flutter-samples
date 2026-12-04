@@ -23,9 +23,9 @@ Use the FloorFilter widget to browse different floor levels in the facility. Onl
 
 ## Relevant API
 
-* FloorFilter
-* FloorFilterController
-* FloorManager
+* [FloorFilter](https://developers.arcgis.com/flutter/toolkit-api-reference/arcgis_maps_toolkit/FloorFilter-class.html)
+* [FloorFilterController](https://developers.arcgis.com/flutter/toolkit-api-reference/arcgis_maps_toolkit/FloorFilterController-class.html)
+* [FloorManager](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/FloorManager-class.html)
 
 ## About the data
 

@@ -23,12 +23,12 @@ Tap the button to switch between using population density and total population f
 
 ## Relevant API
 
-* ExtrusionExpression
-* ExtrusionMode
-* FeatureLayer
-* SceneProperties
-* ServiceFeatureTable
-* SimpleRenderer
+* [RendererSceneProperties.extrusionExpression](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/RendererSceneProperties/extrusionExpression.html)
+* [ExtrusionMode](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ExtrusionMode.html)
+* [FeatureLayer](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/FeatureLayer-class.html)
+* [FeatureLayer.sceneProperties](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/FeatureLayer/sceneProperties.html)
+* [ServiceFeatureTable](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ServiceFeatureTable-class.html)
+* [SimpleRenderer](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/SimpleRenderer-class.html)
 
 ## Tags
 

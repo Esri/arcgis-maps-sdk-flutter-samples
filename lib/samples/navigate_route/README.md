@@ -28,17 +28,16 @@ Tap 'Start Routing' to simulate traveling and to receive directions from a prese
 
 ## Relevant API
 
-* DestinationStatus
-* DirectionManeuver
-* Location
-* LocationDataSource
-* ReroutingStrategy
-* Route
-* RouteParameters
-* RouteTask
-* RouteTracker
-* Stop
-* VoiceGuidance
+* [DestinationStatus](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/DestinationStatus.html)
+* [DirectionManeuver](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/DirectionManeuver-class.html)
+* [LocationDisplay](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/LocationDisplay-class.html)
+* [LocationDataSource](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/LocationDataSource-class.html)
+* [ReroutingStrategy](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ReroutingStrategy.html)
+* [RouteParameters](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/RouteParameters-class.html)
+* [RouteTask](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/RouteTask-class.html)
+* [RouteTracker](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/RouteTracker-class.html)
+* [Stop](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/Stop-class.html)
+* [VoiceGuidance](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/VoiceGuidance-class.html)
 
 ## About the data
 

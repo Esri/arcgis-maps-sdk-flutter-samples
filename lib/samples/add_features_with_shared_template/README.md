@@ -23,14 +23,14 @@ Open the shared template picker and select a template. Tap on the map to place t
 
 ## Relevant API
 
-* FeatureLayer
-* GeometryConstructionToolType
-* GeometryEditor
-* ServiceFeatureTable
-* ServiceGeodatabase
-* SharedTemplate
-* SharedTemplateFeatureCreationSet
-* SharedTemplateSource
+* [FeatureLayer](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/FeatureLayer-class.html)
+* [GeometryConstructionToolType](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/GeometryConstructionToolType.html)
+* [GeometryEditor](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/GeometryEditor-class.html)
+* [ServiceFeatureTable](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ServiceFeatureTable-class.html)
+* [ServiceGeodatabase](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ServiceGeodatabase-class.html)
+* [SharedTemplate](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/SharedTemplate-class.html)
+* [SharedTemplateFeatureCreationSet](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/SharedTemplateFeatureCreationSet-class.html)
+* [SharedTemplateSource](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/SharedTemplateSource-class.html)
 
 ## About the data
 

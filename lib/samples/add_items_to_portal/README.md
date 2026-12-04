@@ -25,10 +25,10 @@ Portals allow you to share and publish data with others. This sample creates a C
 
 ## Relevant API
 
-* Portal
-* PortalItem
-* PortalUser.addPortalItem
-* PortalUser.deletePortalItem
+* [Portal](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/Portal-class.html)
+* [PortalItem](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/PortalItem-class.html)
+* [PortalUser.addPortalItem](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/PortalUser/addPortalItem.html)
+* [PortalUser.deletePortalItem](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/PortalUser/deletePortalItem.html)
 
 ## Tags
 
