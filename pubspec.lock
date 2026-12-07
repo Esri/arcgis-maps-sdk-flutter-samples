@@ -36,19 +36,17 @@ packages:
   arcgis_maps:
     dependency: "direct main"
     description:
-      name: arcgis_maps
-      sha256: "1a2d94deb52272a8a7a6d3d9e821d907bef66460b1e03610a0323c5d1ef13e48"
-      url: "https://runtime-artifactory.esri.com/artifactory/api/pub/flutter/"
-    source: hosted
-    version: "300.3.0+5170"
+      path: "../flutter/arcgis_maps"
+      relative: true
+    source: path
+    version: "0.0.0+0"
   arcgis_maps_toolkit:
     dependency: "direct main"
     description:
-      name: arcgis_maps_toolkit
-      sha256: f9ec05416bc05b4d0aa7d1a8c53fbcb1c71c1288dc99b6d8924385cdc8539cac
-      url: "https://runtime-artifactory.esri.com/artifactory/api/pub/flutter/"
-    source: hosted
-    version: "300.3.0+5170"
+      path: "../arcgis-maps-sdk-flutter-toolkit"
+      relative: true
+    source: path
+    version: "0.0.0+0"
   archive:
     dependency: "direct main"
     description:
