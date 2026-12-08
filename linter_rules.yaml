@@ -69,6 +69,7 @@ linter:
     exhaustive_cases: true
     file_names: true
     flutter_style_todos: true
+    future_sync_value: true
     hash_and_equals: true
     implicit_call_tearoffs: true
     implementation_imports: true
@@ -193,6 +194,7 @@ linter:
     unnecessary_to_list_in_spreads: true
     unnecessary_underscores: true
     unreachable_from_main: true
+    unnecessary_this_alias: true
     unnecessary_unawaited: true
     unrelated_type_equality_checks: true
     use_build_context_synchronously: true
