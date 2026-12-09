@@ -16,7 +16,8 @@ Examples (use the virtual environment's Python):
 
 Android requires adb; iOS Simulator requires Xcode's xcrun. Launch the desired
 sample and wait for rendering before capturing. Automatic cropping is a
-best-effort flat-color bar detector; review its reported margins and the result.
+best-effort flat-color bar and home-indicator detector; review its reported
+margins and the result.
 Use --crop for transparent bars or content with a similar background.
 
 License erasure is opt-in and approximates, rather than recovers, covered map
@@ -139,15 +140,50 @@ def flat_band(image, reverse=False):
     return index if index >= minimum else 0
 
 
+def home_indicator_margin(image):
+    """Find an isolated home indicator without trimming a shared controls panel."""
+    import cv2
+    import numpy as np
+
+    height, width = image.shape[:2]
+    start = int(height * 0.94)
+    background = np.median(image[-1], axis=0)
+    difference = np.max(np.abs(image[start:].astype(float) - background), axis=2)
+    count, _, stats, _ = cv2.connectedComponentsWithStats(
+        (difference > 40).astype(np.uint8)
+    )
+    for x, y, bar_width, bar_height, area in stats[1:count]:
+        gap = height - (start + y + bar_height)
+        if not (
+            0.2 * width <= bar_width <= 0.45 * width
+            and max(2, 0.002 * height) <= bar_height <= 0.012 * height
+            and abs(x + bar_width / 2 - width / 2) <= width * 0.02
+            and 0.004 * height <= gap <= 0.025 * height
+            and area >= bar_width * bar_height * 0.75
+        ):
+            continue
+        # Trim symmetric padding only when it contains no controls or attribution.
+        boundary = start + y - gap
+        if boundary < start:
+            continue
+        surrounding = difference[boundary - start:] > 18
+        bar_top = start + y - boundary
+        surrounding[bar_top : bar_top + bar_height, x : x + bar_width] = False
+        if not surrounding.any():
+            return height - boundary
+    return 0
+
+
 def detect_crop(image):
-    """Return top/right/bottom/left margins for solid-colored system/app bars."""
+    """Return margins for system/app bars, including an isolated home indicator."""
     top = flat_band(image)
     # Some devices use a differently colored status bar above the app bar.
     if 0 < top < image.shape[0] * 0.06:
         extra = flat_band(image[top:])
         if extra and top + extra <= image.shape[0] * 0.22:
             top += extra
-    return top, 0, flat_band(image, reverse=True), 0
+    bottom = max(flat_band(image, reverse=True), home_indicator_margin(image))
+    return top, 0, bottom, 0
 
 
 def license_boxes(tsv):

@@ -1,6 +1,6 @@
 ---
 name: screenshot
-description: Capture an Android device or iOS Simulator screenshot, save the original locally, crop system and app bars, ask whether to remove developer-license text, and resize proportionally to 600 pixels tall. Use for /screenshot or requests to capture and prepare sample screenshots, including processing an existing screenshot.
+description: Capture an Android device or iOS Simulator screenshot, save the original locally, crop system and app bars, and resize proportionally to 600 pixels tall. Preserve developer-license text unless removal is explicitly requested, without prompting. Use for /screenshot or requests to capture and prepare sample screenshots, including processing an existing screenshot.
 ---
 
 # Prepare a sample screenshot
@@ -86,26 +86,21 @@ file. For existing images, the input itself is the preserved original.
 
 Default to automatic cropping. Record the reported top/right/bottom/left
 margins; these and all license boxes refer to original, unresized pixels.
+Automatic cropping also detects an isolated iOS home indicator (the long
+horizontal black or white pill near the bottom), even when its background
+matches the sample's controls panel. It trims only the indicator and surrounding
+blank padding, not the whole panel.
 
-### Confirm license removal
+### Optional license removal
 
 First capture/process without license erasure and open the preserved original
-using the image-viewing tool. Unless this invocation explicitly says
-`keep license`, `remove license`, or `--erase-license`, use `ask_user` to ask:
+using the image-viewing tool. Keep developer-license text by default. Do not ask
+whether to remove it. Only run OCR or inpainting when this invocation explicitly
+says `remove license` or `--erase-license` and the watermark is visible.
 
-> Is there developer-license text in this screenshot that you want removed?
-
-Present a boolean field named `remove_license`, titled
-`Remove developer-license text?`, with a default of `false`. Explain that Yes
-removes visible `Licensed For Developer Use Only` text by approximating the
-covered map details, while No keeps the image text unchanged, including when
-there is no watermark.
-
-When asking, wait for the answer before running any OCR or inpainting. A Yes
-response approves removal; No or a declined question keeps all text unchanged and completes only
-cropping/resizing. If the user cancels, stop and retain the saved images. Do not
-infer approval from a visible watermark, an earlier invocation's answer, or a
-supplied license box. Ask at most once per invocation, not again during retries.
+Do not infer approval from a visible watermark, an earlier invocation's answer,
+or a supplied license box. Without an explicit removal request, complete only
+cropping/resizing and leave all image text unchanged.
 
 Only when removal is explicitly approved and the watermark is visible:
 
@@ -142,7 +137,12 @@ Open the original and processed images using the image-viewing tool. Verify:
 - The Android/iOS status area, app bar, and bottom system navigation area are
   removed, while the instruction banner, map, attribution, and sample controls
   remain intact.
-- If removal was approved, the visible developer-license text is gone.
+- On iOS Simulator captures, the bottom home-indicator pill is absent. Check
+  below controls and descriptive text even when there is no distinct safe-area
+  background color. If it remains, inspect the original and retry with an
+  explicit bottom crop above the pill but below all sample content; do not
+  inpaint it or cut off the entire controls panel.
+- If removal was explicitly requested, the visible developer-license text is gone.
   Otherwise, all original text remains unchanged.
 - The output height is exactly 600 pixels, or the requested height, with the
   original cropped aspect ratio preserved to integer-pixel rounding.
