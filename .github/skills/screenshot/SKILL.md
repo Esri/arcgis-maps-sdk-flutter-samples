@@ -106,7 +106,7 @@ Open the original and processed images using the image-viewing tool. Verify:
   background color. If it remains, inspect the original and retry with an
   explicit bottom crop above the pill but below all sample content; do not
   cut off the entire controls panel.
-- Developer-license text, `Powered by Esri`, and all other attribution remain
+- `Powered by Esri`, and all other attribution remain
   intact.
 - The output height is exactly 600 pixels, or the requested height, with the
   original cropped aspect ratio preserved to integer-pixel rounding.
