@@ -383,8 +383,8 @@ class _EditGeodatabaseWithTransactionsState
             'Commit the edits in the transaction to the geodatabase or rollback to discard them.',
           ),
           actions: [
-            Row(
-              mainAxisAlignment: MainAxisAlignment.spaceEvenly,
+            Wrap(
+              alignment: WrapAlignment.spaceEvenly,
               children: [
                 TextButton(
                   onPressed: () {
