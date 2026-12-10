@@ -35,7 +35,7 @@ class _EditGeodatabaseWithTransactionsState
   final _mapViewController = ArcGISMapView.createController();
 
   // The local geodatabase used to store and edit feature data.
-  late Geodatabase _geodatabase;
+  Geodatabase? _geodatabase;
 
   // Indicates whether the sample is ready.
   var _ready = false;
@@ -78,6 +78,13 @@ class _EditGeodatabaseWithTransactionsState
   }
 
   @override
+  void dispose() {
+    // Close the geodatabase.
+    _geodatabase?.close();
+    super.dispose();
+  }
+
+  @override
   Widget build(BuildContext context) {
     return Scaffold(
       body: SafeArea(
@@ -98,7 +105,6 @@ class _EditGeodatabaseWithTransactionsState
                     onTap: onTap,
                   ),
                 ),
-
                 // Display controls for managing transactions.
                 Padding(
                   padding: const EdgeInsets.all(16),
@@ -122,12 +128,12 @@ class _EditGeodatabaseWithTransactionsState
                       ),
                       // Add spacing between the controls.
                       const SizedBox(height: 12),
-
                       // Start or end a transaction.
                       SizedBox(
                         width: double.infinity,
                         child: ElevatedButton(
-                          onPressed: _transactionIsRequired
+                          onPressed:
+                              _transactionIsRequired && _geodatabase != null
                               ? _startOrEndTransaction
                               : null,
                           child: Text(
@@ -166,15 +172,12 @@ class _EditGeodatabaseWithTransactionsState
 
     // Create and load the geodatabase.
     final geodatabaseFile = File(_saveTheBayPath);
-    final geodatabase = Geodatabase.withFileUri(geodatabaseFile.uri);
+    _geodatabase = Geodatabase.withFileUri(geodatabaseFile.uri);
 
-    await geodatabase.load();
-
-    // Store a reference to the opened local geodatabase.
-    _geodatabase = geodatabase;
+    await _geodatabase!.load();
 
     // Add feature tables as feature layers.
-    for (final table in geodatabase.geodatabaseFeatureTables) {
+    for (final table in _geodatabase!.geodatabaseFeatureTables) {
       // Set display names.
       if (table.tableName == _marineTableName) {
         table.displayName = 'Marine';
@@ -258,7 +261,6 @@ class _EditGeodatabaseWithTransactionsState
                                 onPressed: () => Navigator.pop(context),
                                 child: const Text('Cancel'),
                               ),
-
                               // Display the sheet title.
                               const Text(
                                 'New Feature',
@@ -281,7 +283,6 @@ class _EditGeodatabaseWithTransactionsState
                               ),
                             ],
                           ),
-
                           // Display a heading for the feature type selection.
                           const Padding(
                             padding: EdgeInsets.only(top: 20, bottom: 8),
@@ -290,7 +291,6 @@ class _EditGeodatabaseWithTransactionsState
                               style: TextStyle(fontSize: 16),
                             ),
                           ),
-
                           // Allow the user to choose which feature table to add features to.
                           ToggleButtons(
                             isSelected: [
@@ -301,7 +301,6 @@ class _EditGeodatabaseWithTransactionsState
                               setSheetState(() {
                                 // Clear the selected feature type when switching tables.
                                 selectedType = null;
-
                                 // Update the selected feature table.
                                 selectedTable = index == 0
                                     ? _marineTable
@@ -322,7 +321,6 @@ class _EditGeodatabaseWithTransactionsState
                         ],
                       ),
                     ),
-
                     // Display the available feature types.
                     Expanded(
                       child: ListView.builder(
@@ -334,12 +332,10 @@ class _EditGeodatabaseWithTransactionsState
                           return ListTile(
                             // Display the feature type name.
                             title: Text(featureType.name),
-
                             // Indicate the selected feature type.
                             trailing: selectedType == featureType
                                 ? const Icon(Icons.check)
                                 : null,
-
                             // Select the feature type.
                             onTap: () {
                               setSheetState(() {
@@ -367,7 +363,7 @@ class _EditGeodatabaseWithTransactionsState
       return;
     }
 
-    _geodatabase.beginTransaction();
+    _geodatabase!.beginTransaction();
 
     // Mark the transaction as active and update the status message.
     setState(() {
@@ -387,42 +383,43 @@ class _EditGeodatabaseWithTransactionsState
             'Commit the edits in the transaction to the geodatabase or rollback to discard them.',
           ),
           actions: [
-            TextButton(
-              onPressed: () {
-                Navigator.pop(context);
-
-                // Commit the transaction and save the edits to the geodatabase.
-                _geodatabase.commitTransaction();
-
-                // Update the UI to indicate that the transaction has ended.
-                setState(() {
-                  _isInTransaction = false;
-                  _statusText = 'Edits committed to geodatabase.';
-                });
-              },
-              child: const Text('Commit'),
-            ),
-            TextButton(
-              onPressed: () {
-                Navigator.pop(context);
-
-                // Roll back the transaction and discard any pending edits.
-                _geodatabase.rollbackTransaction();
-
-                // Update the UI to indicate that the transaction has ended.
-                setState(() {
-                  _isInTransaction = false;
-                  _statusText = 'Edits discarded.';
-                });
-              },
-              child: const Text('Rollback'),
-            ),
-            TextButton(
-              onPressed: () {
-                // Close the dialog without changing the transaction state.
-                Navigator.pop(context);
-              },
-              child: const Text('Cancel'),
+            Row(
+              mainAxisAlignment: MainAxisAlignment.spaceEvenly,
+              children: [
+                TextButton(
+                  onPressed: () {
+                    Navigator.pop(context);
+                    // Commit the transaction and save the edits to the geodatabase.
+                    _geodatabase!.commitTransaction();
+                    // Update the UI to indicate that the transaction has ended.
+                    setState(() {
+                      _isInTransaction = false;
+                      _statusText = 'Edits committed to geodatabase.';
+                    });
+                  },
+                  child: const Text('Commit'),
+                ),
+                TextButton(
+                  onPressed: () {
+                    Navigator.pop(context);
+                    // Roll back the transaction and discard any pending edits.
+                    _geodatabase!.rollbackTransaction();
+                    // Update the UI to indicate that the transaction has ended.
+                    setState(() {
+                      _isInTransaction = false;
+                      _statusText = 'Edits discarded.';
+                    });
+                  },
+                  child: const Text('Rollback'),
+                ),
+                TextButton(
+                  onPressed: () {
+                    // Close the dialog without changing the transaction state.
+                    Navigator.pop(context);
+                  },
+                  child: const Text('Cancel'),
+                ),
+              ],
             ),
           ],
         );
