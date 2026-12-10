@@ -1,6 +1,6 @@
 ---
 name: screenshot
-description: Capture an Android device or iOS Simulator screenshot, save the original locally, crop system and app bars, and resize proportionally to 600 pixels tall. Preserve developer-license text. Use for /screenshot or requests to capture and prepare sample screenshots, including processing an existing screenshot.
+description: Capture an Android device or iOS Simulator screenshot, save the original locally, crop system and app bars, and resize proportionally to 600 pixels tall. Use for /screenshot or requests to capture and prepare sample screenshots, including processing an existing screenshot.
 ---
 
 # Prepare a sample screenshot
