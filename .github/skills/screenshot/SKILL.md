@@ -1,12 +1,12 @@
 ---
 name: screenshot
-description: Capture an Android device or iOS Simulator screenshot, save the original locally, crop system and app bars, and resize proportionally to 600 pixels tall. Preserve developer-license text unless removal is explicitly requested, without prompting. Use for /screenshot or requests to capture and prepare sample screenshots, including processing an existing screenshot.
+description: Capture an Android device or iOS Simulator screenshot, save the original locally, crop system and app bars, and resize proportionally to 600 pixels tall. Preserve developer-license text. Use for /screenshot or requests to capture and prepare sample screenshots, including processing an existing screenshot.
 ---
 
 # Prepare a sample screenshot
 
 Complete the workflow, rather than only explaining commands. Reuse
-`tool/screenshot.py`; do not recreate its capture, cropping, or inpainting logic.
+`tool/screenshot.py`; do not recreate its capture, cropping, or resizing logic.
 Keep all image processing local.
 
 ## Defaults and optional arguments
@@ -19,10 +19,6 @@ Interpret the text after `/screenshot` as preferences:
 - An output path or `--output PATH`: use that destination.
 - `--crop TOP,RIGHT,BOTTOM,LEFT`: override automatic cropping.
 - `--height N`: override the default height of 600 pixels.
-- `keep license`: skip developer-license removal.
-- `remove license` or `--erase-license`: explicitly approve license removal.
-- `--license-box X,Y,WIDTH,HEIGHT`: use the supplied original-image coordinates.
-  Supplying coordinates alone does not approve removal.
 
 Remember the invocation directory before changing directories. Find the repository
 root with `git rev-parse --show-toplevel` and resolve the tool relative to it.
@@ -85,49 +81,17 @@ For captures, the tool preserves the original at `OUTPUT.raw.png`. Keep that
 file. For existing images, the input itself is the preserved original.
 
 Default to automatic cropping. Record the reported top/right/bottom/left
-margins; these and all license boxes refer to original, unresized pixels.
+margins; these refer to original, unresized pixels.
 Automatic cropping also detects an isolated iOS home indicator (the long
 horizontal black or white pill near the bottom), even when its background
 matches the sample's controls panel. It trims only the indicator and surrounding
 blank padding, not the whole panel.
-
-### Optional license removal
-
-First capture/process without license erasure and open the preserved original
-using the image-viewing tool. Keep developer-license text by default. Do not ask
-whether to remove it. Only run OCR or inpainting when this invocation explicitly
-says `remove license` or `--erase-license` and the watermark is visible.
-
-Do not infer approval from a visible watermark, an earlier invocation's answer,
-or a supplied license box. Without an explicit removal request, complete only
-cropping/resizing and leave all image text unchanged.
-
-Only when removal is explicitly approved and the watermark is visible:
-
-- If a box was supplied, rerun the tool on the preserved original with
-  `--erase-license --license-box X,Y,WIDTH,HEIGHT`; OCR is unnecessary.
-- Otherwise, if Tesseract is on PATH, rerun the tool on the preserved original
-  with `--erase-license`.
-- Without Tesseract or a supplied box, locate the exact watermark bounds in the
-  inspected original and rerun the tool on that original with
-  `--erase-license --license-box X,Y,WIDTH,HEIGHT`.
-- If OCR fails or does not find the phrase, inspect the saved original. If the
-  watermark is visible, use an explicit box as above. If absent, rerun without
-  license erasure. Never invent coordinates or erase unrelated text.
-
-For all reruns, use the known crop margins in original pixels rather than
-detecting again on a resized image.
 
 For a retry after an initial successful output, write to a new temporary PNG
 beside the output. Verify it before replacing only the output created by this
 invocation. Never replace the raw image or an older user file. If the first
 command failed before creating its output, reuse the intended output path and
 process its preserved raw capture instead of capturing again.
-
-Do not install Tesseract system-wide just for this workflow; visual localization
-and the explicit-box option provide a local fallback. Inpainting approximates
-covered map details, so only use it where permitted and report visible artifacts.
-Preserve `Powered by Esri` and all other attribution.
 
 ## 4. Verify before finishing
 
@@ -141,9 +105,9 @@ Open the original and processed images using the image-viewing tool. Verify:
   below controls and descriptive text even when there is no distinct safe-area
   background color. If it remains, inspect the original and retry with an
   explicit bottom crop above the pill but below all sample content; do not
-  inpaint it or cut off the entire controls panel.
-- If removal was explicitly requested, the visible developer-license text is gone.
-  Otherwise, all original text remains unchanged.
+  cut off the entire controls panel.
+- Developer-license text, `Powered by Esri`, and all other attribution remain
+  intact.
 - The output height is exactly 600 pixels, or the requested height, with the
   original cropped aspect ratio preserved to integer-pixel rounding.
 
@@ -155,5 +119,5 @@ was captured, retain the original and report the blocker instead of claiming
 success.
 
 Remove only temporary retry files created by this invocation. Finish with the
-processed image path, preserved original path, dimensions, and any visible
-inpainting artifacts. Do not commit the generated images.
+processed image path, preserved original path, and dimensions. Do not commit the
+generated images.

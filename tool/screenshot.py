@@ -11,8 +11,6 @@ Examples (use the virtual environment's Python):
         --output build/sample.png
     python tool/screenshot.py --input screenshot.png --output build/sample.png \
         --crop 258,0,135,0
-    python tool/screenshot.py --input screenshot.png --output build/sample.png \
-        --erase-license --license-box 80,345,865,60
 
 Android requires adb; iOS Simulator requires Xcode's xcrun. Launch the desired
 sample and wait for rendering before capturing. Automatic cropping is a
@@ -20,24 +18,18 @@ best-effort flat-color bar and home-indicator detector; review its reported
 margins and the result.
 Use --crop for transparent bars or content with a similar background.
 
-License erasure is opt-in and approximates, rather than recovers, covered map
-details. Only use it where permitted; prefer an appropriately licensed capture.
-Without --license-box it requires Tesseract OCR on PATH (e.g. brew install
-tesseract on macOS). Only the developer-license phrase is targeted, not Esri
-attribution. Crop margins and license boxes use ORIGINAL image pixels.
+Crop margins use ORIGINAL image pixels. Developer-license text and attribution
+are preserved.
 """
 
 import argparse
-import csv
-import io
-import re
 import subprocess
 import sys
 import tempfile
 from pathlib import Path
 
 
-def integers(value, count, positive=False):
+def integers(value, count):
     """Parse comma-separated pixel values for argparse."""
     try:
         values = tuple(int(part) for part in value.split(","))
@@ -47,8 +39,6 @@ def integers(value, count, positive=False):
         ) from error
     if len(values) != count or any(number < 0 for number in values):
         raise argparse.ArgumentTypeError(f"Expected {count} nonnegative integers.")
-    if positive and (values[2] == 0 or values[3] == 0):
-        raise argparse.ArgumentTypeError("Box width and height must be positive.")
     return values
 
 
@@ -71,15 +61,6 @@ def parser():
         type=lambda value: integers(value, 4),
         metavar="TOP,RIGHT,BOTTOM,LEFT",
         help="Override automatic cropping; 0,0,0,0 disables cropping.",
-    )
-    result.add_argument(
-        "--erase-license", action="store_true", help="Opt in to license inpainting."
-    )
-    result.add_argument(
-        "--license-box",
-        type=lambda value: integers(value, 4, positive=True),
-        metavar="X,Y,WIDTH,HEIGHT",
-        help="License region in original pixels; otherwise use Tesseract OCR.",
     )
     return result
 
@@ -186,58 +167,8 @@ def detect_crop(image):
     return top, 0, bottom, 0
 
 
-def license_boxes(tsv):
-    """Find only complete developer-license phrases in Tesseract word output."""
-    lines = {}
-    for word in csv.DictReader(io.StringIO(tsv), delimiter="\t"):
-        text = re.sub("[^a-z]", "", word["text"].lower())
-        if not text:
-            continue
-        key = tuple(
-            word[field] for field in ("page_num", "block_num", "par_num", "line_num")
-        )
-        lines.setdefault(key, []).append((text, word))
-    phrase = ["licensed", "for", "developer", "use", "only"]
-    boxes = []
-    for words in lines.values():
-        for start in range(len(words) - len(phrase) + 1):
-            selection = words[start : start + len(phrase)]
-            if [text for text, _ in selection] != phrase:
-                continue
-            coordinates = [
-                tuple(int(word[field]) for field in ("left", "top", "width", "height"))
-                for _, word in selection
-            ]
-            left = min(box[0] for box in coordinates)
-            top = min(box[1] for box in coordinates)
-            right = max(box[0] + box[2] for box in coordinates)
-            bottom = max(box[1] + box[3] for box in coordinates)
-            boxes.append((left, top, right - left, bottom - top))
-    return boxes
-
-
-def erase_license(image, boxes):
-    """Inpaint explicit boxes without modifying pixels outside their bounds."""
-    import cv2
-    import numpy as np
-
-    height, width = image.shape[:2]
-    mask = np.zeros((height, width), dtype=np.uint8)
-    for x, y, box_width, box_height in boxes:
-        if x < 0 or y < 0 or x + box_width > width or y + box_height > height:
-            raise ValueError("License box extends outside the original image.")
-        if box_width <= 0 or box_height <= 0:
-            raise ValueError("License box dimensions must be positive.")
-        mask[y : y + box_height, x : x + box_width] = 255
-    if not boxes:
-        raise ValueError(
-            "Developer-license text not found. Use --license-box X,Y,WIDTH,HEIGHT."
-        )
-    return cv2.inpaint(image, mask, 3, cv2.INPAINT_NS)
-
-
-def process(image, margins, height, boxes=None):
-    """Erase optional regions, crop, and resize proportionally."""
+def process(image, margins, height):
+    """Crop and resize proportionally."""
     import cv2
 
     top, right, bottom, left = margins
@@ -250,8 +181,6 @@ def process(image, margins, height, boxes=None):
         raise ValueError("Crop margins must leave a nonempty image.")
     if height <= 0:
         raise ValueError("Output height must be positive.")
-    if boxes is not None:
-        image = erase_license(image, boxes)
     cropped = image[top : source_height - bottom, left : source_width - right]
     width = max(1, round(cropped.shape[1] * height / cropped.shape[0]))
     interpolation = cv2.INTER_AREA if height < cropped.shape[0] else cv2.INTER_CUBIC
@@ -297,41 +226,7 @@ def execute(options):
             "Automatic crop is best-effort; review the output or override with --crop.",
             file=sys.stderr,
         )
-    boxes = None
-    if options.erase_license:
-        if options.license_box:
-            boxes = [options.license_box]
-        else:
-            with tempfile.TemporaryDirectory(prefix="sample-license-") as directory:
-                source = Path(directory) / "source.png"
-                if not cv2.imwrite(str(source), image):
-                    raise ValueError("Could not prepare image for OCR.")
-                tsv = run(
-                    [
-                        "tesseract",
-                        str(source),
-                        "stdout",
-                        "-l",
-                        "eng",
-                        "--psm",
-                        "11",
-                        "tsv",
-                    ]
-                ).decode()
-            detected = license_boxes(tsv)
-            # Include the light text halo without extending beyond the image.
-            boxes = []
-            padding = max(2, round(image.shape[1] / 300))
-            for x, y, width, height in detected:
-                left, top = max(0, x - padding), max(0, y - padding)
-                right = min(image.shape[1], x + width + padding)
-                bottom = min(image.shape[0], y + height + padding)
-                boxes.append((left, top, right - left, bottom - top))
-        print(
-            "Warning: inpainting approximates covered map details; review the result.",
-            file=sys.stderr,
-        )
-    result = process(image, margins, options.height, boxes)
+    result = process(image, margins, options.height)
     success, encoded = cv2.imencode(".png", result)
     if not success:
         raise ValueError("Could not encode the processed PNG.")
@@ -347,8 +242,6 @@ def main(arguments=None):
         arguments_parser.error("--height must be positive.")
     if options.device and options.input:
         arguments_parser.error("--device requires --platform.")
-    if options.license_box and not options.erase_license:
-        arguments_parser.error("--license-box requires --erase-license.")
     try:
         execute(options)
     except ImportError:
