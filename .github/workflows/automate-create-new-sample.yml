@@ -1,0 +1,29 @@
+name: Automate Create New Sample Instructions
+
+on:
+  workflow_dispatch:
+
+jobs:
+  no-op:
+    runs-on: ubuntu-latest
+    env:
+      COPILOT_AUTOMATION_INSTRUCTIONS: |-
+        Goal: Find exactly one unassigned GitHub issue in Esri/arcgis-maps-sdk-flutter-samples labeled "create-new-sample", assign it to me, then run the create-new-sample skill with the sample specified in the issue.
+        
+        Execution requirements:
+        1) Query open issues in Esri/arcgis-maps-sdk-flutter-samples with label "create-new-sample" and no assignees.
+        2) If zero issues are found, stop and report "No unassigned issue with label create-new-sample found".
+        3) Assign the issue with the lowest number to me.
+        4) Read the issue body and comments to extract any sample request details.
+        5) Invoke the create-new-sample skill and implement the requested sample from that issue.
+        6) Keep all work scoped to the issue requirements; do not broaden scope.
+        7) Report outcome with: issue URL, whether assignment succeeded, and whether sample creation completed or what blocked it.
+        
+        Safety and approvals:
+        
+        - Do not create or enable recurring schedules.
+        - If assignment fails due to permissions/authentication, stop and report the exact error.
+        - Do not modify unrelated issues or repository settings.
+    steps:
+      - name: No-op marker
+        run: echo "This file stores Copilot automation instructions."

@@ -57,6 +57,12 @@ Read only the core controller/view files from those cross-platform samples to
 identify the primary ArcGIS mapping classes and architectural patterns
 required.
 
+The sample may need offline data. The `implementation-details.md` file may list this in the `Data`
+section. The offline data may be presented as a URL following the pattern
+`https://www.arcgis.com/home/item.html?id=<itemId>` -- if so, extract the itemId from the `id` query
+parameter. If the Swift and Kotlin implementations were found, they will have a `README.metadata.json`
+file that contains the necessary itemId's in the `"offline_data"` field.
+
 ## Phase 4: Deterministic Implementation
 
 Use the scaffolded Dart files as your foundation. If there are no interactive
@@ -74,6 +80,9 @@ Translate the logic identified in Phase 3 into Dart/Flutter.
 If a specific API file is missing, leave a
 `// TODO: Implement <Feature> - API doc missing` comment in the Dart code and
 continue.
+
+If offline data was identified, add it to the `README.metadata.json` file by adding an `"offline_data"`
+key having as its value the array of itemId strings.
 
 ## Phase 5: Add Tutorial-style Comments
 
