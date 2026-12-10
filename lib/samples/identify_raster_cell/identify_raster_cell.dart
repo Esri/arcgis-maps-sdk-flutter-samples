@@ -115,6 +115,29 @@ class _IdentifyRasterCellState extends State<IdentifyRasterCell>
     );
     // Create a Raster Layer.
     _rasterLayer = RasterLayer.withRaster(raster);
+
+    // Configure and apply a stretch renderer to the raster layer.
+    final colors = [
+      const Color(0xFFD73027),
+      const Color(0xFFF46D43),
+      const Color(0xFFFDAE61),
+      const Color(0xFFFEE08B),
+      const Color(0xFFFFFFBF),
+      const Color(0xFFD9EF8B),
+      const Color(0xFFA6D96A),
+      const Color(0xFF66BD63),
+      const Color(0xFF1A9850),
+      const Color(0xFF006837),
+    ];
+
+    _rasterLayer.renderer = StretchRenderer(
+      // Clip the bottom and top 2% values as outliers, and stretch the other 96% over red, yellow, and dark green
+      stretchParameters: PercentClipStretchParameters(min: 2, max: 2),
+      gammas: [],
+      estimateStatistics: false,
+      colorRamp: ColorRamp.fromColors(colors: colors, size: 256),
+    );
+
     // Load the Raster Layer.
     await _rasterLayer.load();
   }
