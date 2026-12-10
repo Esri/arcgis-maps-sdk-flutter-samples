@@ -49,6 +49,8 @@ void main() async {
       licenseKey,
       extensions: [advancedEditingExtension, analysisExtension],
     );
+  } else if (licenseKey.isNotEmpty) {
+    ArcGISEnvironment.setLicenseUsingKey(licenseKey);
   }
 
   final prefs = await SharedPreferences.getInstance();
