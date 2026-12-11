@@ -1,0 +1,39 @@
+{
+    "category": "Visualization",
+    "description": "Visualize changes in rasters over time by filtering a mosaic dataset raster for a selected timestamp.",
+    "ignore": false,
+    "images": [
+        "filter_mosaic_dataset_raster_by_time_extent.png"
+    ],
+    "keywords": [
+        "aerial imagery",
+        "date",
+        "mosaic dataset",
+        "raster",
+        "time",
+        "time extent",
+        "time-aware",
+        "time-enabled",
+        "timestamp",
+        "ArcGISMap",
+        "ArcGISMapView",
+        "MosaicDatasetRaster",
+        "RasterLayer",
+        "TimeAware"
+    ],
+    "offline_data": [
+        "5d1c805850054a098667cdb217d76476"
+    ],
+    "redirect_from": [],
+    "relevant_apis": [
+        "ArcGISMap",
+        "ArcGISMapView",
+        "MosaicDatasetRaster",
+        "RasterLayer",
+        "TimeAware"
+    ],
+    "snippets": [
+        "filter_mosaic_dataset_raster_by_time_extent.dart"
+    ],
+    "title": "Filter mosaic dataset raster by time extent"
+}
