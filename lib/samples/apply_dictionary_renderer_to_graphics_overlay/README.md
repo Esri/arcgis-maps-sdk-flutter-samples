@@ -26,9 +26,9 @@ Run the sample and view the military symbols on the map.
 
 ## Relevant API
 
-* DictionaryRenderer
-* DictionarySymbolStyle
-* GraphicsOverlay
+* [DictionaryRenderer](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/DictionaryRenderer-class.html)
+* [DictionarySymbolStyle](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/DictionarySymbolStyle-class.html)
+* [GraphicsOverlay](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/GraphicsOverlay-class.html)
 
 ## About the data
 

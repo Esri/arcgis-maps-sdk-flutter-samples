@@ -25,10 +25,10 @@ Pan and zoom around the United States. Labels for congressional districts will b
 
 ## Relevant API
 
-* ArcadeLabelExpression
-* FeatureLayer
-* LabelDefinition
-* TextSymbol
+* [ArcadeLabelExpression](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcadeLabelExpression-class.html)
+* [FeatureLayer](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/FeatureLayer-class.html)
+* [LabelDefinition](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/LabelDefinition-class.html)
+* [TextSymbol](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/TextSymbol-class.html)
 
 ## About the data
 

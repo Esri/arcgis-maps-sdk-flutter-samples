@@ -31,12 +31,12 @@ In order to find any service areas at least one facility needs to be added to th
 
 ## Relevant API
 
-* PolylineBarrier
-* ServiceAreaFacility
-* ServiceAreaParameters
-* ServiceAreaPolygon
-* ServiceAreaResult
-* ServiceAreaTask
+* [PolylineBarrier](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/PolylineBarrier-class.html)
+* [ServiceAreaFacility](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ServiceAreaFacility-class.html)
+* [ServiceAreaParameters](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ServiceAreaParameters-class.html)
+* [ServiceAreaPolygon](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ServiceAreaPolygon-class.html)
+* [ServiceAreaResult](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ServiceAreaResult-class.html)
+* [ServiceAreaTask](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ServiceAreaTask-class.html)
 
 ## Tags
 

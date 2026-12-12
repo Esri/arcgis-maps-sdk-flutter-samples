@@ -22,20 +22,20 @@ Pan and zoom on the map to view graphics for points, lines, and polygons (includ
 
 ## Relevant API
 
-* CubicBezierSegment
-* EllipticArcSegment
-* GeodesicEllipseParameters
-* Geometry
-* GeometryEngine.ellipseGeodesic
-* Graphic
-* GraphicsOverlay
-* MutablePart
-* PolygonBuilder
-* PolylineBuilder
-* SimpleFillSymbol
-* SimpleLineSymbol
-* SimpleMarkerSymbol
-* SimpleRenderer
+* [CubicBezierSegment](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/CubicBezierSegment-class.html)
+* [EllipticArcSegment](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/EllipticArcSegment-class.html)
+* [GeodesicEllipseParameters](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/GeodesicEllipseParameters-class.html)
+* [Geometry](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/Geometry-class.html)
+* [GeometryEngine.ellipseGeodesic](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/GeometryEngine/ellipseGeodesic.html)
+* [Graphic](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/Graphic-class.html)
+* [GraphicsOverlay](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/GraphicsOverlay-class.html)
+* [MutablePart](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/MutablePart-class.html)
+* [PolygonBuilder](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/PolygonBuilder-class.html)
+* [PolylineBuilder](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/PolylineBuilder-class.html)
+* [SimpleFillSymbol](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/SimpleFillSymbol-class.html)
+* [SimpleLineSymbol](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/SimpleLineSymbol-class.html)
+* [SimpleMarkerSymbol](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/SimpleMarkerSymbol-class.html)
+* [SimpleRenderer](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/SimpleRenderer-class.html)
 
 ## Tags
 

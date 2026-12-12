@@ -27,10 +27,10 @@ The application loads a scene showing four points that use individual surface pl
 
 ## Relevant API
 
-* Graphic
-* GraphicsOverlay
-* GraphicsOverlay.sceneProperties
-* SurfacePlacement
+* [Graphic](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/Graphic-class.html)
+* [GraphicsOverlay](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/GraphicsOverlay-class.html)
+* [GraphicsOverlay.sceneProperties](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/GraphicsOverlay/sceneProperties.html)
+* [SurfacePlacement](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/SurfacePlacement.html)
 
 ## About the data
 

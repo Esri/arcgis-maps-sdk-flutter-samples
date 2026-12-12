@@ -21,9 +21,9 @@ Tap on a graphic to identify it. You will see an alert dialog displayed.
 
 ## Relevant API
 
-* ArcGISMapView
-* Graphic
-* GraphicsOverlay
+* [ArcGISMapView](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISMapView-class.html)
+* [Graphic](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/Graphic-class.html)
+* [GraphicsOverlay](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/GraphicsOverlay-class.html)
 
 ## Tags
 

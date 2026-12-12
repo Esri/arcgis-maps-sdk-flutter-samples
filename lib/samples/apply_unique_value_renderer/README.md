@@ -23,12 +23,12 @@ Using the `UniqueValueRenderer`, separate symbols can be used to display feature
 
 ## Relevant API
 
-* FeatureLayer
-* ServiceFeatureTable
-* SimpleFillSymbol
-* SimpleLineSymbol
-* UniqueValue
-* UniqueValueRenderer
+* [FeatureLayer](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/FeatureLayer-class.html)
+* [ServiceFeatureTable](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ServiceFeatureTable-class.html)
+* [SimpleFillSymbol](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/SimpleFillSymbol-class.html)
+* [SimpleLineSymbol](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/SimpleLineSymbol-class.html)
+* [UniqueValue](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/UniqueValue-class.html)
+* [UniqueValueRenderer](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/UniqueValueRenderer-class.html)
 
 ## About the data
 

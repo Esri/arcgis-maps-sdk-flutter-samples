@@ -25,14 +25,14 @@ Tap on the 'Solve Routes' button to solve and display the route from each incide
 
 ## Relevant API
 
-* ClosestFacilityParameters
-* ClosestFacilityResult
-* ClosestFacilityRoute
-* ClosestFacilityTask
-* Facility
-* Graphic
-* GraphicsOverlay
-* Incident
+* [ClosestFacilityParameters](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ClosestFacilityParameters-class.html)
+* [ClosestFacilityResult](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ClosestFacilityResult-class.html)
+* [ClosestFacilityRoute](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ClosestFacilityRoute-class.html)
+* [ClosestFacilityTask](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ClosestFacilityTask-class.html)
+* [Facility](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/Facility-class.html)
+* [Graphic](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/Graphic-class.html)
+* [GraphicsOverlay](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/GraphicsOverlay-class.html)
+* [Incident](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/Incident-class.html)
 
 ## Tags
 

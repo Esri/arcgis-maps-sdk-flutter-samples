@@ -26,13 +26,13 @@ Use the controls to connect to or disconnect from the stream service, modify dis
 
 ## Relevant API
 
-* ArcGISStreamService
-* ArcGISStreamServiceFilter
-* ConnectionStatus
-* DynamicEntity
-* DynamicEntityDataSourcePurgeOptions
-* DynamicEntityLayer
-* TrackDisplayProperties
+* [ArcGISStreamService](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISStreamService-class.html)
+* [ArcGISStreamServiceFilter](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISStreamServiceFilter-class.html)
+* [ConnectionStatus](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ConnectionStatus.html)
+* [DynamicEntity](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/DynamicEntity-class.html)
+* [DynamicEntityDataSourcePurgeOptions](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/DynamicEntityDataSourcePurgeOptions-class.html)
+* [DynamicEntityLayer](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/DynamicEntityLayer-class.html)
+* [TrackDisplayProperties](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/TrackDisplayProperties-class.html)
 
 ## About the data
 

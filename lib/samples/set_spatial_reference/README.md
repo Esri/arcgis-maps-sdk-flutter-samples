@@ -24,12 +24,12 @@ The ArcGIS map image layer will reproject into the spatial reference set to the 
 
 ## Relevant API
 
-* ArcGISMap
-* ArcGISMapImageLayer
-* ArcGISMapView
-* ArcGISMapViewController
-* Basemap
-* SpatialReference
+* [ArcGISMap](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISMap-class.html)
+* [ArcGISMapImageLayer](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISMapImageLayer-class.html)
+* [ArcGISMapView](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISMapView-class.html)
+* [ArcGISMapViewController](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISMapViewController-class.html)
+* [Basemap](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/Basemap-class.html)
+* [SpatialReference](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/SpatialReference-class.html)
 
 ## About the data
 

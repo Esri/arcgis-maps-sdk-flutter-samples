@@ -22,10 +22,10 @@ When the scene loads, note the different types of 3D symbols that you can create
 
 ## Relevant API
 
-* ArcGISScene
-* Graphic
-* GraphicsOverlay
-* SimpleMarkerSceneSymbol
+* [ArcGISScene](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISScene-class.html)
+* [Graphic](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/Graphic-class.html)
+* [GraphicsOverlay](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/GraphicsOverlay-class.html)
+* [SimpleMarkerSceneSymbol](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/SimpleMarkerSceneSymbol-class.html)
 
 ## About the data
 

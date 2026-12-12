@@ -24,9 +24,9 @@ Creating buffers is a core concept in GIS proximity analysis that allows you to 
 
 ## Relevant API
 
-* GeometryEngine.buffer
-* GeometryEngine.bufferGeodetic
-* GraphicsOverlay
+* [GeometryEngine.buffer](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/GeometryEngine/buffer.html)
+* [GeometryEngine.bufferGeodetic](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/GeometryEngine/bufferGeodetic.html)
+* [GraphicsOverlay](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/GraphicsOverlay-class.html)
 
 ## Additional information
 

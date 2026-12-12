@@ -23,15 +23,15 @@ The sample loads multilayer symbols for points, polylines, and polygons.
 
 ## Relevant API
 
-* Graphic
-* GraphicsOverlay
-* MultilayerPointSymbol
-* MultilayerPolygonSymbol
-* MultilayerPolylineSymbol
-* PictureMarkerSymbolLayer
-* SolidFillSymbolLayer
-* SolidStrokeSymbolLayer
-* VectorMarkerSymbolLayer
+* [Graphic](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/Graphic-class.html)
+* [GraphicsOverlay](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/GraphicsOverlay-class.html)
+* [MultilayerPointSymbol](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/MultilayerPointSymbol-class.html)
+* [MultilayerPolygonSymbol](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/MultilayerPolygonSymbol-class.html)
+* [MultilayerPolylineSymbol](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/MultilayerPolylineSymbol-class.html)
+* [PictureMarkerSymbolLayer](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/PictureMarkerSymbolLayer-class.html)
+* [SolidFillSymbolLayer](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/SolidFillSymbolLayer-class.html)
+* [SolidStrokeSymbolLayer](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/SolidStrokeSymbolLayer-class.html)
+* [VectorMarkerSymbolLayer](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/VectorMarkerSymbolLayer-class.html)
 
 ## About the data
 

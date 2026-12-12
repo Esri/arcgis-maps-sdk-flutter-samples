@@ -22,16 +22,16 @@ Tap 'Start Tracking' to start tracking your location, which will appear as point
 
 ## Relevant API
 
-* Graphic
-* GraphicsOverlay
-* LocationDataSource
-* LocationDisplay
-* LocationDisplayAutoPanMode
-* PolylineBuilder
-* SimpleLineSymbol
-* SimpleMarkerSymbol
-* SimpleRenderer
-* SimulatedLocationDataSource
+* [Graphic](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/Graphic-class.html)
+* [GraphicsOverlay](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/GraphicsOverlay-class.html)
+* [LocationDataSource](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/LocationDataSource-class.html)
+* [LocationDisplay](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/LocationDisplay-class.html)
+* [LocationDisplayAutoPanMode](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/LocationDisplayAutoPanMode.html)
+* [PolylineBuilder](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/PolylineBuilder-class.html)
+* [SimpleLineSymbol](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/SimpleLineSymbol-class.html)
+* [SimpleMarkerSymbol](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/SimpleMarkerSymbol-class.html)
+* [SimpleRenderer](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/SimpleRenderer-class.html)
+* [SimulatedLocationDataSource](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/SimulatedLocationDataSource-class.html)
 
 ## About the data
 

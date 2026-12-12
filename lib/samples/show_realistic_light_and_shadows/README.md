@@ -21,10 +21,10 @@ Select one of the three lighting options to show that lighting effect on the sce
 
 ## Relevant API
 
-* ArcGISScene
-* ArcGISSceneViewController.sunLighting
-* ArcGISSceneViewController.sunTime
-* LightingMode
+* [ArcGISScene](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISScene-class.html)
+* [ArcGISSceneViewController.sunLighting](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISSceneViewController/sunLighting.html)
+* [ArcGISSceneViewController.sunTime](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISSceneViewController/sunTime.html)
+* [LightingMode](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/LightingMode.html)
 
 ## Tags
 

@@ -36,14 +36,14 @@ Tap on the map to add a feature symbolizing a bird's nest. Then choose values de
 
 ## Relevant API
 
-* ArcGISFeatureTable
-* CodedValue
-* CodedValueDomain
-* ContingencyConstraintViolation
-* ContingentCodedValue
-* ContingentRangeValue
-* ContingentValuesDefinition
-* ContingentValuesResult
+* [ArcGISFeatureTable](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISFeatureTable-class.html)
+* [CodedValue](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/CodedValue-class.html)
+* [CodedValueDomain](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/CodedValueDomain-class.html)
+* [ContingencyConstraintViolation](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ContingencyConstraintViolation-class.html)
+* [ContingentCodedValue](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ContingentCodedValue-class.html)
+* [ContingentRangeValue](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ContingentRangeValue-class.html)
+* [ContingentValuesDefinition](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ContingentValuesDefinition-class.html)
+* [ContingentValuesResult](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ContingentValuesResult-class.html)
 
 ## Offline data
 

@@ -21,9 +21,9 @@ Tap the map to see the nearest address displayed in a callout.
 
 ## Relevant API
 
-* GeocodeParameters
-* LocatorTask
-* ReverseGeocodeParameters
+* [GeocodeParameters](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/GeocodeParameters-class.html)
+* [LocatorTask](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/LocatorTask-class.html)
+* [ReverseGeocodeParameters](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ReverseGeocodeParameters-class.html)
 
 ## Additional information
 

@@ -25,10 +25,10 @@ Use the slider to adjust the opacity of the ground overlay.
 
 ## Relevant API
 
-* KmlDataset
-* KmlGroundOverlay
-* KmlIcon
-* KmlLayer
+* [KmlDataset](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/KmlDataset-class.html)
+* [KmlGroundOverlay](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/KmlGroundOverlay-class.html)
+* [KmlIcon](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/KmlIcon-class.html)
+* [KmlLayer](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/KmlLayer-class.html)
 
 ## About the data
 

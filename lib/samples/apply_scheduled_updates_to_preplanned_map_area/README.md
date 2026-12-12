@@ -27,12 +27,12 @@ Start the app. It will display an offline map, check for available updates, and 
 
 ## Relevant API
 
-* MobileMapPackage
-* OfflineMapSyncJob
-* OfflineMapSyncParameters
-* OfflineMapSyncResult
-* OfflineMapSyncTask
-* OfflineMapUpdatesInfo
+* [MobileMapPackage](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/MobileMapPackage-class.html)
+* [OfflineMapSyncJob](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/OfflineMapSyncJob-class.html)
+* [OfflineMapSyncParameters](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/OfflineMapSyncParameters-class.html)
+* [OfflineMapSyncResult](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/OfflineMapSyncResult-class.html)
+* [OfflineMapSyncTask](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/OfflineMapSyncTask-class.html)
+* [OfflineMapUpdatesInfo](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/OfflineMapUpdatesInfo-class.html)
 
 ## About the data
 

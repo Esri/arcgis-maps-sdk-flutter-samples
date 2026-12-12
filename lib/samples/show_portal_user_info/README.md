@@ -39,11 +39,11 @@ Similarly, the `portalInfo` property is used to populate:
 
 ## Relevant API
 
-* ArcGISAuthenticationChallengeHandler
-* AuthenticationManager
-* OAuthUserCredential
-* PortalInfo
-* PortalUser
+* [ArcGISAuthenticationChallengeHandler](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISAuthenticationChallengeHandler-class.html)
+* [AuthenticationManager](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/AuthenticationManager-class.html)
+* [OAuthUserCredential](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/OAuthUserCredential-class.html)
+* [PortalInfo](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/PortalInfo-class.html)
+* [PortalUser](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/PortalUser-class.html)
 
 ## About the data
 

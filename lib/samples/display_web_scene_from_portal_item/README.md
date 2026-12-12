@@ -22,9 +22,9 @@ To open a web scene from a portal item:
 
 ## Relevant API
 
-* ArcGISScene
-* ArcGISSceneView
-* PortalItem
+* [ArcGISScene](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISScene-class.html)
+* [ArcGISSceneView](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISSceneView-class.html)
+* [PortalItem](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/PortalItem-class.html)
 
 ## About the data
 
