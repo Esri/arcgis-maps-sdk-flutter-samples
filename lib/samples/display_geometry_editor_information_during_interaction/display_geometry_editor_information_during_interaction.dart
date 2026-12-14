@@ -93,7 +93,7 @@ class _DisplayGeometryEditorInformationDuringInteractionState
           // Display the editing controls over the map.
           Positioned(top: 10, right: 10, child: buildEditingPanel(context)),
           // Display a progress indicator and prevent interaction until state is ready.
-          LoadingIndicator(visible: !_ready),
+          LoadingOverlay(visible: !_ready),
         ],
       ),
     );

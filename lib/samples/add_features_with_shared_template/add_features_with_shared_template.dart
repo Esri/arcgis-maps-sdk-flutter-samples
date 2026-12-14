@@ -107,7 +107,7 @@ class _AddFeaturesWithSharedTemplateState
             // Display the current status in a banner.
             MapBanner(text: _statusText),
             // Display a progress indicator and prevent interaction until state is ready.
-            LoadingIndicator(visible: !_ready),
+            LoadingOverlay(visible: !_ready),
           ],
         ),
       ),

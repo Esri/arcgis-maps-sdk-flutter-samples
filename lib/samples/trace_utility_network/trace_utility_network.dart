@@ -217,7 +217,7 @@ class _TraceUtilityNetworkState extends State<TraceUtilityNetwork>
               ],
             ),
             // Loading indicator.
-            LoadingIndicator(visible: !_ready),
+            LoadingOverlay(visible: !_ready),
             // Display a banner with instructions at the top.
             MapBanner(text: _message),
           ],

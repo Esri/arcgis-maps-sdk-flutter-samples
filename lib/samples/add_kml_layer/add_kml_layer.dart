@@ -66,7 +66,7 @@ class _AddKmlLayerState extends State<AddKmlLayer> with SampleStateSupport {
                     onMapViewReady: _onMapViewReady,
                   ),
                   // Display a progress indicator while loading a KML layer.
-                  LoadingIndicator(visible: !_ready),
+                  LoadingOverlay(visible: !_ready),
                 ],
               ),
             ),

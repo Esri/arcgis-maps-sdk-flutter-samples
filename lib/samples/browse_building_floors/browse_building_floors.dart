@@ -62,7 +62,7 @@ class _BrowseBuildingFloorsState extends State<BrowseBuildingFloors>
             ),
           ),
           // Display a progress indicator and prevent interaction until state is ready.
-          LoadingIndicator(visible: !_ready),
+          LoadingOverlay(visible: !_ready),
         ],
       ),
     );

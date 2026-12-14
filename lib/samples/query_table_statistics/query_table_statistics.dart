@@ -90,7 +90,7 @@ class _QueryTableStatisticsState extends State<QueryTableStatistics>
               ],
             ),
             // Display a progress indicator and prevent interaction until the state is ready or a query is in progress.
-            LoadingIndicator(
+            LoadingOverlay(
               visible: !_ready || _queryInProgress,
               text: _queryInProgress ? 'Calculating statistics...' : null,
             ),

@@ -59,7 +59,7 @@ class _IdentifyKmlFeaturesState extends State<IdentifyKmlFeatures>
             // Prompt the user to identify a KML feature.
             const MapBanner(text: 'Tap a weather feature to view its details.'),
             // Display a progress indicator and prevent interaction until the layer is ready.
-            LoadingIndicator(visible: !_ready),
+            LoadingOverlay(visible: !_ready),
           ],
         ),
       ),

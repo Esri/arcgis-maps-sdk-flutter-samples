@@ -59,7 +59,7 @@ class _IdentifyFeaturesInWmsLayerState extends State<IdentifyFeaturesInWmsLayer>
             text: 'Tap on the map to identify features in the WMS layer.',
           ),
           // Display a progress indicator and prevent interaction until state is ready.
-          LoadingIndicator(visible: !_ready),
+          LoadingOverlay(visible: !_ready),
         ],
       ),
     );

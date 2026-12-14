@@ -118,7 +118,7 @@ class _ListGeodatabaseVersionsState extends State<ListGeodatabaseVersions>
                 Expanded(child: _buildVersionList()),
               ],
             ),
-            LoadingIndicator(visible: _isLoading, text: 'Listing versions...'),
+            LoadingOverlay(visible: _isLoading, text: 'Listing versions...'),
           ],
         ),
       ),

@@ -89,7 +89,7 @@ class _DownloadPreplannedMapAreaState extends State<DownloadPreplannedMapArea>
             // Display the name of the current map.
             MapBanner(text: _title),
             // Display a progress indicator and prevent interaction until state is ready.
-            LoadingIndicator(visible: !_ready),
+            LoadingOverlay(visible: !_ready),
           ],
         ),
       ),

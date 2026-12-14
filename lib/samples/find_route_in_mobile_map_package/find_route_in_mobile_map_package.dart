@@ -212,7 +212,7 @@ class _FindRouteInMapState extends State<FindRouteInMap>
               child: MapBanner(text: _message),
             ),
             // Display a progress indicator and prevent interaction until state is ready.
-            LoadingIndicator(visible: !_ready),
+            LoadingOverlay(visible: !_ready),
           ],
         ),
       ),

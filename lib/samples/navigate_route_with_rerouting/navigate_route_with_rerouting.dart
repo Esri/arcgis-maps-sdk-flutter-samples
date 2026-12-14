@@ -240,7 +240,7 @@ class _NavigateRouteWithReroutingState extends State<NavigateRouteWithRerouting>
               ],
             ),
             // Display a progress indicator and prevent interaction until state is ready.
-            LoadingIndicator(visible: !_ready),
+            LoadingOverlay(visible: !_ready),
             // Display a progress indicator while the navigation data is loading.
             Visibility(
               visible: _setupDataAndInitNavigation,

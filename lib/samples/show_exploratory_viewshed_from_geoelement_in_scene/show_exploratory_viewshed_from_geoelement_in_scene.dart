@@ -59,7 +59,7 @@ class _ShowExploratoryViewshedFromGeoelementInSceneState
             onTap: onTap,
           ),
           // Display a progress indicator and prevent interaction until state is ready.
-          LoadingIndicator(visible: !_ready),
+          LoadingOverlay(visible: !_ready),
           // Banner at the top.
           const MapBanner(
             text: 'Tap on the map to move the tank and update the viewshed.',

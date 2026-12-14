@@ -129,7 +129,7 @@ class _ConfigureBasemapStyleParametersState
               ],
             ),
             // Display a progress indicator while the sample is initializing.
-            LoadingIndicator(visible: !_ready),
+            LoadingOverlay(visible: !_ready),
           ],
         ),
       ),

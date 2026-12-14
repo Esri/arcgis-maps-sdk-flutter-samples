@@ -92,7 +92,7 @@ class _ApplyScheduledUpdatesToPreplannedMapAreaState
               ],
             ),
             // Display a progress indicator and prevent interaction before state is ready.
-            LoadingIndicator(visible: !_ready),
+            LoadingOverlay(visible: !_ready),
           ],
         ),
       ),

@@ -43,7 +43,7 @@ class _StylePointWithSceneSymbolState extends State<StylePointWithSceneSymbol>
             onSceneViewReady: onSceneViewReady,
           ),
           // Display a progress indicator and prevent interaction until state is ready.
-          LoadingIndicator(visible: !_ready),
+          LoadingOverlay(visible: !_ready),
         ],
       ),
     );

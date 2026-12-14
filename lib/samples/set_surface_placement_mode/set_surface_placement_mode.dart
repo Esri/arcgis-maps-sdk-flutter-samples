@@ -131,7 +131,7 @@ class _SetSurfacePlacementModeState extends State<SetSurfacePlacementMode>
               ],
             ),
             // Display a progress indicator until the sample is ready.
-            LoadingIndicator(visible: !_ready),
+            LoadingOverlay(visible: !_ready),
           ],
         ),
       ),

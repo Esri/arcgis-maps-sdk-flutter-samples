@@ -108,7 +108,7 @@ class _ConfigureClustersState extends State<ConfigureClusters>
               ],
             ),
           ),
-          LoadingIndicator(visible: !_ready),
+          LoadingOverlay(visible: !_ready),
         ],
       ),
       bottomSheet: _settingsVisible ? buildSettings(context) : null,

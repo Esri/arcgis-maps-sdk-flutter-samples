@@ -47,7 +47,7 @@ class _IdentifyRasterCellState extends State<IdentifyRasterCell>
             onMapViewReady: onMapViewReady,
             onTap: onTap,
           ),
-          LoadingIndicator(visible: !_ready),
+          LoadingOverlay(visible: !_ready),
         ],
       ),
     );

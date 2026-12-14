@@ -95,7 +95,7 @@ class _UpdateLabelsAndSymbolsToScaleForVisualAccessibilityState
               ],
             ),
             // Display a progress indicator while the layer and symbol load.
-            LoadingIndicator(visible: !_ready),
+            LoadingOverlay(visible: !_ready),
           ],
         ),
       ),
