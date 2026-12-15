@@ -14,8 +14,7 @@
 //
 
 import 'package:arcgis_maps/arcgis_maps.dart';
-import 'package:arcgis_maps_sdk_flutter_samples/common/loading_indicator.dart';
-import 'package:arcgis_maps_sdk_flutter_samples/common/sample_state_support.dart';
+import 'package:arcgis_maps_sdk_flutter_samples/common/common.dart';
 import 'package:arcgis_maps_toolkit/arcgis_maps_toolkit.dart';
 import 'package:material_ui/material_ui.dart';
 
@@ -46,7 +45,7 @@ class _ShowPopupState extends State<ShowPopup> with SampleStateSupport {
             onTap: onTap,
           ),
           // Display a progress indicator and prevent interaction until state is ready.
-          LoadingIndicator(visible: !_ready),
+          LoadingOverlay(visible: !_ready),
         ],
       ),
     );

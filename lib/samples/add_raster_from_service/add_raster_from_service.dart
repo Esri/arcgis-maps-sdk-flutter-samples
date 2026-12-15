@@ -57,7 +57,7 @@ class _AddRasterFromServiceState extends State<AddRasterFromService>
             controllerProvider: () => _mapViewController,
             onMapViewReady: onMapViewReady,
           ),
-          LoadingIndicator(visible: !_ready),
+          LoadingOverlay(visible: !_ready),
           BusyIndicator(labelText: 'Drawing...', visible: _drawing),
         ],
       ),

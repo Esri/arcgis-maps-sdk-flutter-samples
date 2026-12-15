@@ -130,7 +130,7 @@ class _AnalyzeTerrainSuitabilityWithSlopeAndAspectState
               ],
             ),
             // Display a progress indicator while initialization or analysis is in progress.
-            LoadingIndicator(visible: _initializing || _showAnalysisSpinner),
+            LoadingOverlay(visible: _initializing || _showAnalysisSpinner),
           ],
         ),
       ),

@@ -128,7 +128,7 @@ class _CreateLoadReportState extends State<CreateLoadReport>
                 ],
               ),
               // a loading indicator while the utility network is initializing.
-              LoadingIndicator(
+              LoadingOverlay(
                 visible: !_ready,
                 text: 'Initializing utility network...',
               ),

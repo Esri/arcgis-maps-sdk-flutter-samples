@@ -42,7 +42,7 @@ class _ShowLabelsOnLayerIn3dState extends State<ShowLabelsOnLayerIn3d>
             onSceneViewReady: onSceneViewReady,
           ),
           // Display a progress indicator and prevent interaction until state is ready.
-          LoadingIndicator(visible: !_ready),
+          LoadingOverlay(visible: !_ready),
         ],
       ),
     );

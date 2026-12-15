@@ -204,7 +204,7 @@ class _Animate3dGraphicState extends State<Animate3dGraphic>
               ),
             ),
             // Display a loading indicator until the scene is ready.
-            LoadingIndicator(visible: !_ready),
+            LoadingOverlay(visible: !_ready),
           ],
         ),
       ),

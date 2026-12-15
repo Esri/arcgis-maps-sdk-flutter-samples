@@ -118,7 +118,7 @@ class _AnalyzeHotspotsState extends State<AnalyzeHotspots>
                 ),
               ],
             ),
-            LoadingIndicator(
+            LoadingOverlay(
               // Show the indicator while loading the task, unless loading has failed, or while analysis is running.
               visible: (!_ready && !_taskLoadFailed) || _analysisInProgress,
             ),

@@ -62,7 +62,7 @@ class _SampleWidgetState extends State<SampleWidget> with SampleStateSupport {
               ],
             ),
             // Display a progress indicator and prevent interaction until state is ready.
-            LoadingIndicator(visible: !_ready),
+            LoadingOverlay(visible: !_ready),
           ],
         ),
       ),

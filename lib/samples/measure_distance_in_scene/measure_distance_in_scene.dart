@@ -125,7 +125,7 @@ class _MeasureDistanceInSceneState extends State<MeasureDistanceInScene>
             // Display a banner with instructions at the top.
             MapBanner(text: _measurementState.instructions),
             // Display a progress indicator and prevent interaction until state is ready.
-            LoadingIndicator(visible: !_ready),
+            LoadingOverlay(visible: !_ready),
           ],
         ),
       ),

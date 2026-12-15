@@ -85,7 +85,7 @@ class _EditWithBranchVersioningState extends State<EditWithBranchVersioning>
               ],
             ),
             // Display a progress indicator and prevent interaction until state is ready.
-            LoadingIndicator(visible: !_ready),
+            LoadingOverlay(visible: !_ready),
             // Display a banner with the current version at the top.
             ValueListenableBuilder(
               valueListenable: _model.currentVersionNameNotifier,

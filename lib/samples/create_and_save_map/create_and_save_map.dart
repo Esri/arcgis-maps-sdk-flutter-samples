@@ -170,7 +170,7 @@ class _CreateAndSaveMapState extends State<CreateAndSaveMap>
               ],
             ),
             // Display a progress indicator and prevent interaction until state is ready.
-            LoadingIndicator(visible: !_ready),
+            LoadingOverlay(visible: !_ready),
           ],
         ),
       ),

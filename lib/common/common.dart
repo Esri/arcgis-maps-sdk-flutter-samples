@@ -18,7 +18,7 @@ export 'bottom_sheet_settings.dart';
 export 'callout_theme.dart';
 export 'dialogs.dart';
 export 'feature_popup_view.dart';
-export 'loading_indicator.dart';
+export 'loading_overlay.dart';
 export 'map_banner.dart';
 export 'sample_state_support.dart';
 export 'swatch_image.dart';

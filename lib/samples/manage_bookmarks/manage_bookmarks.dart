@@ -73,7 +73,7 @@ class _ManageBookmarksState extends State<ManageBookmarks> {
               ],
             ),
             // Display a progress indicator and prevent interaction until state is ready.
-            LoadingIndicator(visible: !_ready),
+            LoadingOverlay(visible: !_ready),
           ],
         ),
       ),

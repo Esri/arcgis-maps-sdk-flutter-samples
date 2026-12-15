@@ -172,7 +172,7 @@ class _NavigateRouteState extends State<NavigateRoute> with SampleStateSupport {
               ],
             ),
             // Display a progress indicator and prevent interaction until state is ready.
-            LoadingIndicator(visible: !_ready),
+            LoadingOverlay(visible: !_ready),
             // Display a banner with the current status at the top.
             ValueListenableBuilder(
               valueListenable: _statusTextNotifier,

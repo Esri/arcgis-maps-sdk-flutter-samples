@@ -70,7 +70,7 @@ class _ApplyRasterRenderingRuleState extends State<ApplyRasterRenderingRule>
                 buildBottomMenu(),
               ],
             ),
-            LoadingIndicator(visible: !_ready),
+            LoadingOverlay(visible: !_ready),
           ],
         ),
       ),

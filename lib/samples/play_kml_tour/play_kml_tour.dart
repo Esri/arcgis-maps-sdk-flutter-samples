@@ -105,7 +105,7 @@ class _PlayKmlTourState extends State<PlayKmlTour> with SampleStateSupport {
               text: 'Use the buttons to control the tour. Contains audio.',
             ),
             // Display a progress indicator and prevent interaction until state is ready.
-            LoadingIndicator(visible: !_ready),
+            LoadingOverlay(visible: !_ready),
           ],
         ),
       ),

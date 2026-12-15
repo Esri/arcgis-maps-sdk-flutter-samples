@@ -130,7 +130,7 @@ class _RunValveIsolationTraceState extends State<RunValveIsolationTrace>
               ],
             ),
             // Add a loading indicator while the map and utility network are loading.
-            LoadingIndicator(
+            LoadingOverlay(
               visible: _loading,
               text: _loading ? _statusMessage : '',
             ),

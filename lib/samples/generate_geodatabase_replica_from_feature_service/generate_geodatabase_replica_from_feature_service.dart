@@ -158,7 +158,7 @@ class _GenerateGeodatabaseReplicaFromFeatureServiceState
               ],
             ),
             // Display a progress indicator and prevent interaction until state is ready.
-            LoadingIndicator(visible: !_ready),
+            LoadingOverlay(visible: !_ready),
             // Display a progress indicator and a cancel button during generation.
             Visibility(
               visible: _progress != null,

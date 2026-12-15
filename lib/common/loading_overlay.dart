@@ -21,16 +21,16 @@ import 'package:material_ui/material_ui.dart';
 /// - [visible] : A boolean value to determine the visibility of the loading
 ///                 indicator.
 /// - [text] : An optional text message to display below the indicator.
-class LoadingIndicator extends StatefulWidget {
-  const LoadingIndicator({required this.visible, this.text, super.key});
+class LoadingOverlay extends StatefulWidget {
+  const LoadingOverlay({required this.visible, this.text, super.key});
   final bool visible;
   final String? text;
 
   @override
-  State<LoadingIndicator> createState() => _LoadingIndicatorState();
+  State<LoadingOverlay> createState() => _LoadingOverlayState();
 }
 
-class _LoadingIndicatorState extends State<LoadingIndicator> {
+class _LoadingOverlayState extends State<LoadingOverlay> {
   @override
   Widget build(BuildContext context) {
     return Visibility(

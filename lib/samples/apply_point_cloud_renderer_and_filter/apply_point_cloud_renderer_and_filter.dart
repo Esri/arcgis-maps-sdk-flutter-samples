@@ -104,7 +104,7 @@ class _ApplyPointCloudRendererAndFilterState
               ],
             ),
             // Prevent interaction while the point cloud layer is loading.
-            LoadingIndicator(visible: !_ready),
+            LoadingOverlay(visible: !_ready),
           ],
         ),
       ),

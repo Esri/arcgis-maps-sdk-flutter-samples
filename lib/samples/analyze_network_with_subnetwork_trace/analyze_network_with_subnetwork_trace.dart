@@ -317,7 +317,7 @@ class _AnalyzeNetworkWithSubnetworkTraceState
               ],
             ),
             // Loading indicator.
-            LoadingIndicator(visible: !_ready),
+            LoadingOverlay(visible: !_ready),
           ],
         ),
       ),

@@ -146,7 +146,7 @@ class _SnapGeometryEditsWithUtilityNetworkRulesState
             ),
           ),
           // Display a progress indicator and prevent interaction until state is ready.
-          LoadingIndicator(visible: !_ready),
+          LoadingOverlay(visible: !_ready),
           // Display a banner with instructions at the top.
           MapBanner(
             text: _selectedElement == null

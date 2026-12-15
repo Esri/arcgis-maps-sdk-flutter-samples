@@ -111,7 +111,7 @@ class _AddDynamicEntityLayerState extends State<AddDynamicEntityLayer>
               ],
             ),
             // Display a progress indicator and prevent interaction until state is ready.
-            LoadingIndicator(visible: !_ready),
+            LoadingOverlay(visible: !_ready),
             // Display a banner with the current status at the top.
             if (_streamService != null)
               StreamBuilder(

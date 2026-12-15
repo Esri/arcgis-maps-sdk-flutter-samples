@@ -104,7 +104,7 @@ class _GenerateOfflineMapState extends State<GenerateOfflineMap>
               ],
             ),
             // Display a progress indicator and prevent interaction until state is ready.
-            LoadingIndicator(visible: !_ready),
+            LoadingOverlay(visible: !_ready),
             // Display a progress indicator and a cancel button during the offline map generation.
             Visibility(
               visible: _progress != null,

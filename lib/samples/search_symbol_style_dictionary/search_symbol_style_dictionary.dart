@@ -91,7 +91,7 @@ class _SearchSymbolStyleDictionaryState
                 onSearch: _performSearch,
                 onClear: _clear,
               ),
-            LoadingIndicator(visible: !_ready),
+            LoadingOverlay(visible: !_ready),
           ],
         ),
       ),
