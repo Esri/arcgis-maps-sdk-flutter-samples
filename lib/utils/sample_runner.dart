@@ -33,6 +33,23 @@ void main() async {
   // const apiKey = ''; // Your API Key here.
   ArcGISEnvironment.apiKey = apiKey;
 
+  // (Optional) Supply a license key using the --dart-define-from-file command line argument.
+  const licenseKey = String.fromEnvironment('LICENSE_KEY');
+  const advancedEditingExtension = String.fromEnvironment(
+    'ADVANCED_EDITING_EXTENSION',
+  );
+  const analysisExtension = String.fromEnvironment('ANALYSIS_EXTENSION');
+  if (licenseKey.isNotEmpty &&
+      advancedEditingExtension.isNotEmpty &&
+      analysisExtension.isNotEmpty) {
+    ArcGISEnvironment.setLicenseUsingKey(
+      licenseKey,
+      extensions: [advancedEditingExtension, analysisExtension],
+    );
+  } else if (licenseKey.isNotEmpty) {
+    ArcGISEnvironment.setLicenseUsingKey(licenseKey);
+  }
+
   // Supply the directory name of a sample via the --dart-define command line argument
   // e.g. --dart-define=SAMPLE=display_map
   const sampleFolderName = String.fromEnvironment('SAMPLE');
