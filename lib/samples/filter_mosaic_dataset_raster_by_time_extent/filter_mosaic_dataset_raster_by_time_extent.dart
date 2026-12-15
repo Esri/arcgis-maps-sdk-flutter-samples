@@ -123,7 +123,7 @@ class _FilterMosaicDatasetRasterByTimeExtentState
               ],
             ),
             // Block interaction while the raster and its timestamps load.
-            LoadingIndicator(visible: _loading),
+            LoadingOverlay(visible: _loading),
           ],
         ),
       ),
