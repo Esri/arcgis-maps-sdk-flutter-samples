@@ -24,17 +24,17 @@ import 'package:material_ui/material_ui.dart';
 
 const applicationTitle = 'ArcGIS Maps SDK for Flutter Samples';
 
-/// A page that displays a list of sample categories.
+/// A page that displays the samples in a category.
 class SampleViewerPage extends StatefulWidget {
   const SampleViewerPage({
     required this.allSamples,
-    this.category,
+    required this.category,
     this.isSearchable = true,
     super.key,
   });
 
   final List<Sample> allSamples;
-  final SampleCategory? category;
+  final SampleCategory category;
   final bool isSearchable;
 
   @override
@@ -68,12 +68,12 @@ class _SampleViewerPageState extends State<SampleViewerPage> {
     "Let's explore",
   ];
 
-  // Limit keywords 50 characters.
   final int _maxHintLength = 50;
 
-  List<String> _hintMessages = <String>[];
+  late final List<String> _hintMessages;
+  late final List<String> _searchSuggestions;
   int _currentHintIndex = 0;
-  late Timer _hintTimer;
+  Timer? _hintTimer;
 
   // Subscription to listen for changes in favorites if the current category is favorites.
   StreamSubscription<({String sampleKey, bool value})>?
@@ -83,19 +83,15 @@ class _SampleViewerPageState extends State<SampleViewerPage> {
   void initState() {
     super.initState();
 
-    if (widget.category != null) {
-      _filteredSamples = getSamplesByCategory(widget.category);
+    _filteredSamples = getSamplesByCategory(widget.category);
+    _hintMessages = generateSearchHints(_filteredSamples);
+    _searchSuggestions = generateSearchSuggestions(_filteredSamples);
 
-      if (widget.category == .favorites) {
-        // Refresh the list of samples when a favorite is added or removed.
-        _favoriteChangeSubscription = FavoriteRepository
-            .instance
-            .favoriteChanged
-            .listen((_) => onSearchChanged(_textEditingController.text));
-      }
+    if (widget.category == .favorites) {
+      // Refresh the list of samples when a favorite is added or removed.
+      _favoriteChangeSubscription = FavoriteRepository.instance.favoriteChanged
+          .listen((_) => onSearchChanged(_textEditingController.text));
     }
-
-    generateSearchHints();
 
     _searchFocusNode.addListener(() {
       if (_searchFocusNode.hasFocus != _searchHasFocus) {
@@ -103,22 +99,20 @@ class _SampleViewerPageState extends State<SampleViewerPage> {
       }
     });
 
-    _hintTimer = Timer.periodic(const Duration(seconds: 3), (_) {
-      if (!mounted) return;
-
-      if (_hintMessages.isNotEmpty &&
-          !_searchHasFocus &&
-          _textEditingController.text.isEmpty) {
-        setState(() {
-          _currentHintIndex = (_currentHintIndex + 1) % _hintMessages.length;
-        });
-      }
-    });
+    if (widget.isSearchable && _hintMessages.length > 1) {
+      _hintTimer = Timer.periodic(const Duration(seconds: 3), (_) {
+        if (_filteredSamples.isEmpty) {
+          setState(() {
+            _currentHintIndex = (_currentHintIndex + 1) % _hintMessages.length;
+          });
+        }
+      });
+    }
   }
 
   @override
   void dispose() {
-    _hintTimer.cancel();
+    _hintTimer?.cancel();
     _textEditingController.dispose();
     _searchFocusNode.dispose();
     _favoriteChangeSubscription?.cancel().ignore();
@@ -129,15 +123,14 @@ class _SampleViewerPageState extends State<SampleViewerPage> {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: (widget.category != null && widget.category != .all)
-            ? Text(widget.category!.title)
-            : const Text(applicationTitle),
+        title: widget.category == .all
+            ? const Text(applicationTitle)
+            : Text(widget.category.title),
       ),
       body: Column(
         children: [
-          Visibility(
-            visible: widget.isSearchable,
-            child: SafeArea(
+          if (widget.isSearchable)
+            SafeArea(
               bottom: false,
               top: false,
               child: Padding(
@@ -157,31 +150,77 @@ class _SampleViewerPageState extends State<SampleViewerPage> {
                 ),
               ),
             ),
-          ),
+          if (widget.isSearchable &&
+              widget.category != .favorites &&
+              _searchHasFocus &&
+              _textEditingController.text.isEmpty &&
+              _searchSuggestions.isNotEmpty)
+            Padding(
+              padding: const EdgeInsets.fromLTRB(12, 0, 12, 8),
+              child: Row(
+                children: [
+                  const Text('Try'),
+                  const SizedBox(width: 8),
+                  Expanded(
+                    child: Wrap(
+                      spacing: 8,
+                      runSpacing: 0,
+                      children: [
+                        for (final suggestion in _searchSuggestions)
+                          ActionChip(
+                            label: Text(suggestion),
+                            onPressed: () =>
+                                onSearchSuggestionPressed(suggestion),
+                          ),
+                      ],
+                    ),
+                  ),
+                ],
+              ),
+            ),
           Expanded(
             child: Listener(
               onPointerDown: (_) =>
                   FocusManager.instance.primaryFocus?.unfocus(),
-              child:
-                  _filteredSamples.isEmpty &&
-                      _textEditingController.text.isEmpty &&
-                      widget.isSearchable &&
-                      _hintMessages.isNotEmpty
-                  ? Padding(
-                      padding: const EdgeInsets.symmetric(horizontal: 12),
-                      child: AnimatedSwitcher(
-                        duration: const Duration(milliseconds: 400),
-                        child: Text(
-                          _hintMessages[_currentHintIndex],
-                          key: ValueKey(_currentHintIndex),
-                          textAlign: .center,
-                        ),
-                      ),
-                    )
+              child: _filteredSamples.isEmpty
+                  ? _buildEmptyState()
                   : SampleListView(samples: _filteredSamples),
             ),
           ),
         ],
+      ),
+    );
+  }
+
+  Widget _buildEmptyState() {
+    final isEmptyFavorites =
+        widget.category == .favorites && _textEditingController.text.isEmpty;
+
+    return Center(
+      child: SingleChildScrollView(
+        padding: const EdgeInsets.symmetric(horizontal: 12),
+        child: Column(
+          mainAxisSize: .min,
+          children: [
+            Text(
+              isEmptyFavorites
+                  ? 'Your favorite samples will appear here.'
+                  : 'No samples found.',
+              textAlign: .center,
+            ),
+            if (widget.isSearchable && widget.category != .favorites) ...[
+              const SizedBox(height: 8),
+              AnimatedSwitcher(
+                duration: const Duration(milliseconds: 400),
+                child: Text(
+                  _hintMessages[_currentHintIndex],
+                  key: ValueKey(_currentHintIndex),
+                  textAlign: .center,
+                ),
+              ),
+            ],
+          ],
+        ),
       ),
     );
   }
@@ -196,45 +235,30 @@ class _SampleViewerPageState extends State<SampleViewerPage> {
     }
   }
 
+  void onSearchSuggestionPressed(String suggestion) {
+    _textEditingController.text = suggestion;
+    _searchFocusNode.unfocus();
+    onSearchChanged(suggestion);
+  }
+
   void onSearchChanged(String searchText) {
-    var results = <Sample>[];
-    // Restore the initial list of samples if the search text is empty.
-    if (searchText.isEmpty) {
-      if (widget.category == null) {
-        results = [];
-      } else if (widget.category == .all) {
-        results = widget.allSamples;
-      } else {
-        results = getSamplesByCategory(widget.category);
-      }
-    } else {
-      if (widget.category == null || widget.category == .all) {
-        results = widget.allSamples.where((sample) {
-          final lowerSearchText = searchText.toLowerCase();
-          return sample.title.toLowerCase().contains(lowerSearchText) ||
-              sample.category.toLowerCase().contains(lowerSearchText) ||
-              sample.keywords.any(
-                (keyword) => keyword.toLowerCase().contains(lowerSearchText),
-              );
-        }).toList();
-        // If the category is not null, the only samples within the category are searched.
-      } else {
-        results = getSamplesByCategory(widget.category).where((sample) {
-          final lowerSearchText = searchText.toLowerCase();
-          return sample.title.toLowerCase().contains(lowerSearchText) ||
-              sample.keywords.any(
-                (keyword) => keyword.toLowerCase().contains(lowerSearchText),
-              );
-        }).toList();
-      }
+    var results = getSamplesByCategory(widget.category);
+    if (searchText.isNotEmpty) {
+      final lowerSearchText = searchText.toLowerCase();
+      results = results.where((sample) {
+        return sample.title.toLowerCase().contains(lowerSearchText) ||
+            (widget.category == .all &&
+                sample.category.toLowerCase().contains(lowerSearchText)) ||
+            sample.keywords.any(
+              (keyword) => keyword.toLowerCase().contains(lowerSearchText),
+            );
+      }).toList();
     }
     setState(() => _filteredSamples = results);
   }
 
-  List<Sample> getSamplesByCategory(SampleCategory? category) {
+  List<Sample> getSamplesByCategory(SampleCategory category) {
     switch (category) {
-      case null:
-        return [];
       case .all:
         return widget.allSamples;
       case .favorites:
@@ -249,19 +273,20 @@ class _SampleViewerPageState extends State<SampleViewerPage> {
     }
   }
 
-  void generateSearchHints() {
+  List<String> generateSearchHints(List<Sample> samples) {
     if (widget.category == .favorites) {
-      _hintMessages = ['Your favorite samples will appear here.'];
-      return;
+      return ['Try a different search.'];
+    }
+    if (samples.isEmpty) {
+      return ['Try another category.'];
     }
 
     final uniqueHints = <String>{};
     final random = Random();
 
-    for (final sample in widget.allSamples) {
+    for (final sample in samples) {
       final title = sample.title;
 
-      // Generate a hint from title (if short).
       if (title.length <= _maxHintLength) {
         final useQuestion = random.nextBool();
         final prefix = useQuestion
@@ -276,6 +301,30 @@ class _SampleViewerPageState extends State<SampleViewerPage> {
 
     final hintsList = uniqueHints.toList()..shuffle();
 
-    _hintMessages = ['Type to explore samples.', ...hintsList.take(6)];
+    return ['Try a different search.', ...hintsList.take(6)];
+  }
+
+  List<String> generateSearchSuggestions(List<Sample> samples) {
+    final suggestions = <String>{};
+    for (final sample in samples) {
+      for (final keyword in sample.keywords) {
+        final suggestion = keyword.trim();
+        if (suggestion.isNotEmpty && suggestion.length <= 24) {
+          suggestions.add(suggestion);
+        }
+      }
+    }
+
+    if (suggestions.length < 3) {
+      for (final sample in samples) {
+        final title = sample.title.trim();
+        if (title.isNotEmpty && title.length <= 24) {
+          suggestions.add(title);
+        }
+      }
+    }
+
+    final suggestionList = suggestions.toList()..shuffle(Random());
+    return suggestionList.take(3).toList();
   }
 }
