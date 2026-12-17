@@ -71,7 +71,6 @@ class _SampleViewerPageState extends State<SampleViewerPage> {
   final int _maxHintLength = 50;
 
   late final List<String> _hintMessages;
-  late final List<String> _searchSuggestions;
   int _currentHintIndex = 0;
   Timer? _hintTimer;
 
@@ -85,7 +84,6 @@ class _SampleViewerPageState extends State<SampleViewerPage> {
 
     _filteredSamples = getSamplesByCategory(widget.category);
     _hintMessages = generateSearchHints(_filteredSamples);
-    _searchSuggestions = generateSearchSuggestions(_filteredSamples);
 
     if (widget.category == .favorites) {
       // Refresh the list of samples when a favorite is added or removed.
@@ -94,8 +92,9 @@ class _SampleViewerPageState extends State<SampleViewerPage> {
     }
 
     _searchFocusNode.addListener(() {
-      if (_searchFocusNode.hasFocus != _searchHasFocus) {
-        setState(() => _searchHasFocus = _searchFocusNode.hasFocus);
+      final hasFocus = _searchFocusNode.hasFocus;
+      if (hasFocus != _searchHasFocus) {
+        setState(() => _searchHasFocus = hasFocus);
       }
     });
 
@@ -144,34 +143,6 @@ class _SampleViewerPageState extends State<SampleViewerPage> {
                     ),
                   ),
                 ),
-              ),
-            ),
-          if (widget.isSearchable &&
-              widget.category != .favorites &&
-              _searchHasFocus &&
-              _textEditingController.text.isEmpty &&
-              _searchSuggestions.isNotEmpty)
-            Padding(
-              padding: const EdgeInsets.fromLTRB(12, 0, 12, 8),
-              child: Row(
-                children: [
-                  const Text('Try'),
-                  const SizedBox(width: 8),
-                  Expanded(
-                    child: Wrap(
-                      spacing: 8,
-                      runSpacing: 0,
-                      children: [
-                        for (final suggestion in _searchSuggestions)
-                          ActionChip(
-                            label: Text(suggestion),
-                            onPressed: () =>
-                                onSearchSuggestionPressed(suggestion),
-                          ),
-                      ],
-                    ),
-                  ),
-                ],
               ),
             ),
           Expanded(
@@ -229,12 +200,6 @@ class _SampleViewerPageState extends State<SampleViewerPage> {
     } else {
       _searchFocusNode.requestFocus();
     }
-  }
-
-  void onSearchSuggestionPressed(String suggestion) {
-    _textEditingController.text = suggestion;
-    _searchFocusNode.unfocus();
-    onSearchChanged(suggestion);
   }
 
   void onSearchChanged(String searchText) {
@@ -298,29 +263,5 @@ class _SampleViewerPageState extends State<SampleViewerPage> {
     final hintsList = uniqueHints.toList()..shuffle();
 
     return ['Try a different search.', ...hintsList.take(6)];
-  }
-
-  List<String> generateSearchSuggestions(List<Sample> samples) {
-    final suggestions = <String>{};
-    for (final sample in samples) {
-      for (final keyword in sample.keywords) {
-        final suggestion = keyword.trim();
-        if (suggestion.isNotEmpty && suggestion.length <= 24) {
-          suggestions.add(suggestion);
-        }
-      }
-    }
-
-    if (suggestions.length < 3) {
-      for (final sample in samples) {
-        final title = sample.title.trim();
-        if (title.isNotEmpty && title.length <= 24) {
-          suggestions.add(title);
-        }
-      }
-    }
-
-    final suggestionList = suggestions.toList()..shuffle(Random());
-    return suggestionList.take(3).toList();
   }
 }

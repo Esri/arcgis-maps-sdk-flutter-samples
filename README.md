@@ -34,7 +34,7 @@ The app can be run on an iOS or Android simulator or device. Note: you will need
   - Note that "Sample Viewer App (release)" can only be run on a device
 - Click the run button or press F5
 
-To search across all categories, open **All** on the home screen and use the search field. When the empty search field is focused, tappable keyword suggestions appear below it. If no samples match, search suggestions appear in the results area.
+To search across all categories, open **All** on the home screen and use the search field. If no samples match, search hints appear in the results area.
 
 ## Running individual samples
 
