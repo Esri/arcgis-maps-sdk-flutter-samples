@@ -37,20 +37,27 @@ class _LoadingOverlayState extends State<LoadingOverlay> {
       visible: widget.visible,
       child: SizedBox.expand(
         child: ColoredBox(
-          color: Colors.white30,
+          color: Theme.of(context).colorScheme.scrim.withValues(alpha: 0.32),
           child: Center(
-            child: Column(
-              mainAxisSize: .min,
-              children: [
-                const CircularProgressIndicator(),
-                if (widget.text != null) ...[
-                  const SizedBox(height: 16),
-                  Text(
-                    widget.text!,
-                    style: Theme.of(context).textTheme.bodyMedium,
-                  ),
-                ],
-              ],
+            child: Material(
+              color: Theme.of(context).colorScheme.surfaceContainerHigh,
+              borderRadius: BorderRadius.circular(12),
+              child: Padding(
+                padding: const EdgeInsets.all(20),
+                child: Column(
+                  mainAxisSize: .min,
+                  children: [
+                    const CircularProgressIndicator(),
+                    if (widget.text != null) ...[
+                      const SizedBox(height: 16),
+                      Text(
+                        widget.text!,
+                        style: Theme.of(context).textTheme.bodyMedium,
+                      ),
+                    ],
+                  ],
+                ),
+              ),
             ),
           ),
         ),
