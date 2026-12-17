@@ -122,11 +122,7 @@ class _SampleViewerPageState extends State<SampleViewerPage> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(
-        title: widget.category == .all
-            ? const Text(applicationTitle)
-            : Text(widget.category.title),
-      ),
+      appBar: AppBar(title: Text(widget.category.title)),
       body: Column(
         children: [
           if (widget.isSearchable)
