@@ -40,13 +40,7 @@ class _AboutInfoState extends State<AboutInfo> {
         Row(
           mainAxisAlignment: .spaceEvenly,
           children: [
-            Text(
-              'Version',
-              style: TextStyle(
-                color: Theme.of(context).primaryColor,
-                fontWeight: .bold,
-              ),
-            ),
+            const Text('Version', style: TextStyle(fontWeight: .bold)),
             FutureBuilder(
               future: _packageInfoFuture,
               builder: (context, snapshot) {
