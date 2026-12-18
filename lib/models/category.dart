@@ -25,7 +25,7 @@ enum SampleCategory(
   favorites(
     'Favorites',
     Icons.favorite,
-    'assets/category_images/all_background.webp',
+    'assets/category_images/favorites_background.webp',
   ),
   accessibility(
     'Accessibility',
