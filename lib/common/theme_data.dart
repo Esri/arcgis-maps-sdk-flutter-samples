@@ -47,6 +47,10 @@ ThemeData _buildTheme(ColorScheme colorScheme, Color brandColor) {
 
     scaffoldBackgroundColor: colorScheme.surface,
 
+    dividerTheme: DividerThemeData(
+      color: colorScheme.onSurface.withValues(alpha: 0.8),
+    ),
+
     // Keep the app bar brand color consistent across modes.
     appBarTheme: const AppBarTheme(
       backgroundColor: _lightBrandColor,
