@@ -21,12 +21,9 @@ import 'package:arcgis_maps_sdk_flutter_samples/widgets/category_transition_page
 import 'package:arcgis_maps_sdk_flutter_samples/widgets/code_view_page.dart';
 import 'package:arcgis_maps_sdk_flutter_samples/widgets/downloadable_resources_page.dart';
 import 'package:arcgis_maps_sdk_flutter_samples/widgets/readme_page.dart';
-import 'package:arcgis_maps_sdk_flutter_samples/widgets/ripple_transition_page.dart';
 import 'package:arcgis_maps_sdk_flutter_samples/widgets/sample_detail_page.dart';
 import 'package:arcgis_maps_sdk_flutter_samples/widgets/sample_viewer_page.dart';
-import 'package:flutter/services.dart';
 import 'package:go_router/go_router.dart';
-import 'package:material_ui/material_ui.dart';
 
 GoRouter routerConfig(List<Sample> allSamples) {
   return GoRouter(
@@ -37,18 +34,6 @@ GoRouter routerConfig(List<Sample> allSamples) {
         path: '/',
         builder: (context, state) => const SampleViewerApp(),
         routes: [
-          // Route to the SampleViewerPage in "search" mode.
-          GoRoute(
-            path: 'search',
-            pageBuilder: (context, state) {
-              final position = state.extra as Offset? ?? Offset.zero;
-
-              return RippleTransitionPage(
-                position: position,
-                child: SampleViewerPage(allSamples: allSamples),
-              );
-            },
-          ),
           // Route to the SampleViewerPage with the given category.
           GoRoute(
             path: 'category/:category',
