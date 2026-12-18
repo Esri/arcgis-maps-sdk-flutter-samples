@@ -131,7 +131,7 @@ class _SetUpLocationDrivenGeotriggersState
             Column(
               children: [
                 ColoredBox(
-                  color: const Color.fromARGB(200, 255, 255, 255),
+                  color: ColorScheme.of(context).surface.withValues(alpha: 0.7),
                   child: SafeArea(
                     left: false,
                     right: false,
@@ -263,6 +263,7 @@ class _SetUpLocationDrivenGeotriggersState
               _currentSections.isEmpty
                   ? 'Not currently in a section'
                   : _currentSections.keys.last,
+              style: Theme.of(context).textTheme.titleMedium,
             ),
           ],
         ),
@@ -281,9 +282,17 @@ class _SetUpLocationDrivenGeotriggersState
         Column(
           mainAxisAlignment: MainAxisAlignment.center,
           children: _currentPois.isEmpty
-              ? [const Text('No Points of Interest nearby')]
+              ? [
+                  Text(
+                    'No Points of Interest nearby',
+                    style: Theme.of(context).textTheme.titleMedium,
+                  ),
+                ]
               : _currentPois.keys.map((featureName) {
-                  return Text(featureName);
+                  return Text(
+                    featureName,
+                    style: Theme.of(context).textTheme.titleMedium,
+                  );
                 }).toList(),
         ),
       ],
