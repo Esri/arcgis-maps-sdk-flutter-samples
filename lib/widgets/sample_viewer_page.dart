@@ -68,11 +68,17 @@ class _SampleViewerPageState extends State<SampleViewerPage> {
     "Let's explore",
   ];
 
+  // Limit keywords 50 characters.
   final int _maxHintLength = 50;
 
-  late final List<String> _hintMessages;
+  late final List<String> _hintMessages = _generateSearchHints(
+    _filteredSamples,
+  );
   int _currentHintIndex = 0;
   Timer? _hintTimer;
+
+  bool get _showsSearchHints =>
+      widget.isSearchable && widget.category != .favorites;
 
   // Subscription to listen for changes in favorites if the current category is favorites.
   StreamSubscription<({String sampleKey, bool value})>?
@@ -83,7 +89,6 @@ class _SampleViewerPageState extends State<SampleViewerPage> {
     super.initState();
 
     _filteredSamples = getSamplesByCategory(widget.category);
-    _hintMessages = generateSearchHints(_filteredSamples);
 
     if (widget.category == .favorites) {
       // Refresh the list of samples when a favorite is added or removed.
@@ -98,7 +103,7 @@ class _SampleViewerPageState extends State<SampleViewerPage> {
       }
     });
 
-    if (widget.isSearchable && _hintMessages.length > 1) {
+    if (_showsSearchHints && _hintMessages.length > 1) {
       _hintTimer = Timer.periodic(const Duration(seconds: 3), (_) {
         if (_filteredSamples.isEmpty) {
           setState(() {
@@ -175,7 +180,7 @@ class _SampleViewerPageState extends State<SampleViewerPage> {
                   : 'No samples found.',
               textAlign: .center,
             ),
-            if (widget.isSearchable && widget.category != .favorites) ...[
+            if (_showsSearchHints) ...[
               const SizedBox(height: 8),
               AnimatedSwitcher(
                 duration: const Duration(milliseconds: 400),
@@ -234,10 +239,7 @@ class _SampleViewerPageState extends State<SampleViewerPage> {
     }
   }
 
-  List<String> generateSearchHints(List<Sample> samples) {
-    if (widget.category == .favorites) {
-      return ['Try a different search.'];
-    }
+  List<String> _generateSearchHints(List<Sample> samples) {
     if (samples.isEmpty) {
       return ['Try another category.'];
     }
