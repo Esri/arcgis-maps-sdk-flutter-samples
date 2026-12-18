@@ -21,7 +21,7 @@ enum SampleCategory(
   final IconData icon,
   final String backgroundImage,
 ) {
-  all('All', Icons.apps, 'assets/category_images/all_background.webp'),
+  all('Browse All', Icons.apps, 'assets/category_images/all_background.webp'),
   favorites(
     'Favorites',
     Icons.favorite,
