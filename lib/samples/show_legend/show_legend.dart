@@ -102,6 +102,7 @@ class _ShowLegendState extends State<ShowLegend> with SampleStateSupport {
     final legendsDropDown = <DropdownMenuEntry<LegendInfo>>[];
     // To use a DropdownMenu to present the legend, we disable each entry but use the enabled text style.
     final textTheme = Theme.of(context).textTheme;
+    final colorScheme = Theme.of(context).colorScheme;
     // Get the legend info for each layer and add it to the legends dropdown list.
     for (final layer in operationalLayersList) {
       // Get the legend info for the current layer.
@@ -112,7 +113,12 @@ class _ShowLegendState extends State<ShowLegend> with SampleStateSupport {
           value: layerLegends.first,
           label: layer.name,
           enabled: false,
-          labelWidget: Text(layer.name, style: textTheme.titleMedium),
+          labelWidget: Text(
+            layer.name,
+            style: textTheme.titleMedium?.copyWith(
+              color: colorScheme.onSurface,
+            ),
+          ),
         ),
       );
 
@@ -143,7 +149,12 @@ class _ShowLegendState extends State<ShowLegend> with SampleStateSupport {
                 else
                   const SizedBox.shrink(),
                 // Add the legend name to the dropdown list.
-                Text(legend.name, style: textTheme.bodyMedium),
+                Text(
+                  legend.name,
+                  style: textTheme.bodyMedium?.copyWith(
+                    color: colorScheme.onSurface,
+                  ),
+                ),
               ],
             ),
           ),
