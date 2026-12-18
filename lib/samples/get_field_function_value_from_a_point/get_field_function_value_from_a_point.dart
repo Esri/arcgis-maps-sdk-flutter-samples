@@ -40,7 +40,7 @@ class _GetFieldFunctionValueFromAPointState
   late ArcGISPoint _aircraftPosition;
   final _aircraftGraphic = Graphic();
 
-  // Share the altitude between the slider and the clearance analysis.
+  // The aircraft's altitude as provided by a FloatSupplier.
   final _aircraftAltitude = FloatSupplier(2000);
 
   // Sample the elevation and clearance fields at the aircraft position.
