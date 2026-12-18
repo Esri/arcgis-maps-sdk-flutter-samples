@@ -23,8 +23,8 @@ The `LoadStatus` is `loaded` when any of the following criteria are met:
 ## Relevant API
 
 * [ArcGISMap](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISMap-class.html)
-* [Loadable.onLoadStatusChanged](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/Loadable/onLoadStatusChanged.html)
 * [ArcGISMapView](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISMapView-class.html)
+* [Loadable.onLoadStatusChanged](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/Loadable/onLoadStatusChanged.html)
 * [LoadStatus](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/LoadStatus.html)
 
 ## Tags

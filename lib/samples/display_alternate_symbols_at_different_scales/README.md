@@ -33,8 +33,8 @@ Zoom in and out of the map to see alternate symbols at each scale. The symbology
 
 ## Relevant API
 
-* [GeoViewController.onViewpointChanged](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/GeoViewController/onViewpointChanged.html)
 * [FeatureLayer](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/FeatureLayer-class.html)
+* [GeoViewController.onViewpointChanged](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/GeoViewController/onViewpointChanged.html)
 * [MultilayerPointSymbol](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/MultilayerPointSymbol-class.html)
 * [ServiceFeatureTable](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ServiceFeatureTable-class.html)
 * [SimpleMarkerSymbol](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/SimpleMarkerSymbol-class.html)

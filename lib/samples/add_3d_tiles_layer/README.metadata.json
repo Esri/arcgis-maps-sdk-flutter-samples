@@ -12,7 +12,7 @@
         "layers",
         "scene",
         "service",
-        "ArcGISSceneView",        
+        "ArcGISSceneView",
         "Ogc3DTilesLayer"
     ],
     "redirect_from": [],

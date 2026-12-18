@@ -10,17 +10,17 @@
         "recursion",
         "recursive",
         "sublayers",
-        "ArcGISMapViewController.identifyLayers",
+        "GeoViewController.identifyLayers",
         "IdentifyLayerResult",
-        "IdentifyLayerResult.layerContent.name",
-        "IdentifyLayerResult.sublayerResults"
+        "IdentifyLayerResult.sublayerResults",
+        "LayerContent.name"
     ],
     "redirect_from": [],
     "relevant_apis": [
-        "ArcGISMapViewController.identifyLayers",
+        "GeoViewController.identifyLayers",
         "IdentifyLayerResult",
-        "IdentifyLayerResult.layerContent.name",
-        "IdentifyLayerResult.sublayerResults"
+        "IdentifyLayerResult.sublayerResults",
+        "LayerContent.name"
     ],
     "snippets": [
         "identify_layer_features.dart"

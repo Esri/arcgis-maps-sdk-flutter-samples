@@ -21,14 +21,14 @@ The sample will load the downloaded KMZ file. When a tour is found, the _Play_ b
 
 ## Relevant API
 
-* KmlTour
-* KmlTour.onTourStatusChanged
-* KmlTour.tourStatus
-* KmlTourController
-* KmlTourController.pause()
-* KmlTourController.play()
-* KmlTourController.reset()
-* KmlTourController.tour
+* [KmlTour](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/KmlTour-class.html)
+* [KmlTour.onTourStatusChanged](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/KmlTour/onTourStatusChanged.html)
+* [KmlTour.tourStatus](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/KmlTour/tourStatus.html)
+* [KmlTourController](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/KmlTourController-class.html)
+* [KmlTourController.pause()](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/KmlTourController/pause.html)
+* [KmlTourController.play()](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/KmlTourController/play.html)
+* [KmlTourController.reset()](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/KmlTourController/reset.html)
+* [KmlTourController.tour](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/KmlTourController/tour.html)
 
 ## Offline data
 

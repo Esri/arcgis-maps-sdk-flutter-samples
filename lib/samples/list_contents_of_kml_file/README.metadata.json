@@ -23,10 +23,10 @@
         "KmlPlacemark",
         "KmlScreenOverlay"
     ],
-    "redirect_from": [],
     "offline_data": [
         "b3ebedc3bed940fa985d824d55c44a2f"
     ],
+    "redirect_from": [],
     "relevant_apis": [
         "KmlContainer",
         "KmlDataset",

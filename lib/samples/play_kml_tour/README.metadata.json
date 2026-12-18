@@ -23,7 +23,9 @@
         "KmlTourController.reset()",
         "KmlTourController.tour"
     ],
-    "offline_data": ["f10b1d37fdd645c9bc9b189fb546307c"],
+    "offline_data": [
+        "f10b1d37fdd645c9bc9b189fb546307c"
+    ],
     "redirect_from": [],
     "relevant_apis": [
         "KmlTour",

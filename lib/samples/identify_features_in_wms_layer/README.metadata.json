@@ -9,7 +9,7 @@
         "OGC",
         "WMS",
         "web map service",
-        "ArcGISMapViewController.identifyLayer",
+        "GeoViewController.identifyLayer",
         "IdentifyLayerResult",
         "IdentifyLayerResult.geoElements",
         "WmsFeature",
@@ -18,7 +18,7 @@
     ],
     "redirect_from": [],
     "relevant_apis": [
-        "ArcGISMapViewController.identifyLayer",
+        "GeoViewController.identifyLayer",
         "IdentifyLayerResult",
         "IdentifyLayerResult.geoElements",
         "WmsFeature",

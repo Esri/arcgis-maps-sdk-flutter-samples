@@ -23,11 +23,11 @@ When the sample starts, the mosaic dataset raster is displayed in a map view and
 
 ## Relevant API
 
-* ArcGISMap
-* ArcGISMapView
-* MosaicDatasetRaster
-* RasterLayer
-* TimeAware
+* [ArcGISMap](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISMap-class.html)
+* [ArcGISMapView](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISMapView-class.html)
+* [MosaicDatasetRaster](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/MosaicDatasetRaster-class.html)
+* [RasterLayer](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/RasterLayer-class.html)
+* [TimeAware](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/TimeAware-class.html)
 
 ## About the data
 

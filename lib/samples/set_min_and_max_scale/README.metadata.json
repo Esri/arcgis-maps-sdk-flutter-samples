@@ -14,15 +14,15 @@
         "viewpoint",
         "ArcGISMap",
         "ArcGISMapView",
-        "Basemap",        
-        "ViewPoint"
+        "Basemap",
+        "Viewpoint"
     ],
     "redirect_from": [],
     "relevant_apis": [
         "ArcGISMap",
         "ArcGISMapView",
-        "Basemap",        
-        "ViewPoint"
+        "Basemap",
+        "Viewpoint"
     ],
     "snippets": [
         "set_min_and_max_scale.dart"

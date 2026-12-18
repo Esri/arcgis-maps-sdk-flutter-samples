@@ -21,11 +21,11 @@
         "ArcGISSceneView",
         "Grid",
         "LatitudeLongitudeGrid",
-        "MGRSGrid",
+        "MgrsGrid",
         "SimpleLineSymbol",
         "TextSymbol",
-        "USNGGrid",
-        "UTMGrid"
+        "UsngGrid",
+        "UtmGrid"
     ],
     "redirect_from": [],
     "relevant_apis": [
@@ -33,11 +33,11 @@
         "ArcGISSceneView",
         "Grid",
         "LatitudeLongitudeGrid",
-        "MGRSGrid",
+        "MgrsGrid",
         "SimpleLineSymbol",
         "TextSymbol",
-        "USNGGrid",
-        "UTMGrid"
+        "UsngGrid",
+        "UtmGrid"
     ],
     "snippets": [
         "show_grid.dart"

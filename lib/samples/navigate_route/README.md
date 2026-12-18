@@ -30,8 +30,8 @@ Tap 'Start Routing' to simulate traveling and to receive directions from a prese
 
 * [DestinationStatus](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/DestinationStatus.html)
 * [DirectionManeuver](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/DirectionManeuver-class.html)
-* [LocationDisplay](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/LocationDisplay-class.html)
 * [LocationDataSource](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/LocationDataSource-class.html)
+* [LocationDisplay](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/LocationDisplay-class.html)
 * [ReroutingStrategy](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ReroutingStrategy.html)
 * [RouteParameters](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/RouteParameters-class.html)
 * [RouteTask](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/RouteTask-class.html)

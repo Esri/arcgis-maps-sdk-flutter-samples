@@ -16,21 +16,21 @@
         "symbology",
         "Graphic.attributes",
         "GraphicsOverlay",
-        "SceneProperties",
-        "SceneProperties.headingExpression",
-        "SceneProperties.pitchExpression",
-        "SimpleRenderer",
-        "SimpleRenderer.sceneProperties"
+        "GraphicsOverlay.sceneProperties",
+        "Renderer.sceneProperties",
+        "RendererSceneProperties.headingExpression",
+        "RendererSceneProperties.pitchExpression",
+        "SimpleRenderer"
     ],
     "redirect_from": [],
     "relevant_apis": [
         "Graphic.attributes",
         "GraphicsOverlay",
-        "SceneProperties",
-        "SceneProperties.headingExpression",
-        "SceneProperties.pitchExpression",
-        "SimpleRenderer",
-        "SimpleRenderer.sceneProperties"
+        "GraphicsOverlay.sceneProperties",
+        "Renderer.sceneProperties",
+        "RendererSceneProperties.headingExpression",
+        "RendererSceneProperties.pitchExpression",
+        "SimpleRenderer"
     ],
     "snippets": [
         "apply_scene_property_expressions.dart"

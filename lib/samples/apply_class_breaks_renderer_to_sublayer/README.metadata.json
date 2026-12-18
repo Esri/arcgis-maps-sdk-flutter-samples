@@ -16,14 +16,14 @@
         "ArcGISMapImageLayer",
         "ArcGISMapImageSublayer",
         "ClassBreaksRenderer",
-        "ClassBreaksRenderer.ClassBreak"
+        "ClassBreaksRenderer.classBreaks"
     ],
     "redirect_from": [],
     "relevant_apis": [
         "ArcGISMapImageLayer",
         "ArcGISMapImageSublayer",
         "ClassBreaksRenderer",
-        "ClassBreaksRenderer.ClassBreak"
+        "ClassBreaksRenderer.classBreaks"
     ],
     "snippets": [
         "apply_class_breaks_renderer_to_sublayer.dart"

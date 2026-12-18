@@ -16,23 +16,23 @@
         "interactions",
         "pan",
         "zoom",
+        "ArcGISMapView",
+        "ArcGISSceneView",
         "GeoViewController",
-        "MapView",
-        "SceneView",
-        "getCurrentViewpoint",
-        "onNavigationChanged",
-        "onViewpointChanged",
-        "setViewpoint"
+        "GeoViewController.getCurrentViewpoint",
+        "GeoViewController.onNavigationChanged",
+        "GeoViewController.onViewpointChanged",
+        "GeoViewController.setViewpoint"
     ],
     "redirect_from": [],
     "relevant_apis": [
+        "ArcGISMapView",
+        "ArcGISSceneView",
         "GeoViewController",
-        "MapView",
-        "SceneView",
-        "getCurrentViewpoint",
-        "onNavigationChanged",
-        "onViewpointChanged",
-        "setViewpoint"
+        "GeoViewController.getCurrentViewpoint",
+        "GeoViewController.onNavigationChanged",
+        "GeoViewController.onViewpointChanged",
+        "GeoViewController.setViewpoint"
     ],
     "snippets": [
         "match_viewpoint_of_geo_views.dart"

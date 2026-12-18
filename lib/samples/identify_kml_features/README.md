@@ -30,8 +30,8 @@ Note: There are several types of KML features. This sample only identifies featu
 * [GeoViewController.identifyLayer](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/GeoViewController/identifyLayer.html)
 * [IdentifyLayerResult](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/IdentifyLayerResult-class.html)
 * [KmlLayer](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/KmlLayer-class.html)
-* [KmlPlacemark](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/KmlPlacemark-class.html)
 * [KmlNode.balloonContent](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/KmlNode/balloonContent.html)
+* [KmlPlacemark](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/KmlPlacemark-class.html)
 
 ## About the data
 

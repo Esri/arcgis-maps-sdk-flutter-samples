@@ -15,14 +15,14 @@
         "popup",
         "tap",
         "ArcGISMapView",
-        "ArcGISMapViewController.callout",
+        "Callout",
         "GeometryEngine.project"
     ],
     "redirect_from": [],
     "relevant_apis": [
         "ArcGISMapView",
-        "ArcGISMapViewController.callout",
-        "GeometryEngine.project"        
+        "Callout",
+        "GeometryEngine.project"
     ],
     "snippets": [
         "show_callout.dart"
