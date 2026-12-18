@@ -186,6 +186,8 @@ class _GetFieldFunctionValueFromAPointState
 
       // Mark the center of the terrain as the first sampling location.
       _aircraftPosition = elevation.extent.center;
+
+      // Create the aircraft graphic with the initial position and symbol.
       _aircraftGraphic
         ..geometry = _aircraftPosition
         ..symbol = (PictureMarkerSymbol.withImage(helicopter)
@@ -239,20 +241,24 @@ class _GetFieldFunctionValueFromAPointState
         )..opacity = 0.5,
       ]);
 
-      // Listen for changes in the analysis view state and add the overlay to the map view.
-      _analysisSubscription = _mapViewController.onAnalysisViewStateChanged
-          .listen(onAnalysisViewStateChanged);
+      // Add the overlay to the map view.
       _mapViewController.analysisOverlays.add(analysisOverlay);
 
-      // Center the view and display the first sample.
+      // Listen for changes in the analysis view state.
+      _analysisSubscription = _mapViewController.onAnalysisViewStateChanged
+          .listen(onAnalysisViewStateChanged);
+
+      // Center the view on the aircraft's initial position.
       await _mapViewController.setViewpointCenter(
         _aircraftPosition,
         scale: 50000,
       );
       if (!mounted) return;
 
-      // Sample the fields at the initial aircraft position.
+      // Sample the fields at the initial position.
       await sampleFields();
+
+      // Mark the sample as ready.
       if (mounted) setState(() => _ready = true);
     } on Exception catch (error) {
       if (mounted) {
