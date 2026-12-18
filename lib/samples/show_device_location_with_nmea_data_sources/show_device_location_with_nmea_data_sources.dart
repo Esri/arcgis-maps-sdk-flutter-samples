@@ -276,7 +276,7 @@ class NmeaLocationDetails extends StatelessWidget {
     return Column(
       children: [
         ColoredBox(
-          color: const Color.fromARGB(200, 255, 255, 255),
+          color: Theme.of(context).colorScheme.surface,
           child: SafeArea(
             left: false,
             right: false,
