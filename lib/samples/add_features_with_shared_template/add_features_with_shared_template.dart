@@ -165,52 +165,38 @@ class _AddFeaturesWithSharedTemplateState
     return BottomSheetSettings(
       title: 'Select a shared template',
       onCloseIconPressed: () => setState(() => _settingsVisible = false),
-      settingsWidgets: (context) {
-        return [
-          Padding(
-            padding: const EdgeInsets.all(12),
-            child: Column(
-              spacing: 10,
-              children: [
-                // Loop through the template items and create a button that starts editing using the template.
-                for (final templateItem in _templateItems) ...[
-                  ElevatedButton(
-                    onPressed: () => _startEditingUsingTemplate(templateItem),
-                    child: Padding(
-                      padding: const EdgeInsets.all(10),
-                      child: Row(
-                        spacing: 20,
-                        mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                        children: [
-                          // If a swatch is available for the template display it.
-                          // Otherwise use a default image/icon.
-                          if (templateItem.swatch != null)
-                            Image.memory(
-                              templateItem.swatch!.getEncodedBuffer(),
-                            )
-                          else
-                            const Icon(Icons.add),
-                          Column(
-                            spacing: 10,
-                            children: [
-                              // Display the name and type of the template.
-                              Text(templateItem.template.name),
-                              Text(
-                                'Template type: ${templateItem.template.type.name}',
-                                style: Theme.of(context).textTheme.bodySmall,
-                              ),
-                            ],
-                          ),
-                        ],
-                      ),
-                    ),
+      settingsWidgets: (context) => [
+        // Loop through the template items and create a tile that starts editing using the template when tapped.
+        for (final templateItem in _templateItems)
+          Card(
+            child: ListTile(
+              leading: SizedBox.square(
+                dimension: 40,
+                // Use a light background so dark swatches remain visible.
+                child: DecoratedBox(
+                  decoration: BoxDecoration(
+                    color: Colors.white,
+                    borderRadius: BorderRadius.circular(4),
                   ),
-                ],
-              ],
+                  // If a swatch is available for the template display it.
+                  // Otherwise use a default image/icon.
+                  child: templateItem.swatch != null
+                      ? Image.memory(
+                          templateItem.swatch!.getEncodedBuffer(),
+                          fit: .contain,
+                        )
+                      : const Icon(Icons.add, color: Colors.black87),
+                ),
+              ),
+              // Display the name and type of the template.
+              title: Text(templateItem.template.name),
+              subtitle: Text(
+                'Template type: ${templateItem.template.type.name}',
+              ),
+              onTap: () => _startEditingUsingTemplate(templateItem),
             ),
           ),
-        ];
-      },
+      ],
     );
   }
 
