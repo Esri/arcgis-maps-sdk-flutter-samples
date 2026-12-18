@@ -169,7 +169,8 @@ def check_apis(apis_string: str) -> Set[str]:
         raise Exception('Empty line in APIs.')
     if len(apis) > len(s):
         raise Exception('Duplicate APIs.')
-    if stripped_apis != sorted(stripped_apis, key=str.casefold):
+    if stripped_apis != sorted(
+            stripped_apis, key=lambda api: parse_apis(api)[0].casefold()):
         raise Exception('APIs are not sorted.')
     return s
 
