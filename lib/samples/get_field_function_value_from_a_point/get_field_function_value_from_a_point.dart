@@ -138,31 +138,6 @@ class _GetFieldFunctionValueFromAPointState
     );
   }
 
-  Widget buildSettings(BuildContext context) {
-    // Read the altitude supplier to use in the altitude slider.
-    final altitude = _aircraftAltitude.value!;
-    final altitudeLabel = '${altitude.toStringAsFixed(0)} m';
-
-    return BottomSheetSettings(
-      onCloseIconPressed: () => setState(() => _settingsVisible = false),
-      settingsWidgets: (context) => [
-        // A slider to adjust the aircraft altitude.
-        Text('Aircraft altitude (MSL): $altitudeLabel'),
-        Slider(
-          value: altitude,
-          min: 1500,
-          max: 2595,
-          divisions: 100,
-          label: altitudeLabel,
-          onChanged: (value) {
-            setState(() => _aircraftAltitude.value = value);
-            sampleFields().ignore();
-          },
-        ),
-      ],
-    );
-  }
-
   Future<void> onMapViewReady() async {
     try {
       // Read the terrain raster from the downloaded archive.
@@ -181,8 +156,6 @@ class _GetFieldFunctionValueFromAPointState
       // Create the map and set it on the map view controller.
       final map = ArcGISMap.withBasemapStyle(.arcGISHillshadeDark);
       _mapViewController.arcGISMap = map;
-      await map.load();
-      if (!mounted) return;
 
       // Mark the center of the terrain as the first sampling location.
       _aircraftPosition = elevation.extent.center;
@@ -253,7 +226,6 @@ class _GetFieldFunctionValueFromAPointState
         _aircraftPosition,
         scale: 50000,
       );
-      if (!mounted) return;
 
       // Sample the fields at the initial position.
       await sampleFields();
@@ -346,5 +318,30 @@ class _GetFieldFunctionValueFromAPointState
     } finally {
       _sampling = false;
     }
+  }
+
+  Widget buildSettings(BuildContext context) {
+    // Read the altitude supplier to use in the altitude slider.
+    final altitude = _aircraftAltitude.value!;
+    final altitudeLabel = '${altitude.toStringAsFixed(0)} m';
+
+    return BottomSheetSettings(
+      onCloseIconPressed: () => setState(() => _settingsVisible = false),
+      settingsWidgets: (context) => [
+        // A slider to adjust the aircraft altitude.
+        Text('Aircraft altitude (MSL): $altitudeLabel'),
+        Slider(
+          value: altitude,
+          min: 1500,
+          max: 2595,
+          divisions: 100,
+          label: altitudeLabel,
+          onChanged: (value) {
+            setState(() => _aircraftAltitude.value = value);
+            sampleFields().ignore();
+          },
+        ),
+      ],
+    );
   }
 }
