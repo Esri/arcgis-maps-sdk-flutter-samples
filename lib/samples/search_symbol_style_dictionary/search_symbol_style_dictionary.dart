@@ -463,7 +463,7 @@ class _SearchResultCard extends StatelessWidget {
               width: 46,
               height: 46,
               decoration: BoxDecoration(
-                color: Theme.of(context).colorScheme.secondaryContainer,
+                color: Colors.white,
                 borderRadius: BorderRadius.circular(8),
               ),
               child: result.swatch,

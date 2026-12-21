@@ -50,9 +50,15 @@ class BottomSheetSettings extends StatelessWidget {
           Row(
             children: [
               Expanded(
-                child: Text(
-                  title ?? 'Settings',
-                  style: Theme.of(context).textTheme.titleLarge,
+                child: Padding(
+                  padding: const EdgeInsets.symmetric(
+                    horizontal: 0,
+                    vertical: 10,
+                  ),
+                  child: Text(
+                    title ?? 'Settings',
+                    style: Theme.of(context).textTheme.titleLarge,
+                  ),
                 ),
               ),
               IconButton(

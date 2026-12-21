@@ -164,6 +164,7 @@ class _AnalyzeHotspotsState extends State<AnalyzeHotspots>
       firstDate: _minimumDate,
       lastDate: _maximumDate,
       initialDateRange: _selectedDateRange,
+      initialEntryMode: .input,
     );
 
     // If the sample was closed while the picker was open, or the user

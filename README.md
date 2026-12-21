@@ -34,6 +34,8 @@ The app can be run on an iOS or Android simulator or device. Note: you will need
   - Note that "Sample Viewer App (release)" can only be run on a device
 - Click the run button or press F5
 
+To search across all categories, open **All** on the home screen and use the search field. If no samples match, search hints appear in the results area.
+
 ## Running individual samples
 
 Individual samples can also be run on an iOS or Android simulator or device.

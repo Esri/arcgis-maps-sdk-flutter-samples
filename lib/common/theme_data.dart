@@ -16,12 +16,19 @@
 
 import 'package:material_ui/material_ui.dart';
 
+const _lightBrandColor = Color(0xFF7938B6);
+const _darkBrandColor = Color(0xFF8F53CA);
+
 // Light Theme Color Scheme
-final lightColorScheme = ColorScheme.fromSeed(seedColor: Colors.deepPurple);
+final lightColorScheme = ColorScheme.fromSeed(
+  seedColor: _lightBrandColor,
+  primary: _lightBrandColor,
+  onPrimary: Colors.white,
+);
 
 // Dark Theme Color Scheme with softer surfaces.
 final darkColorScheme = ColorScheme.fromSeed(
-  seedColor: Colors.deepPurple,
+  seedColor: _darkBrandColor,
   brightness: .dark,
   // Surfaces for Material-style soft dark tones.
   surface: const Color(0xFF2C2C2E),
@@ -33,21 +40,30 @@ final darkColorScheme = ColorScheme.fromSeed(
 );
 
 // This shared builder ensures light and dark themes stay in sync.
-ThemeData _buildTheme(ColorScheme colorScheme) {
+ThemeData _buildTheme(ColorScheme colorScheme, Color brandColor) {
   return ThemeData(
     brightness: colorScheme.brightness,
     colorScheme: colorScheme,
 
     scaffoldBackgroundColor: colorScheme.surface,
 
-    // Application bar theme.
-    appBarTheme: AppBarTheme(backgroundColor: colorScheme.inversePrimary),
+    dividerTheme: DividerThemeData(
+      color: colorScheme.onSurface.withValues(alpha: 0.8),
+    ),
 
-    // Button themes
+    // Keep the app bar brand color consistent across modes.
+    appBarTheme: const AppBarTheme(
+      backgroundColor: _lightBrandColor,
+      foregroundColor: Colors.white,
+    ),
+
+    // Use the brand color for controls while keeping the
+    // generated primary tone for text style controls.
     elevatedButtonTheme: ElevatedButtonThemeData(
       style: ElevatedButton.styleFrom(
-        backgroundColor: colorScheme.primary,
-        foregroundColor: colorScheme.onPrimary,
+        backgroundColor: brandColor,
+        foregroundColor: Colors.white,
+        overlayColor: Colors.black,
         disabledBackgroundColor: colorScheme.onInverseSurface.withValues(
           alpha: 0.5,
         ),
@@ -56,11 +72,66 @@ ThemeData _buildTheme(ColorScheme colorScheme) {
         shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(8)),
       ),
     ),
+    filledButtonTheme: FilledButtonThemeData(
+      style: FilledButton.styleFrom(
+        backgroundColor: brandColor,
+        foregroundColor: Colors.white,
+        overlayColor: Colors.black,
+      ),
+    ),
+    textButtonTheme: TextButtonThemeData(
+      style: TextButton.styleFrom(
+        foregroundColor: colorScheme.primary,
+        overlayColor: colorScheme.primary.withValues(alpha: 0.12),
+      ),
+    ),
+    outlinedButtonTheme: OutlinedButtonThemeData(
+      style: OutlinedButton.styleFrom(
+        foregroundColor: colorScheme.primary,
+        side: BorderSide(color: colorScheme.primary),
+        overlayColor: colorScheme.primary.withValues(alpha: 0.12),
+      ),
+    ),
 
     // Floating Action Button theme.
     floatingActionButtonTheme: FloatingActionButtonThemeData(
-      backgroundColor: colorScheme.primaryContainer,
-      foregroundColor: colorScheme.onPrimaryContainer,
+      backgroundColor: brandColor,
+      foregroundColor: Colors.white,
+      hoverColor: Colors.black.withValues(alpha: 0.08),
+      focusColor: Colors.black.withValues(alpha: 0.1),
+      splashColor: Colors.black.withValues(alpha: 0.1),
+    ),
+
+    switchTheme: SwitchThemeData(
+      thumbColor: WidgetStateProperty.resolveWith((states) {
+        if (states.contains(WidgetState.disabled)) return null;
+        return states.contains(WidgetState.selected)
+            ? colorScheme.primary
+            : null;
+      }),
+      trackColor: WidgetStateProperty.resolveWith((states) {
+        if (states.contains(WidgetState.disabled)) return null;
+        return states.contains(WidgetState.selected)
+            ? colorScheme.primary
+            : null;
+      }),
+    ),
+    checkboxTheme: CheckboxThemeData(
+      fillColor: WidgetStateProperty.resolveWith(
+        (states) =>
+            states.contains(WidgetState.selected) ? colorScheme.primary : null,
+      ),
+    ),
+    radioTheme: RadioThemeData(
+      fillColor: WidgetStateProperty.resolveWith(
+        (states) =>
+            states.contains(WidgetState.selected) ? colorScheme.primary : null,
+      ),
+    ),
+    sliderTheme: SliderThemeData(
+      activeTrackColor: colorScheme.primary,
+      thumbColor: colorScheme.primary,
+      overlayColor: colorScheme.primary.withValues(alpha: 0.12),
     ),
 
     // Icon theme for dropdown arrows and other icons.
@@ -121,10 +192,10 @@ ThemeData _buildTheme(ColorScheme colorScheme) {
 }
 
 // Light theme for the sample viewer app
-final sampleViewerLightTheme = _buildTheme(lightColorScheme);
+final sampleViewerLightTheme = _buildTheme(lightColorScheme, _lightBrandColor);
 
 // Dark theme for the sample viewer app
-final sampleViewerDarkTheme = _buildTheme(darkColorScheme);
+final sampleViewerDarkTheme = _buildTheme(darkColorScheme, _darkBrandColor);
 
 extension CustomTextTheme on TextTheme {
   TextStyle get customErrorStyle => const TextStyle(color: Colors.red);

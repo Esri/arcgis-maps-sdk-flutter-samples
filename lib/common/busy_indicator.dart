@@ -16,26 +16,31 @@ class BusyIndicator extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final theme = Theme.of(context);
+    final colorScheme = theme.colorScheme;
+
     return Visibility(
       visible: visible,
       child: Center(
-        child: Container(
-          decoration: BoxDecoration(
-            color: Colors.white,
-            borderRadius: BorderRadius.circular(10),
-          ),
+        child: SizedBox(
           width: 110,
           height: 90,
-          child: Column(
-            mainAxisAlignment: .center,
-            children: [
-              const SizedBox(
-                width: 30,
-                height: 30,
-                child: CircularProgressIndicator(backgroundColor: Colors.white),
-              ),
-              Text(labelText),
-            ],
+          child: Material(
+            color: colorScheme.surfaceContainerHigh,
+            borderRadius: BorderRadius.circular(10),
+            child: Column(
+              mainAxisAlignment: .center,
+              children: [
+                SizedBox(
+                  width: 30,
+                  height: 30,
+                  child: CircularProgressIndicator(
+                    backgroundColor: colorScheme.surfaceContainerHighest,
+                  ),
+                ),
+                Text(labelText, style: TextStyle(color: colorScheme.onSurface)),
+              ],
+            ),
           ),
         ),
       ),

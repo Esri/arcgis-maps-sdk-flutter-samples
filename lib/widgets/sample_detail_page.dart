@@ -28,7 +28,14 @@ class SampleDetailPage extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: FittedBox(fit: .scaleDown, child: Text(sample.title)),
+        title: Text(
+          sample.title,
+          softWrap: true,
+          maxLines: 2,
+          overflow: .ellipsis,
+          style: Theme.of(context).textTheme.titleMedium
+              ?.copyWith(color: AppBarTheme.of(context).foregroundColor),
+        ),
         leading: BackButton(onPressed: () => _handleBackNavigation(context)),
         actions: [SampleInfoPopupMenu(sample: sample)],
       ),

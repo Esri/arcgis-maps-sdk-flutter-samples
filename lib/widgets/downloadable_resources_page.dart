@@ -89,7 +89,16 @@ class _DownloadableResourcesPageState extends State<DownloadableResourcesPage> {
         await confirmCancelDownload();
       },
       child: Scaffold(
-        appBar: AppBar(title: Text(widget.sampleTitle)),
+        appBar: AppBar(
+          title: Text(
+            widget.sampleTitle,
+            softWrap: true,
+            maxLines: 2,
+            overflow: .ellipsis,
+            style: Theme.of(context).textTheme.titleMedium
+                ?.copyWith(color: AppBarTheme.of(context).foregroundColor),
+          ),
+        ),
         body: Padding(
           padding: const EdgeInsets.all(40),
           child: Center(
@@ -112,7 +121,6 @@ class _DownloadableResourcesPageState extends State<DownloadableResourcesPage> {
                         height: 60,
                         child: CircularProgressIndicator(
                           value: _progress / 100.0,
-                          backgroundColor: Colors.grey[300],
                         ),
                       ),
                       const SizedBox(height: 20),

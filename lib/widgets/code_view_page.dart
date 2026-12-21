@@ -44,7 +44,15 @@ class _CodeViewPageState extends State<CodeViewPage> {
 
     return Scaffold(
       appBar: AppBar(
-        title: FittedBox(fit: .scaleDown, child: Text(widget.sample.title)),
+        title: Text(
+          widget.sample.title,
+          softWrap: true,
+          maxLines: 2,
+          overflow: .ellipsis,
+          style: theme.textTheme.titleMedium?.copyWith(
+            color: AppBarTheme.of(context).foregroundColor,
+          ),
+        ),
         actions: [SampleInfoPopupMenu(sample: widget.sample)],
       ),
       body: SafeArea(
