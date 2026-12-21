@@ -29,22 +29,10 @@ class SampleDetailPage extends StatelessWidget {
     return Scaffold(
       appBar: AppBar(
         title: FittedBox(fit: .scaleDown, child: Text(sample.title)),
-        leading: BackButton(onPressed: () => _handleBackNavigation(context)),
+        leading: BackButton(onPressed: () => context.pop()),
         actions: [SampleInfoPopupMenu(sample: sample)],
       ),
       body: sample.getSampleWidget(),
     );
-  }
-
-  void _handleBackNavigation(BuildContext context) {
-    final router = GoRouter.of(context);
-    // Check if we came from the resources page
-    if (router.state.extra != null) {
-      // Skip the previous download page to go to category page directly.
-      context.go('/category/${sample.category}');
-    } else {
-      // Normal back navigation
-      context.pop();
-    }
   }
 }
