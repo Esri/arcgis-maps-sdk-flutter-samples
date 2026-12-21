@@ -90,7 +90,14 @@ class _DownloadableResourcesPageState extends State<DownloadableResourcesPage> {
       },
       child: Scaffold(
         appBar: AppBar(
-          title: FittedBox(fit: .scaleDown, child: Text(widget.sampleTitle)),
+          title: Text(
+            widget.sampleTitle,
+            softWrap: true,
+            maxLines: 2,
+            overflow: .ellipsis,
+            style: Theme.of(context).textTheme.titleMedium
+                ?.copyWith(color: AppBarTheme.of(context).foregroundColor),
+          ),
         ),
         body: Padding(
           padding: const EdgeInsets.all(40),

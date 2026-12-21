@@ -176,7 +176,14 @@ class _ReadmePageState extends State<ReadmePage> {
 
     return Scaffold(
       appBar: AppBar(
-        title: FittedBox(fit: .scaleDown, child: Text(widget.sample.title)),
+        title: Text(
+          widget.sample.title,
+          softWrap: true,
+          maxLines: 2,
+          overflow: .ellipsis,
+          style: Theme.of(context).textTheme.titleMedium
+              ?.copyWith(color: AppBarTheme.of(context).foregroundColor),
+        ),
         actions: [SampleInfoPopupMenu(sample: widget.sample)],
       ),
       body: Column(
