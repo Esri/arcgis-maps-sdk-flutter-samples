@@ -16,7 +16,7 @@ Red areas indicate terrain that would have no ground clearance given the set alt
 
 ## How it works
 
-1. Create an `ArcGISMap` and set it on an `ArcGISMapView`.
+1. Create an `ArcGISMap` and set it on the `ArcGISMapViewController`.
 2. Add a `GraphicsOverlay` to the map view to draw the point for sampling.
 3. Add an `AnalysisOverlay` to the map view to display field analyses.
 4. Create a `ContinuousField` from a raster file containing elevation data.
