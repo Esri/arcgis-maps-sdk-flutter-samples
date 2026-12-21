@@ -103,15 +103,18 @@ ThemeData _buildTheme(ColorScheme colorScheme, Color brandColor) {
     ),
 
     switchTheme: SwitchThemeData(
-      thumbColor: WidgetStateProperty.resolveWith(
-        (states) =>
-            states.contains(WidgetState.selected) ? colorScheme.primary : null,
-      ),
-      trackColor: WidgetStateProperty.resolveWith(
-        (states) => states.contains(WidgetState.selected)
-            ? colorScheme.primary.withValues(alpha: 0.5)
-            : null,
-      ),
+      thumbColor: WidgetStateProperty.resolveWith((states) {
+        if (states.contains(WidgetState.disabled)) return null;
+        return states.contains(WidgetState.selected)
+            ? colorScheme.primary
+            : null;
+      }),
+      trackColor: WidgetStateProperty.resolveWith((states) {
+        if (states.contains(WidgetState.disabled)) return null;
+        return states.contains(WidgetState.selected)
+            ? colorScheme.primary
+            : null;
+      }),
     ),
     checkboxTheme: CheckboxThemeData(
       fillColor: WidgetStateProperty.resolveWith(
@@ -153,7 +156,6 @@ ThemeData _buildTheme(ColorScheme colorScheme, Color brandColor) {
     // Controls DropdownButton menu appearance.
     popupMenuTheme: PopupMenuThemeData(
       color: colorScheme.surfaceContainerHigh,
-      iconColor: colorScheme.primary,
       elevation: 6,
       shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
       textStyle: TextStyle(color: colorScheme.onSurface, fontSize: 14),
