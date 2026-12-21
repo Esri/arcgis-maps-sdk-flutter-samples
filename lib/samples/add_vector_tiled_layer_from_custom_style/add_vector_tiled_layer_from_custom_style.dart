@@ -120,7 +120,13 @@ class _AddVectorTiledLayerFromCustomStyleState
                     items: [..._onlineStyles.keys, ..._offlineStyles.keys].map((
                       label,
                     ) {
-                      return DropdownMenuItem(value: label, child: Text(label));
+                      return DropdownMenuItem(
+                        value: label,
+                        child: Text(
+                          label,
+                          style: Theme.of(context).textTheme.bodyMedium,
+                        ),
+                      );
                     }).toList(),
                   ),
                 ),
