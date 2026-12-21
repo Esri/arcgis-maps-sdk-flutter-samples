@@ -138,47 +138,29 @@ class _NavigateRouteWithReroutingState extends State<NavigateRouteWithRerouting>
                 Row(
                   mainAxisAlignment: MainAxisAlignment.spaceEvenly,
                   children: [
-                    Container(
-                      decoration: BoxDecoration(
-                        shape: BoxShape.circle,
-                        color: Theme.of(context).primaryColorLight,
-                      ),
-                      // Add a button to reset navigation if it has started.
-                      child: IconButton(
-                        onPressed: _reset ? reset : null,
-                        color: Colors.white,
-                        icon: const Icon(Icons.restore),
-                      ),
+                    // Add a button to reset navigation if it has started.
+                    IconButton(
+                      onPressed: _reset ? reset : null,
+                      style: Theme.of(context).elevatedButtonTheme.style,
+                      icon: const Icon(Icons.restore),
                     ),
-                    Container(
-                      decoration: BoxDecoration(
-                        shape: BoxShape.circle,
-                        color: Theme.of(context).primaryColorLight,
-                      ),
-                      // Add a button to start/stop navigation.
-                      child: IconButton(
-                        onPressed: _setupDataAndInitNavigation
-                            ? null
-                            : (_isNavigating ? stop : start),
-                        color: Colors.white,
-                        icon: _isNavigating
-                            ? const Icon(Icons.stop)
-                            : const Icon(Icons.play_arrow),
-                      ),
+                    // Add a button to start/stop navigation.
+                    IconButton(
+                      onPressed: _setupDataAndInitNavigation
+                          ? null
+                          : (_isNavigating ? stop : start),
+                      style: Theme.of(context).elevatedButtonTheme.style,
+                      icon: _isNavigating
+                          ? const Icon(Icons.stop)
+                          : const Icon(Icons.play_arrow),
                     ),
-                    Container(
-                      decoration: BoxDecoration(
-                        shape: BoxShape.circle,
-                        color: Theme.of(context).primaryColorLight,
-                      ),
-                      // Add a button to reset location display to navigation mode.
-                      child: IconButton(
-                        onPressed: _resetToNavigationMode
-                            ? resetToNavigationMode
-                            : null,
-                        color: Colors.white,
-                        icon: const Icon(Icons.navigation),
-                      ),
+                    // Add a button to reset location display to navigation mode.
+                    IconButton(
+                      onPressed: _resetToNavigationMode
+                          ? resetToNavigationMode
+                          : null,
+                      style: Theme.of(context).elevatedButtonTheme.style,
+                      icon: const Icon(Icons.navigation),
                     ),
                   ],
                 ),
