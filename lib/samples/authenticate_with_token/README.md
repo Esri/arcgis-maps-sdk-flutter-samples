@@ -22,11 +22,11 @@ Once you launch the app, you will be challenged for an ArcGIS Online login to vi
 
 ## Relevant API
 
-* ArcGISMap
-* ArcGISMapView
-* Authenticator
-* Portal
-* PortalItem
+* [ArcGISMap](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISMap-class.html)
+* [ArcGISMapView](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISMapView-class.html)
+* [Authenticator](https://developers.arcgis.com/flutter/toolkit-api-reference/arcgis_maps_toolkit/Authenticator-class.html)
+* [Portal](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/Portal-class.html)
+* [PortalItem](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/PortalItem-class.html)
 
 ## About the data
 

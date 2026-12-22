@@ -21,10 +21,10 @@ Launch the app to view the "San Francisco offline tile package" as the basemap.
 
 ## Relevant API
 
-* ArcGISMap
-* ArcGISTiledLayer
-* Basemap
-* TileCache
+* [ArcGISMap](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISMap-class.html)
+* [ArcGISTiledLayer](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISTiledLayer-class.html)
+* [Basemap](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/Basemap-class.html)
+* [TileCache](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/TileCache-class.html)
 
 ## Offline data
 

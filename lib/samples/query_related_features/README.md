@@ -19,11 +19,11 @@ Tap on a feature to select it. The related features will be displayed in a list.
 
 ## Relevant API
 
-* ArcGISFeature
-* ArcGISFeatureTable
-* ArcGISFeatureTable.queryRelatedFeatures
-* FeatureQueryResult
-* RelatedFeatureQueryResult
+* [ArcGISFeature](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISFeature-class.html)
+* [ArcGISFeatureTable](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISFeatureTable-class.html)
+* [ArcGISFeatureTable.queryRelatedFeatures](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISFeatureTable/queryRelatedFeatures.html)
+* [FeatureQueryResult](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/FeatureQueryResult-class.html)
+* [RelatedFeatureQueryResult](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/RelatedFeatureQueryResult-class.html)
 
 ## Tags
 

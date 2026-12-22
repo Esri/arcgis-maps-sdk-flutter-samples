@@ -1,7 +1,6 @@
 {
     "category": "Visualization",
     "description": "Display a shapefile with custom symbology.",
-     "offline_data": ["d98b3e5293834c5f852f13c569930caa"],
     "ignore": false,
     "images": [
         "apply_symbology_to_shapefile.png"
@@ -17,6 +16,9 @@
         "SimpleFillSymbol",
         "SimpleLineSymbol",
         "SimpleRenderer"
+    ],
+    "offline_data": [
+        "d98b3e5293834c5f852f13c569930caa"
     ],
     "redirect_from": [],
     "relevant_apis": [

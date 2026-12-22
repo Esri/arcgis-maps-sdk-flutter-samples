@@ -14,14 +14,14 @@
         "portal",
         "security",
         "Authenticator",
-        "OAuthConfiguration",
+        "OAuthUserConfiguration",
         "Portal",
         "PortalItem"
     ],
     "redirect_from": [],
     "relevant_apis": [
         "Authenticator",
-        "OAuthConfiguration",
+        "OAuthUserConfiguration",
         "Portal",
         "PortalItem"
     ],

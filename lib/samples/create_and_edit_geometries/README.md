@@ -44,11 +44,11 @@ Use the control panel to undo or redo changes made to the geometry, delete a sel
 
 ## Relevant API
 
-* ArcGISMapView
-* Geometry
-* GeometryEditor
-* Graphic
-* GraphicsOverlay
+* [ArcGISMapView](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISMapView-class.html)
+* [Geometry](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/Geometry-class.html)
+* [GeometryEditor](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/GeometryEditor-class.html)
+* [Graphic](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/Graphic-class.html)
+* [GraphicsOverlay](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/GraphicsOverlay-class.html)
 
 ## Additional information
 

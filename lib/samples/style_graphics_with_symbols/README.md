@@ -23,12 +23,12 @@ Pan and zoom around the map. Observe the graphics on the map.
 
 ## Relevant API
 
-* Geometry
-* Graphic
-* GraphicsOverlay
-* SimpleFillSymbol
-* SimpleLineSymbol
-* SimpleMarkerSymbol
+* [Geometry](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/Geometry-class.html)
+* [Graphic](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/Graphic-class.html)
+* [GraphicsOverlay](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/GraphicsOverlay-class.html)
+* [SimpleFillSymbol](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/SimpleFillSymbol-class.html)
+* [SimpleLineSymbol](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/SimpleLineSymbol-class.html)
+* [SimpleMarkerSymbol](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/SimpleMarkerSymbol-class.html)
 
 ## Tags
 

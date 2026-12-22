@@ -9,13 +9,13 @@
         "feature layer",
         "renderer",
         "visualization",
-        "FeatureLayer.setRenderer",
+        "FeatureLayer.renderer",
         "ServiceFeatureTable",
         "SimpleRenderer"
     ],
     "redirect_from": [],
     "relevant_apis": [
-        "FeatureLayer.setRenderer",
+        "FeatureLayer.renderer",
         "ServiceFeatureTable",
         "SimpleRenderer"
     ],

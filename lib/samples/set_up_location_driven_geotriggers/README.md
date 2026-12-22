@@ -24,18 +24,18 @@ Observe a virtual walking tour of the Santa Barbara Botanic Garden. Information 
 
 ## Relevant API
 
-* ArcadeExpression
-* FeatureFenceParameters
-* FenceGeotrigger
-* FenceGeotriggerNotificationInfo
-* FenceRuleType
-* GeoElement
-* Geotrigger
-* GeotriggerFeed
-* GeotriggerMonitor
-* GeotriggerNotificationInfo
-* ServiceFeatureTable
-* SimulatedLocationDataSource
+* [ArcadeExpression](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcadeExpression-class.html)
+* [FeatureFenceParameters](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/FeatureFenceParameters-class.html)
+* [FenceGeotrigger](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/FenceGeotrigger-class.html)
+* [FenceGeotriggerNotificationInfo](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/FenceGeotriggerNotificationInfo-class.html)
+* [FenceRuleType](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/FenceRuleType.html)
+* [GeoElement](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/GeoElement-class.html)
+* [Geotrigger](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/Geotrigger-class.html)
+* [GeotriggerFeed](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/GeotriggerFeed-class.html)
+* [GeotriggerMonitor](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/GeotriggerMonitor-class.html)
+* [GeotriggerNotificationInfo](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/GeotriggerNotificationInfo-class.html)
+* [ServiceFeatureTable](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ServiceFeatureTable-class.html)
+* [SimulatedLocationDataSource](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/SimulatedLocationDataSource-class.html)
 
 ## About the data
 

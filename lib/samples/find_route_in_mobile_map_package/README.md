@@ -24,14 +24,13 @@ A list of maps from a mobile map package will be displayed. If the map contains 
 
 ## Relevant API
 
-* GeocodeResult
-* MobileMapPackage
-* ReverseGeocodeParameters
-* Route
-* RouteParameters
-* RouteResult
-* RouteTask
-* TransportationNetworkDataset
+* [GeocodeResult](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/GeocodeResult-class.html)
+* [MobileMapPackage](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/MobileMapPackage-class.html)
+* [ReverseGeocodeParameters](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ReverseGeocodeParameters-class.html)
+* [RouteParameters](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/RouteParameters-class.html)
+* [RouteResult](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/RouteResult-class.html)
+* [RouteTask](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/RouteTask-class.html)
+* [TransportationNetworkDataset](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/TransportationNetworkDataset-class.html)
 
 ## Offline data
 

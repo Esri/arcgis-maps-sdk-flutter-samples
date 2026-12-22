@@ -29,8 +29,8 @@ Pan and zoom around the map. Observe the displayed military symbology on the map
 
 ## Relevant API
 
-* DictionaryRenderer
-* DictionarySymbolStyle
+* [DictionaryRenderer](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/DictionaryRenderer-class.html)
+* [DictionarySymbolStyle](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/DictionarySymbolStyle-class.html)
 
 ## Offline data
 

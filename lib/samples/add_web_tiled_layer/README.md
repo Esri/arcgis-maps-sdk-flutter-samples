@@ -33,8 +33,8 @@ For more information about web tiled layers, see the following resources:
 
 ## Relevant API
 
-* Basemap
-* WebTiledLayer
+* [Basemap](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/Basemap-class.html)
+* [WebTiledLayer](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/WebTiledLayer-class.html)
 
 ## About the data
 

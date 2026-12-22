@@ -25,11 +25,11 @@ Pan and zoom to explore the vector tile basemap. Select a theme to see it applie
 
 ## Relevant API
 
-* ArcGISMap
-* ArcGISVectorTiledLayer
-* ExportVectorTilesTask
-* ItemResourceCache
-* VectorTileCache
+* [ArcGISMap](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISMap-class.html)
+* [ArcGISVectorTiledLayer](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISVectorTiledLayer-class.html)
+* [ExportVectorTilesTask](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ExportVectorTilesTask-class.html)
+* [ItemResourceCache](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ItemResourceCache-class.html)
+* [VectorTileCache](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/VectorTileCache-class.html)
 
 ## Offline data
 

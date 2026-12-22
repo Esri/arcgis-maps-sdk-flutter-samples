@@ -23,11 +23,11 @@ Pan and zoom the map to view how clustering is dynamically updated. Toggle clust
 
 ## Relevant API
 
-* AggregateGeoElement
-* FeatureLayer
-* FeatureReduction
-* GeoElement
-* IdentifyLayerResult
+* [AggregateGeoElement](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/AggregateGeoElement-class.html)
+* [FeatureLayer](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/FeatureLayer-class.html)
+* [FeatureReduction](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/FeatureReduction-class.html)
+* [GeoElement](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/GeoElement-class.html)
+* [IdentifyLayerResult](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/IdentifyLayerResult-class.html)
 
 ## About the data
 

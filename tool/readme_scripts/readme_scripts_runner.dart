@@ -16,6 +16,7 @@
 // As a command line tool, we want to use print for output
 // ignore_for_file: avoid_print
 
+import 'dart:convert';
 import 'dart:io';
 
 const checkmark = '\u2713';
@@ -31,8 +32,14 @@ final failedChecks = <FailedCheck>[];
 /// dart run tool/readme_scripts/readme_scripts_runner.dart -all
 /// If creating a new metadata file from an existing readme, pass in the category as the second arg:
 /// dart run tool/readme_scripts/readme_scripts_runner.dart display_map "Maps"
+/// Pass --force to regenerate an existing metadata file while preserving some key properties:
+/// dart run tool/readme_scripts/readme_scripts_runner.dart display_map --force
 /// The list of valid categories can be found at common-samples/designs/categories.md
 void main(List<String> args) {
+  final force = args.contains('--force') || args.contains('-f');
+  final positionalArgs = args
+      .where((arg) => arg != '--force' && arg != '-f')
+      .toList();
   final sampleDirectories = <Directory>[];
   String? currentDirPath;
   String? readmeFile;
@@ -41,22 +48,22 @@ void main(List<String> args) {
 
   print('** Checking for sample files **');
 
-  if (args.isNotEmpty) {
+  if (positionalArgs.isNotEmpty) {
     Directory? directory;
-    if (args[0] == '-all') {
+    if (positionalArgs[0] == '-all') {
       // If -all flag passed, check all samples.
       directory = Directory(samplesDir);
       checkIfDirExists(directory);
       sampleDirectories.addAll(directory.listSync().whereType<Directory>());
     } else {
       // Use provided sample e.g. display_map.
-      directory = Directory('$samplesDir/${args[0]}');
+      directory = Directory('$samplesDir/${positionalArgs[0]}');
       checkIfDirExists(directory);
       sampleDirectories.add(directory);
     }
-    if (args.length == 2) {
+    if (positionalArgs.length == 2) {
       // If category provided as second arg use it.
-      category = args[1];
+      category = positionalArgs[1];
     } else {
       // Else use empty string.
       category = '';
@@ -137,9 +144,15 @@ void main(List<String> args) {
     // Run the readme content check.
     returnCode += runReadmeCheck(currentDirPath);
 
-    // If the metadata file doesn't exist, create it from the readme.
-    if (metadataFile == null) {
-      returnCode += createMetadataFromReadme(currentDirPath, category);
+    // Create metadata when missing or explicitly forced.
+    if (metadataFile == null || force) {
+      // Preserve some key fields if forcing an update.
+      final preservedMetadata = readMetadata(metadataFile);
+      final metadataCategory = category.isNotEmpty
+          ? category
+          : preservedMetadata['category'] as String? ?? '';
+      returnCode += createMetadataFromReadme(currentDirPath, metadataCategory);
+      preserveMetadataFields(currentDirPath, preservedMetadata);
       // Run the metadata content check.
       returnCode += runMetadataCheck(currentDirPath);
     } else {
@@ -233,6 +246,37 @@ int createMetadataFromReadme(String dirPath, String category) {
   ]);
   printScriptOutput('create readme from metadata script', result);
   return result.exitCode;
+}
+
+Map<String, dynamic> readMetadata(String? metadataFile) {
+  if (metadataFile == null) return {};
+
+  return jsonDecode(File(metadataFile).readAsStringSync())
+      as Map<String, dynamic>;
+}
+
+void preserveMetadataFields(
+  String dirPath,
+  Map<String, dynamic> preservedMetadata,
+) {
+  if (preservedMetadata.isEmpty) return;
+
+  final file = File('$dirPath/README.metadata.json');
+  final metadata = jsonDecode(file.readAsStringSync()) as Map<String, dynamic>;
+  for (final key in ['offline_data', 'redirect_from']) {
+    if (preservedMetadata.containsKey(key)) {
+      metadata[key] = preservedMetadata[key];
+    }
+  }
+
+  final sortedMetadata = <String, dynamic>{
+    for (final entry
+        in metadata.entries.toList()..sort((a, b) => a.key.compareTo(b.key)))
+      entry.key: entry.value,
+  };
+  file.writeAsStringSync(
+    '${const JsonEncoder.withIndent('    ').convert(sortedMetadata)}\n',
+  );
 }
 
 int runMetadataCheck(String dirPath) {

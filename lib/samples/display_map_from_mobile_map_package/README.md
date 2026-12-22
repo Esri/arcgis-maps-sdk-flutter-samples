@@ -20,8 +20,8 @@ When the sample opens, it will automatically display the map in the mobile map p
 
 ## Relevant API
 
-* ArcGISMapView
-* MobileMapPackage
+* [ArcGISMapView](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISMapView-class.html)
+* [MobileMapPackage](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/MobileMapPackage-class.html)
 
 ## About the data
 

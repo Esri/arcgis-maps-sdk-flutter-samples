@@ -26,13 +26,13 @@ Tap the `Apply Clustering` button to set new feature reduction object on the fea
 
 ## Relevant API
 
-* AggregateGeoElement
-* ClassBreaksRenderer
-* FeatureLayer
-* FeatureReduction
-* GeoElement
-* IdentifyLayerResult
-* PopupView
+* [AggregateGeoElement](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/AggregateGeoElement-class.html)
+* [ClassBreaksRenderer](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ClassBreaksRenderer-class.html)
+* [FeatureLayer](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/FeatureLayer-class.html)
+* [FeatureReduction](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/FeatureReduction-class.html)
+* [GeoElement](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/GeoElement-class.html)
+* [IdentifyLayerResult](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/IdentifyLayerResult-class.html)
+* [PopupView](https://developers.arcgis.com/flutter/toolkit-api-reference/arcgis_maps_toolkit/PopupView-class.html)
 
 ## About the data
 

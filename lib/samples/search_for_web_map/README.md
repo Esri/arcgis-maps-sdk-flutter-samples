@@ -21,10 +21,10 @@ Enter search terms into the search bar. Once the search is complete, a list is p
 
 ## Relevant API
 
-* Portal
-* PortalItem
-* PortalQueryParameters
-* PortalQueryResultSet
+* [Portal](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/Portal-class.html)
+* [PortalItem](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/PortalItem-class.html)
+* [PortalQueryParameters](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/PortalQueryParameters-class.html)
+* [PortalQueryResultSet](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/PortalQueryResultSet-class.html)
 
 ## Tags
 

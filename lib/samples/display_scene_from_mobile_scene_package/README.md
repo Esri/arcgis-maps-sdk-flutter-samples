@@ -23,8 +23,8 @@ This sample takes a Mobile Scene Package that was created in ArcGIS Pro, and dis
 
 ## Relevant API
 
-* ArcGISSceneView
-* MobileScenePackage
+* [ArcGISSceneView](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISSceneView-class.html)
+* [MobileScenePackage](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/MobileScenePackage-class.html)
 
 ## Offline data
 

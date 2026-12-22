@@ -25,13 +25,13 @@ Tap **Record Track** to start recording your current path on the simulated trail
 
 ## Relevant API
 
-* KmlDataset
-* KmlDocument
-* KmlMultiTrack
-* KmlPlacemark
-* KmlTrack
-* LocationDisplay
-* SimulatedLocationDataSource
+* [KmlDataset](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/KmlDataset-class.html)
+* [KmlDocument](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/KmlDocument-class.html)
+* [KmlMultiTrack](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/KmlMultiTrack-class.html)
+* [KmlPlacemark](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/KmlPlacemark-class.html)
+* [KmlTrack](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/KmlTrack-class.html)
+* [LocationDisplay](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/LocationDisplay-class.html)
+* [SimulatedLocationDataSource](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/SimulatedLocationDataSource-class.html)
 
 ## Tags
 

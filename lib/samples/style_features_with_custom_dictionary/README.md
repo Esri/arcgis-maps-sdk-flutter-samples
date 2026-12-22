@@ -21,10 +21,10 @@ Use the segmented buttons to toggle between the dictionary symbols from the web 
 
 ## Relevant API
 
-* DictionaryRenderer
-* DictionarySymbolStyle
-* Portal
-* PortalItem
+* [DictionaryRenderer](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/DictionaryRenderer-class.html)
+* [DictionarySymbolStyle](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/DictionarySymbolStyle-class.html)
+* [Portal](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/Portal-class.html)
+* [PortalItem](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/PortalItem-class.html)
 
 ## About the data
 

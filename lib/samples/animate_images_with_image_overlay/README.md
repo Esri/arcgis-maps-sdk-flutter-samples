@@ -21,9 +21,9 @@ The application loads a map of the Southwestern United States. Tap the "Start" o
 
 ## Relevant API
 
-* ArcGISSceneViewController
-* ImageFrame
-* ImageOverlay
+* [ArcGISSceneViewController](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISSceneViewController-class.html)
+* [ImageFrame](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ImageFrame-class.html)
+* [ImageOverlay](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ImageOverlay-class.html)
 
 ## About the data
 

@@ -16,16 +16,16 @@
         "GeoViewController.identifyLayer",
         "IdentifyLayerResult",
         "KmlLayer",
-        "KmlPlacemark",
-        "KmlPlacemark.balloonContent"
+        "KmlNode.balloonContent",
+        "KmlPlacemark"
     ],
     "redirect_from": [],
     "relevant_apis": [
         "GeoViewController.identifyLayer",
         "IdentifyLayerResult",
         "KmlLayer",
-        "KmlPlacemark",
-        "KmlPlacemark.balloonContent"
+        "KmlNode.balloonContent",
+        "KmlPlacemark"
     ],
     "snippets": [
         "identify_kml_features.dart"

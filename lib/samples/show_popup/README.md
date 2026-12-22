@@ -21,9 +21,9 @@ Tap on the features to prompt a popup that displays information about the featur
 
 ## Relevant API
 
-* ArcGISMap
-* IdentifyLayerResult
-* PopupView
+* [ArcGISMap](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISMap-class.html)
+* [IdentifyLayerResult](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/IdentifyLayerResult-class.html)
+* [PopupView](https://developers.arcgis.com/flutter/toolkit-api-reference/arcgis_maps_toolkit/PopupView-class.html)
 
 ## About the data
 

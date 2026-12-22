@@ -26,7 +26,7 @@ The layers in the scene will be displayed in a table of contents. Toggle the che
 
 ## Relevant API
 
-* GroupLayer
+* [GroupLayer](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/GroupLayer-class.html)
 
 ## Additional information
 

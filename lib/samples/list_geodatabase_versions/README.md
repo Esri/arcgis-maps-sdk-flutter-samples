@@ -28,11 +28,11 @@ latest version information from the service.
 
 ## Relevant API
 
-* GeoprocessingFeatures
-* GeoprocessingJob
-* GeoprocessingParameters
-* GeoprocessingResult
-* GeoprocessingTask
+* [GeoprocessingFeatures](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/GeoprocessingFeatures-class.html)
+* [GeoprocessingJob](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/GeoprocessingJob-class.html)
+* [GeoprocessingParameters](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/GeoprocessingParameters-class.html)
+* [GeoprocessingResult](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/GeoprocessingResult-class.html)
+* [GeoprocessingTask](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/GeoprocessingTask-class.html)
 
 ## About the data
 

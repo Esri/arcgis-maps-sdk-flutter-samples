@@ -27,11 +27,11 @@ Tap the "Select Map" button to view a list of the available preplanned map areas
 
 ## Relevant API
 
-* DownloadPreplannedOfflineMapJob
-* DownloadPreplannedOfflineMapParameters
-* DownloadPreplannedOfflineMapResult
-* OfflineMapTask
-* PreplannedMapArea
+* [DownloadPreplannedOfflineMapJob](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/DownloadPreplannedOfflineMapJob-class.html)
+* [DownloadPreplannedOfflineMapParameters](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/DownloadPreplannedOfflineMapParameters-class.html)
+* [DownloadPreplannedOfflineMapResult](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/DownloadPreplannedOfflineMapResult-class.html)
+* [OfflineMapTask](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/OfflineMapTask-class.html)
+* [PreplannedMapArea](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/PreplannedMapArea-class.html)
 
 ## About the data
 

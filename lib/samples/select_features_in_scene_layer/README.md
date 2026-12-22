@@ -22,9 +22,9 @@ Tap on a building in the scene layer to select it. Deselect buildings by tapping
 
 ## Relevant API
 
-* ArcGISScene
-* ArcGISSceneLayer
-* ArcGISSceneView
+* [ArcGISScene](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISScene-class.html)
+* [ArcGISSceneLayer](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISSceneLayer-class.html)
+* [ArcGISSceneView](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISSceneView-class.html)
 
 ## About the data
 

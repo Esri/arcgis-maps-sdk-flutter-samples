@@ -29,18 +29,18 @@ When the sample opens, it displays the source elevation raster. Tap the Categori
 
 ## Relevant API
 
-* BooleanFieldFunction
-* Colormap
-* ColormapRenderer
-* ColorRamp
-* ContinuousField
-* ContinuousFieldFunction
-* ContinuousFieldSupplier
-* DiscreteField
-* DiscreteFieldFunction
-* Raster
-* RasterLayer
-* StretchRenderer
+* [BooleanFieldFunction](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/BooleanFieldFunction-class.html)
+* [Colormap](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/Colormap-class.html)
+* [ColormapRenderer](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ColormapRenderer-class.html)
+* [ColorRamp](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ColorRamp-class.html)
+* [ContinuousField](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ContinuousField-class.html)
+* [ContinuousFieldFunction](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ContinuousFieldFunction-class.html)
+* [ContinuousFieldSupplier](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ContinuousFieldSupplier-class.html)
+* [DiscreteField](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/DiscreteField-class.html)
+* [DiscreteFieldFunction](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/DiscreteFieldFunction-class.html)
+* [Raster](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/Raster-class.html)
+* [RasterLayer](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/RasterLayer-class.html)
+* [StretchRenderer](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/StretchRenderer-class.html)
 
 ## About the data
 

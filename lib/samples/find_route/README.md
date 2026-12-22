@@ -24,12 +24,12 @@ For simplicity, the sample comes loaded with a start and end stop. You can tap o
 
 ## Relevant API
 
-* ArcGISRoute
-* DirectionManeuver
-* RouteParameters
-* RouteResult
-* RouteTask
-* Stop
+* [ArcGISRoute](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISRoute-class.html)
+* [DirectionManeuver](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/DirectionManeuver-class.html)
+* [RouteParameters](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/RouteParameters-class.html)
+* [RouteResult](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/RouteResult-class.html)
+* [RouteTask](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/RouteTask-class.html)
+* [Stop](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/Stop-class.html)
 
 ## Tags
 

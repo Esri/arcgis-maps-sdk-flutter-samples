@@ -27,8 +27,8 @@ Pan the map and observe how new features are loaded from the OGC API feature ser
 
 ## Relevant API
 
-* OgcFeatureCollectionTable
-* QueryParameters
+* [OgcFeatureCollectionTable](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/OgcFeatureCollectionTable-class.html)
+* [QueryParameters](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/QueryParameters-class.html)
 
 ## About the data
 

@@ -21,11 +21,11 @@ Toggle the switch to apply a new symbology renderer to the feature layer created
 
 ## Relevant API
 
-* FeatureLayer
-* ShapefileFeatureTable
-* SimpleFillSymbol
-* SimpleLineSymbol
-* SimpleRenderer
+* [FeatureLayer](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/FeatureLayer-class.html)
+* [ShapefileFeatureTable](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ShapefileFeatureTable-class.html)
+* [SimpleFillSymbol](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/SimpleFillSymbol-class.html)
+* [SimpleLineSymbol](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/SimpleLineSymbol-class.html)
+* [SimpleRenderer](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/SimpleRenderer-class.html)
 
 ## About the data
 

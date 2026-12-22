@@ -2,7 +2,9 @@
     "category": "Analysis",
     "description": "Apply map algebra to an elevation raster to floor, mask, and categorize the elevation values into discrete integer-based categories.",
     "ignore": false,
-    "images": ["apply_map_algebra.png"],
+    "images": [
+        "apply_map_algebra.png"
+    ],
     "keywords": [
         "elevation",
         "map algebra",

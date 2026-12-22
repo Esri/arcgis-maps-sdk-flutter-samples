@@ -1,9 +1,6 @@
 {
     "category": "Edit and Manage Data",
     "description": "Apply scheduled updates to a downloaded preplanned map area.",
-    "offline_data": [
-        "740b663bff5e4198b9b6674af93f638a"
-    ],
     "ignore": false,
     "images": [
         "apply_scheduled_updates_to_preplanned_map_area.png"
@@ -21,7 +18,10 @@
         "OfflineMapSyncTask",
         "OfflineMapUpdatesInfo"
     ],
-    "redirect_from": [ ],
+    "offline_data": [
+        "740b663bff5e4198b9b6674af93f638a"
+    ],
+    "redirect_from": [],
     "relevant_apis": [
         "MobileMapPackage",
         "OfflineMapSyncJob",

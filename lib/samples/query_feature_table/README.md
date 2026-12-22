@@ -21,10 +21,10 @@ Input the name of a U.S. state into the text field. When you tap "search", a que
 
 ## Relevant API
 
-* FeatureLayer
-* FeatureQueryResult
-* QueryParameters
-* ServiceFeatureTable
+* [FeatureLayer](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/FeatureLayer-class.html)
+* [FeatureQueryResult](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/FeatureQueryResult-class.html)
+* [QueryParameters](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/QueryParameters-class.html)
+* [ServiceFeatureTable](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ServiceFeatureTable-class.html)
 
 ## About the data
 

@@ -36,19 +36,19 @@ To save your edits, tap the save button.
 
 ## Relevant API
 
-* ArcGISMapView
-* FeatureLayer
-* Geometry
-* GeometryEditor
-* GeometryEditorStyle
-* GraphicsOverlay
-* SnapRuleBehavior
-* SnapRules
-* SnapSettings
-* SnapSource
-* SnapSourceEnablingBehavior
-* SnapSourceSettings
-* UtilityNetwork
+* [ArcGISMapView](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISMapView-class.html)
+* [FeatureLayer](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/FeatureLayer-class.html)
+* [Geometry](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/Geometry-class.html)
+* [GeometryEditor](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/GeometryEditor-class.html)
+* [GeometryEditorStyle](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/GeometryEditorStyle-class.html)
+* [GraphicsOverlay](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/GraphicsOverlay-class.html)
+* [SnapRuleBehavior](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/SnapRuleBehavior.html)
+* [SnapRules](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/SnapRules-class.html)
+* [SnapSettings](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/SnapSettings-class.html)
+* [SnapSource](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/SnapSource-class.html)
+* [SnapSourceEnablingBehavior](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/SnapSourceEnablingBehavior.html)
+* [SnapSourceSettings](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/SnapSourceSettings-class.html)
+* [UtilityNetwork](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/UtilityNetwork-class.html)
 
 ## About the data
 

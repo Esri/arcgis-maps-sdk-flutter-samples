@@ -17,13 +17,13 @@ Use the button in the control panel to change the renderer on the feature layer.
 1. Create a `ServiceFeatureTable` from a URL.
 2. Create a `FeatureLayer` from the service feature table.
 3. Create a new renderer (in this case, a `SimpleRenderer`).
-4. Change the feature layer's renderer using `FeatureLayer.setRenderer(SimpleRenderer)`.
+4. Change the feature layer's renderer using `FeatureLayer.renderer`.
 
 ## Relevant API
 
-* FeatureLayer.setRenderer
-* ServiceFeatureTable
-* SimpleRenderer
+* [FeatureLayer.renderer](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/FeatureLayer/renderer.html)
+* [ServiceFeatureTable](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ServiceFeatureTable-class.html)
+* [SimpleRenderer](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/SimpleRenderer-class.html)
 
 ## About the data
 

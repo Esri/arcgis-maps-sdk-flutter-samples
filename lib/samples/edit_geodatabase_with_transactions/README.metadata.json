@@ -5,10 +5,6 @@
     "images": [
         "edit_geodatabase_with_transactions.png"
     ],
-    "offline_data": [
-        "43809fd639f242fd8045ecbafd61a579"
-    ],
-
     "keywords": [
         "commit",
         "database",
@@ -18,15 +14,18 @@
         "Geodatabase",
         "Geodatabase.beginTransaction",
         "Geodatabase.commitTransaction",
-        "Geodatabase.isInTransaction",
+        "Geodatabase.inTransaction",
         "Geodatabase.rollbackTransaction"
+    ],
+    "offline_data": [
+        "43809fd639f242fd8045ecbafd61a579"
     ],
     "redirect_from": [],
     "relevant_apis": [
         "Geodatabase",
         "Geodatabase.beginTransaction",
         "Geodatabase.commitTransaction",
-        "Geodatabase.isInTransaction",
+        "Geodatabase.inTransaction",
         "Geodatabase.rollbackTransaction"
     ],
     "snippets": [

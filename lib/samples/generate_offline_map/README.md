@@ -22,11 +22,11 @@ Once the map loads, zoom to the extent you want to take offline. The red border 
 
 ## Relevant API
 
-* GenerateOfflineMapJob
-* GenerateOfflineMapParameters
-* GenerateOfflineMapResult
-* OfflineMapTask
-* PortalItem
+* [GenerateOfflineMapJob](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/GenerateOfflineMapJob-class.html)
+* [GenerateOfflineMapParameters](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/GenerateOfflineMapParameters-class.html)
+* [GenerateOfflineMapResult](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/GenerateOfflineMapResult-class.html)
+* [OfflineMapTask](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/OfflineMapTask-class.html)
+* [PortalItem](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/PortalItem-class.html)
 
 ## About the data
 

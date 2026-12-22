@@ -13,7 +13,7 @@
         "ArcGISMapView",
         "ArcGISMapViewController",
         "ArcGISMapViewController.allowMagnifierToPanMap",
-        "ArcGISMapViewController.magnifiedEnabled"
+        "ArcGISMapViewController.magnifierEnabled"
     ],
     "redirect_from": [],
     "relevant_apis": [
@@ -21,7 +21,7 @@
         "ArcGISMapView",
         "ArcGISMapViewController",
         "ArcGISMapViewController.allowMagnifierToPanMap",
-        "ArcGISMapViewController.magnifiedEnabled"
+        "ArcGISMapViewController.magnifierEnabled"
     ],
     "snippets": [
         "show_magnifier.dart"

@@ -14,22 +14,22 @@
         "image",
         "picture",
         "ArcGISFeature",
+        "ArcGISFeature.addAttachment",
+        "ArcGISFeature.deleteAttachment",
+        "ArcGISFeature.fetchAttachments",
         "FeatureLayer",
         "ServiceFeatureTable",
-        "addAttachment",
-        "applyEdits",
-        "deleteAttachment",
-        "fetchAttachments"
+        "ServiceFeatureTable.applyEdits"
     ],
     "redirect_from": [],
     "relevant_apis": [
         "ArcGISFeature",
+        "ArcGISFeature.addAttachment",
+        "ArcGISFeature.deleteAttachment",
+        "ArcGISFeature.fetchAttachments",
         "FeatureLayer",
         "ServiceFeatureTable",
-        "addAttachment",
-        "applyEdits",
-        "deleteAttachment",
-        "fetchAttachments"
+        "ServiceFeatureTable.applyEdits"
     ],
     "snippets": [
         "edit_feature_attachments.dart"

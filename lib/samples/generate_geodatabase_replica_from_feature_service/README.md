@@ -22,10 +22,10 @@ Zoom to any extent. Then tap the generate button to generate a geodatabase of fe
 
 ## Relevant API
 
-* GenerateGeodatabaseJob
-* GenerateGeodatabaseParameters
-* Geodatabase
-* GeodatabaseSyncTask
+* [GenerateGeodatabaseJob](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/GenerateGeodatabaseJob-class.html)
+* [GenerateGeodatabaseParameters](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/GenerateGeodatabaseParameters-class.html)
+* [Geodatabase](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/Geodatabase-class.html)
+* [GeodatabaseSyncTask](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/GeodatabaseSyncTask-class.html)
 
 ## Offline data
 

@@ -13,19 +13,19 @@
         "height",
         "renderer",
         "scene",
-        "ExtrusionExpression",
         "ExtrusionMode",
         "FeatureLayer",
-        "SceneProperties",
+        "FeatureLayer.sceneProperties",
+        "RendererSceneProperties.extrusionExpression",
         "ServiceFeatureTable",
         "SimpleRenderer"
     ],
     "redirect_from": [],
     "relevant_apis": [
-        "ExtrusionExpression",
         "ExtrusionMode",
         "FeatureLayer",
-        "SceneProperties",
+        "FeatureLayer.sceneProperties",
+        "RendererSceneProperties.extrusionExpression",
         "ServiceFeatureTable",
         "SimpleRenderer"
     ],

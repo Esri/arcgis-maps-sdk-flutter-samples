@@ -22,8 +22,8 @@ When you run the sample, you will be challenged for an ArcGIS Online login. Ente
 
 ## Relevant API
 
-* ArcGISMap
-* Portal
+* [ArcGISMap](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISMap-class.html)
+* [Portal](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/Portal-class.html)
 
 ## Tags
 

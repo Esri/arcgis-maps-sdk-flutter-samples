@@ -14,14 +14,14 @@
         "query",
         "restrict data",
         "where clause",
-        "DefinitionExpression",
         "FeatureLayer",
+        "FeatureLayer.definitionExpression",
         "ServiceFeatureTable"
     ],
     "redirect_from": [],
     "relevant_apis": [
-        "DefinitionExpression",
         "FeatureLayer",
+        "FeatureLayer.definitionExpression",
         "ServiceFeatureTable"
     ],
     "snippets": [

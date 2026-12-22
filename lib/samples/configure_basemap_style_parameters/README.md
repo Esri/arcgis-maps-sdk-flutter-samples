@@ -27,11 +27,11 @@ Pan and zoom to navigate the map to neighboring countries that use different alp
 
 ## Relevant API
 
-* ArcGISMap
-* ArcGISMapView
-* Basemap
-* BasemapStyleLanguageStrategy
-* BasemapStyleParameters
+* [ArcGISMap](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISMap-class.html)
+* [ArcGISMapView](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISMapView-class.html)
+* [Basemap](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/Basemap-class.html)
+* [BasemapStyleLanguageStrategy](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/BasemapStyleLanguageStrategy.html)
+* [BasemapStyleParameters](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/BasemapStyleParameters-class.html)
 
 ## About the data
 

@@ -10,16 +10,16 @@
         "loadable pattern",
         "map",
         "ArcGISMap",
-        "ArcGISMap.onLoadStatusChanged",
         "ArcGISMapView",
-        "LoadStatus"
+        "LoadStatus",
+        "Loadable.onLoadStatusChanged"
     ],
     "redirect_from": [],
     "relevant_apis": [
         "ArcGISMap",
-        "ArcGISMap.onLoadStatusChanged",
         "ArcGISMapView",
-        "LoadStatus"
+        "LoadStatus",
+        "Loadable.onLoadStatusChanged"
     ],
     "snippets": [
         "monitor_changes_to_map_load_status.dart"

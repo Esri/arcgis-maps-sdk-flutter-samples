@@ -1,7 +1,6 @@
 {
     "category": "Visualization",
     "description": "Find symbols within the mil2525d specification using one or more search criteria, such as name, tag, symbol class, category, or key.",
-    "offline_data": ["c78b149a1d52414682c86a5feeb13d30"],
     "ignore": false,
     "images": [
         "search_symbol_style_dictionary.png",
@@ -25,6 +24,9 @@
         "DictionarySymbolStyle",
         "SymbolStyleSearchParameters",
         "SymbolStyleSearchResult"
+    ],
+    "offline_data": [
+        "c78b149a1d52414682c86a5feeb13d30"
     ],
     "redirect_from": [],
     "relevant_apis": [

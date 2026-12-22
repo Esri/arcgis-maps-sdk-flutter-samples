@@ -23,9 +23,9 @@ The sample initializes showing the "Navigation" 3D Basemap. Tap the "Filter" but
 
 ## Relevant API
 
-* ArcGISSceneLayer
-* SceneLayerPolygonFilter
-* SceneLayerPolygonFilterSpatialRelationship
+* [ArcGISSceneLayer](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISSceneLayer-class.html)
+* [SceneLayerPolygonFilter](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/SceneLayerPolygonFilter-class.html)
+* [SceneLayerPolygonFilterSpatialRelationship](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/SceneLayerPolygonFilterSpatialRelationship.html)
 
 ## About the data
 

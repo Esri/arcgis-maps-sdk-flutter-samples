@@ -29,14 +29,14 @@ The sample loads with a map centered on the Isle of Arran, Scotland, and runs a 
 
 ## Relevant API
 
-* ContinuousField
-* GeometryEngine
-* GraphicsOverlay
-* LineOfSight
-* LineOfSightFunction
-* LineOfSightParameters
-* LineOfSightPosition
-* ObserverTargetPairs
+* [ContinuousField](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ContinuousField-class.html)
+* [GeometryEngine](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/GeometryEngine-class.html)
+* [GraphicsOverlay](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/GraphicsOverlay-class.html)
+* [LineOfSight](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/LineOfSight-class.html)
+* [LineOfSightFunction](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/LineOfSightFunction-class.html)
+* [LineOfSightParameters](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/LineOfSightParameters-class.html)
+* [LineOfSightPosition](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/LineOfSightPosition-class.html)
+* [ObserverTargetPairs](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ObserverTargetPairs-class.html)
 
 ## About the data
 

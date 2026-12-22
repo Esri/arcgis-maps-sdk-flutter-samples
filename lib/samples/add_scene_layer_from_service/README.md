@@ -21,9 +21,9 @@ Pan and zoom to explore the scene.
 
 ## Relevant API
 
-* ArcGISScene
-* ArcGISSceneLayer
-* ArcGISTiledElevationSource
+* [ArcGISScene](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISScene-class.html)
+* [ArcGISSceneLayer](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISSceneLayer-class.html)
+* [ArcGISTiledElevationSource](https://developers.arcgis.com/flutter/api-reference/reference/arcgis_maps/ArcGISTiledElevationSource-class.html)
 
 ## About the data
 
