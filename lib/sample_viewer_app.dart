@@ -86,20 +86,6 @@ class _SampleViewerAppState extends State<SampleViewerApp>
           },
         ),
       ),
-      floatingActionButton: Builder(
-        builder: (context) {
-          return FloatingActionButton(
-            onPressed: () {
-              // Get the position of the FAB.
-              final box = context.findRenderObject()! as RenderBox;
-              final position = box.localToGlobal(box.size.center(Offset.zero));
-
-              context.push('/search', extra: position).ignore();
-            },
-            child: const Icon(Icons.search),
-          );
-        },
-      ),
     );
   }
 }
