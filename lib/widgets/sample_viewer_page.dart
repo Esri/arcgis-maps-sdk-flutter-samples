@@ -169,30 +169,27 @@ class _SampleViewerPageState extends State<SampleViewerPage> {
         widget.category == .favorites && _textEditingController.text.isEmpty;
 
     return Center(
-      child: SingleChildScrollView(
-        padding: const EdgeInsets.symmetric(horizontal: 12),
-        child: Column(
-          mainAxisSize: .min,
-          children: [
-            Text(
-              isEmptyFavorites
-                  ? 'Your favorite samples will appear here.'
-                  : 'No samples found.',
-              textAlign: .center,
-            ),
-            if (_showsSearchHints) ...[
-              const SizedBox(height: 8),
-              AnimatedSwitcher(
-                duration: const Duration(milliseconds: 400),
-                child: Text(
-                  _hintMessages[_currentHintIndex],
-                  key: ValueKey(_currentHintIndex),
-                  textAlign: .center,
-                ),
+      child: Column(
+        mainAxisSize: .min,
+        children: [
+          Text(
+            isEmptyFavorites
+                ? 'Your favorite samples will appear here.'
+                : 'No samples found.',
+            textAlign: .center,
+          ),
+          if (_showsSearchHints) ...[
+            const SizedBox(height: 8),
+            AnimatedSwitcher(
+              duration: const Duration(milliseconds: 400),
+              child: Text(
+                _hintMessages[_currentHintIndex],
+                key: ValueKey(_currentHintIndex),
+                textAlign: .center,
               ),
-            ],
+            ),
           ],
-        ),
+        ],
       ),
     );
   }
