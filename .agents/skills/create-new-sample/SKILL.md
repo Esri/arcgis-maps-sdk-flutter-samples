@@ -94,7 +94,17 @@ code within a method.
 
 Ensure all comments are sentences ending with a period.
 
-## Phase 6: State Synchronization
+## Phase 6: Review README.md
+
+The README.md file is the official version and should not be changed except to correct the following:
+- Correct naming of API references (e.g., "Map" to "ArcGISMap").
+- Correct desktop terminology to mobile terminology (e.g., "Click" to "Tap").
+- Correct markdown syntax errors.
+- Correct errors reported by the "checker" scripts.
+
+Other detected issues should be reported but not corrected in the README.md file.
+
+## Phase 7: State Synchronization
 
 Execute the initialization script to regenerate affected code:
 
@@ -104,13 +114,17 @@ dart tool/initialize.dart
 
 If this fails, do not attempt to fix the generator script. Halt and report the failure.
 
-## Phase 7: Validation and Reporting
+## Phase 8: Validation
 
 Run `flutter analyze` against the newly created sample directory.
 
 Circuit Breaker: Attempt to resolve any detected analysis issues. You are
 permitted a maximum of 3 iterative fix attempts. If issues persist after 3
 attempts, cease fixing.
+
+Do not attempt to run the app. Live validation will happen later.
+
+## Phase 9: Reporting
 
 Provide a brief summary of each stage, including any errors encountered and how
 they were resolved.
